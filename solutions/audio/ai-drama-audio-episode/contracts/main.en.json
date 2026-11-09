@@ -1,0 +1,124 @@
+{
+  "schema_version": "promptrepo.template-contract.v0.1",
+  "package_id": "audio",
+  "solution_id": "ai-drama-audio-episode",
+  "version": "1.0.0",
+  "role": "main",
+  "locale": "en",
+  "template_path": "solutions/audio/ai-drama-audio-episode/prompts/main.en.md",
+  "template_digest": "sha256:064f8b8f127a1ea9c7188e74122fc1fdd86ae16d06b2db2710dc755526640a87",
+  "digest": "sha256:44bd82076787fbc8afa339135a8b0600ca73bb78c0d44b656a940091c4191eb4",
+  "license": "internal",
+  "permissions": [
+    "execute_requires_review",
+    "preview"
+  ],
+  "inputs": [
+    {
+      "name": "character_and_dialogue_json",
+      "type": "string",
+      "required": true,
+      "min_length": 2,
+      "max_length": 131072,
+      "labels": {
+        "en": "Character and dialogue projection",
+        "zh-CN": "人物与对白投影"
+      },
+      "descriptions": {
+        "en": "Speakers, dialogue behavior, and knowledge boundaries",
+        "zh-CN": "说话人、对白行为和知识边界"
+      }
+    },
+    {
+      "name": "delivery_target_json",
+      "type": "string",
+      "required": true,
+      "min_length": 2,
+      "max_length": 131072,
+      "labels": {
+        "en": "Delivery target",
+        "zh-CN": "交付目标"
+      },
+      "descriptions": {
+        "en": "Listening context, accessibility targets, and delivery limits",
+        "zh-CN": "收听场景、无障碍目标和交付限制"
+      }
+    },
+    {
+      "name": "episode_scope_json",
+      "type": "string",
+      "required": true,
+      "min_length": 2,
+      "max_length": 131072,
+      "labels": {
+        "en": "Episode scope",
+        "zh-CN": "剧集范围"
+      },
+      "descriptions": {
+        "en": "Bounded episode scenes, duration window, and required turns",
+        "zh-CN": "有界场次、时长窗口和必需转折"
+      }
+    },
+    {
+      "name": "format_contract_json",
+      "type": "string",
+      "required": true,
+      "min_length": 2,
+      "max_length": 131072,
+      "labels": {
+        "en": "Format contract",
+        "zh-CN": "格式合同"
+      },
+      "descriptions": {
+        "en": "Format rules and listener-facing constraints",
+        "zh-CN": "格式规则和听众约束"
+      }
+    },
+    {
+      "name": "output_schema_version",
+      "type": "enum",
+      "required": true,
+      "enum": [
+        "ai-drama-audio-episode-semantic-output-v1"
+      ],
+      "labels": {
+        "en": "Output schema version",
+        "zh-CN": "输出 Schema 版本"
+      },
+      "descriptions": {
+        "en": "Locked semantic output schema",
+        "zh-CN": "锁定的语义输出 Schema"
+      }
+    },
+    {
+      "name": "sound_world_constraints_json",
+      "type": "string",
+      "required": true,
+      "min_length": 2,
+      "max_length": 131072,
+      "labels": {
+        "en": "Sound-world constraints",
+        "zh-CN": "声音世界约束"
+      },
+      "descriptions": {
+        "en": "Allowed sound roles, exclusions, and spatial logic",
+        "zh-CN": "允许的声音角色、排除项和空间逻辑"
+      }
+    },
+    {
+      "name": "story_context_json",
+      "type": "string",
+      "required": true,
+      "min_length": 2,
+      "max_length": 131072,
+      "labels": {
+        "en": "Story context",
+        "zh-CN": "故事上下文"
+      },
+      "descriptions": {
+        "en": "Episode premise, dramatic objective, and known facts",
+        "zh-CN": "本集前提、戏剧目标和已知事实"
+      }
+    }
+  ]
+}

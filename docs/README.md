@@ -23,6 +23,7 @@
 - [添加 3D 模型提示词（beta）](adding-3d-prompts.md)：3d 类别 5 个 beta solution 的决策树、taxonomy 约定、CLI 食谱与转正条件。
 - [国际化](i18n.md)：`en` Agent 模板、中文人工审阅译文和旧引用兼容性。
 - [发布与验证](release.md)：catalog build、validate、版本与回滚。
+- [做剧 Recipe 路径](drama-recipes.md)：竖屏、漫剧、电影化场景、音频剧和品牌微短剧的语义依赖与门禁。
 - [AI 做剧模块化视觉资产模板 v2](modular-visual-assets-v2.md)：共享词汇、版本/locale/rights/maturity 规则与已实现状态（provider-free 验证通过）。
 - [模块化、分级 CI/CD](delivery/ci-cd.md)：quick、full、integration、release 的触发场景、真实命令和权限边界。
 

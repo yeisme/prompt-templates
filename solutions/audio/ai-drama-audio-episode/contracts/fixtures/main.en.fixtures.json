@@ -1,0 +1,63 @@
+{
+  "schema_version": "promptrepo.fixture-set.v0.1",
+  "fixture_set_id": "audio/ai-drama-audio-episode/main/en",
+  "package_id": "audio",
+  "solution_id": "ai-drama-audio-episode",
+  "version": "1.0.0",
+  "role": "main",
+  "locale": "en",
+  "template": {
+    "ref": "solutions/audio/ai-drama-audio-episode/prompts/main.en.md",
+    "digest": "sha256:064f8b8f127a1ea9c7188e74122fc1fdd86ae16d06b2db2710dc755526640a87"
+  },
+  "contract": {
+    "ref": "solutions/audio/ai-drama-audio-episode/contracts/main.en.json",
+    "digest": "sha256:44bd82076787fbc8afa339135a8b0600ca73bb78c0d44b656a940091c4191eb4"
+  },
+  "document": {
+    "ref": "solutions/audio/ai-drama-audio-episode/contracts/documents/main.en.document.json",
+    "digest": "sha256:4825c9c71a2b6d7fe4aa60c27a41472c0a6b8e7d225a4d36d7567fd3978a910c"
+  },
+  "schema": {
+    "ref": "solutions/audio/ai-drama-audio-episode/contracts/schemas/ai-drama-audio-episode-output-v1.schema.json",
+    "digest": "sha256:f6437e3944e2345c1e60fc1c2c0ed57cf3b94609d7191dffedf18801e0cec691"
+  },
+  "semantic_schema_version": "ai-drama-audio-episode-semantic-output-v1",
+  "validator_command_ref": "audio.ai-drama.episode.v1",
+  "cases": [
+    {
+      "case_id": "unresolved-knowledge-boundary",
+      "kind": "invalid",
+      "profile_id": "audio-drama-v1",
+      "input": {
+        "ref": "solutions/audio/ai-drama-audio-episode/fixtures/main.en/unresolved-knowledge-boundary.input.json",
+        "digest": "sha256:4d728c10b4fd82045832da5a1b412512a0848a42d37a1dfb482cd4b9cc39e5f9",
+        "bytes": 446
+      },
+      "output": {
+        "ref": "solutions/audio/ai-drama-audio-episode/fixtures/main.en/unresolved-knowledge-boundary.output.json",
+        "digest": "sha256:3f779621c648239fe4a7cdf04bdb0622ae6deb87aee83301089500f8c27ad901",
+        "bytes": 430
+      },
+      "expected_codes": [
+        "SPEAKER_KNOWLEDGE_BOUNDARY_UNRESOLVED"
+      ]
+    },
+    {
+      "case_id": "valid-audio-episode",
+      "kind": "valid",
+      "profile_id": "audio-drama-v1",
+      "input": {
+        "ref": "solutions/audio/ai-drama-audio-episode/fixtures/main.en/valid-audio-episode.input.json",
+        "digest": "sha256:9c224de5c5e31ed995f4a577e6bd5f7f5ccbbdac0eb08fc03828807569b12c66",
+        "bytes": 808
+      },
+      "output": {
+        "ref": "solutions/audio/ai-drama-audio-episode/fixtures/main.en/valid-audio-episode.output.json",
+        "digest": "sha256:be838da8d39752c99da4752dba9d324cf064d4c0e25499992e81a5b1553a15ba",
+        "bytes": 690
+      }
+    }
+  ],
+  "digest": "sha256:f46cb3b72130a1b562d3f9e84cb5780a3bc1f047cdf03115cb59f9bccd01ec44"
+}

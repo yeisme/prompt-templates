@@ -1452,7 +1452,7 @@
     "taxonomy_version": "v1"
   },
   "generated_at": "1970-01-01T00:00:00Z",
-  "digest": "sha256:54ab0568aa7139539a647dd7ea61bd47a226d41dbab4db3f3261e5b4314016bd",
+  "digest": "sha256:dc15b9e5ccafebbe6b5cb40888006cf9fdf7fd7cf61866750a477c3e90cc48e9",
   "solutions": [
     {
       "package_id": "3d",
@@ -1787,6 +1787,48 @@
           "locale": "zh-CN",
           "path": "solutions/agent/tool-use-handoff/prompts/main.zh-CN.md",
           "digest": "sha256:de02b9d975091f3df75d526f10956706ce9699407f45f83d032d704a10d8981a"
+        }
+      ]
+    },
+    {
+      "package_id": "audio",
+      "id": "ai-drama-audio-episode",
+      "version": "1.0.0",
+      "digest": "sha256:fb29ef2cfa73320ed0355bd9808a51a5a314a80cadbed624c7692d4b19574d40",
+      "category": "audio",
+      "tags": [
+        "artifact:audio_episode_semantic_proposal",
+        "job:design",
+        "modality:audio",
+        "scenario:audio_drama",
+        "stage:story_development"
+      ],
+      "capabilities": [
+        "audio_drama",
+        "dialogue_review",
+        "semantic_proposal",
+        "sound_design"
+      ],
+      "rights": "internal",
+      "maturity": "exploratory",
+      "locales": {
+        "en": {
+          "title": "AI drama audio episode",
+          "summary": "Plan one audio-drama episode as a provider-neutral semantic sound narrative proposal",
+          "usage": "Use for picture-off comprehension, speaker knowledge boundaries, pacing, sound roles, and reviewable dialogue tests"
+        },
+        "zh-CN": {
+          "title": "AI 做剧音频剧集设计",
+          "summary": "把一集音频剧编译为不绑定 Provider 的语义声音叙事提案",
+          "usage": "中文说明仅供人工审阅；编译使用英文模板"
+        }
+      },
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/audio/ai-drama-audio-episode/prompts/main.en.md",
+          "digest": "sha256:064f8b8f127a1ea9c7188e74122fc1fdd86ae16d06b2db2710dc755526640a87"
         }
       ]
     },

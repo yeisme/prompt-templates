@@ -1,0 +1,41 @@
+{
+  "schema_version": "promptrepo.solution.v0.1",
+  "package_id": "audio",
+  "id": "ai-drama-audio-episode",
+  "version": "1.0.0",
+  "category": "audio",
+  "tags": [
+    "artifact:audio_episode_semantic_proposal",
+    "job:design",
+    "modality:audio",
+    "scenario:audio_drama",
+    "stage:story_development"
+  ],
+  "capabilities": [
+    "audio_drama",
+    "dialogue_review",
+    "semantic_proposal",
+    "sound_design"
+  ],
+  "rights": "internal",
+  "maturity": "exploratory",
+  "locales": {
+    "en": {
+      "title": "AI drama audio episode",
+      "summary": "Plan one audio-drama episode as a provider-neutral semantic sound narrative proposal",
+      "usage": "Use for picture-off comprehension, speaker knowledge boundaries, pacing, sound roles, and reviewable dialogue tests"
+    },
+    "zh-CN": {
+      "title": "AI 做剧音频剧集设计",
+      "summary": "把一集音频剧编译为不绑定 Provider 的语义声音叙事提案",
+      "usage": "中文说明仅供人工审阅；编译使用英文模板"
+    }
+  },
+  "templates": [
+    {
+      "role": "main",
+      "locale": "en",
+      "path": "solutions/audio/ai-drama-audio-episode/prompts/main.en.md"
+    }
+  ]
+}

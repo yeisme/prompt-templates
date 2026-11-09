@@ -1,0 +1,66 @@
+{
+  "schema_version": "promptrepo.tutorial-cases.v1",
+  "ref": "promptrepo://official/audio/ai-drama-audio-episode@1.0.0?locale=en",
+  "role": "main",
+  "template_digest": "sha256:064f8b8f127a1ea9c7188e74122fc1fdd86ae16d06b2db2710dc755526640a87",
+  "contract_digest": "sha256:44bd82076787fbc8afa339135a8b0600ca73bb78c0d44b656a940091c4191eb4",
+  "source_text": "A witness hears a hidden signal in a locked room and must choose whether to reveal it.",
+  "input_notes": {
+    "character_and_dialogue_json": "Two fictional speakers with bounded knowledge and supplied performance markers.",
+    "delivery_target_json": "Headphones with clear speaker separation.",
+    "episode_scope_json": "One short room scene with a hesitation and a choice.",
+    "format_contract_json": "Synthetic audio drama format with picture-off comprehension as the gate.",
+    "output_schema_version": "Fixed to the semantic output contract.",
+    "sound_world_constraints_json": "Room tone, latch, breath; no unbounded music.",
+    "story_context_json": "Synthetic premise and objective; no canonical story state."
+  },
+  "json_required_keys": {
+    "character_and_dialogue_json": [
+      "speakers"
+    ],
+    "delivery_target_json": [
+      "context"
+    ],
+    "episode_scope_json": [
+      "scenes",
+      "duration_s"
+    ],
+    "format_contract_json": [
+      "format",
+      "listener"
+    ],
+    "sound_world_constraints_json": [
+      "allowed"
+    ],
+    "story_context_json": [
+      "premise",
+      "objective"
+    ]
+  },
+  "cases": [
+    {
+      "id": "valid-audio-episode",
+      "kind": "valid",
+      "fixture_case_id": "valid-audio-episode",
+      "fixture_locale": "en",
+      "fixture_input_map": null,
+      "review_checks": [
+        "Picture-off comprehension is explicitly planned.",
+        "No provider, voice asset, canonical or acceptance field is emitted."
+      ]
+    },
+    {
+      "id": "missing-required-input",
+      "kind": "invalid",
+      "inputs": {
+        "output_schema_version": "ai-drama-audio-episode-semantic-output-v1"
+      },
+      "fixture_input_map": null,
+      "expected_code": "INPUT_REQUIRED",
+      "review_checks": [
+        "Missing bounded projections must be supplied before compile."
+      ]
+    }
+  ],
+  "digest": "sha256:587c6002c1886266946a8aded94696169c8b78ac5605240bfd754eb57ea7c10e"
+}

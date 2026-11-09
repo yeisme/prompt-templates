@@ -1,0 +1,29 @@
+{
+  "schema_version": "promptrepo.template-document.v0.1",
+  "package_id": "audio",
+  "solution_id": "ai-drama-audio-episode",
+  "version": "1.0.0",
+  "role": "main",
+  "locale": "en",
+  "template_path": "solutions/audio/ai-drama-audio-episode/prompts/main.en.md",
+  "source_digest": "sha256:064f8b8f127a1ea9c7188e74122fc1fdd86ae16d06b2db2710dc755526640a87",
+  "format": "markdown",
+  "media_type": "text/markdown",
+  "canonicalization": "raw_utf8",
+  "schema": {
+    "ref": "solutions/audio/ai-drama-audio-episode/contracts/schemas/ai-drama-audio-episode-output-v1.schema.json",
+    "digest": "sha256:f6437e3944e2345c1e60fc1c2c0ed57cf3b94609d7191dffedf18801e0cec691"
+  },
+  "required_capabilities": [
+    "audio_drama",
+    "semantic_proposal"
+  ],
+  "selector_kinds": [
+    "heading"
+  ],
+  "limits": {
+    "max_bytes": 2097152,
+    "max_depth": 64
+  },
+  "digest": "sha256:4825c9c71a2b6d7fe4aa60c27a41472c0a6b8e7d225a4d36d7567fd3978a910c"
+}
