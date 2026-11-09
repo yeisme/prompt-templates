@@ -1,0 +1,97 @@
+{
+  "schema_version": "promptrepo.fixture-set.v0.1",
+  "fixture_set_id": "writing/ai-drama-dialogue-engine/main/en",
+  "package_id": "writing",
+  "solution_id": "ai-drama-dialogue-engine",
+  "version": "1.0.0",
+  "role": "main",
+  "locale": "en",
+  "template": {
+    "ref": "solutions/writing/ai-drama-dialogue-engine/prompts/main.en.md",
+    "digest": "sha256:395a738d8593a7c553913e8e3e7f3cf5677d29bee54ac434d67e16d1df2c3162"
+  },
+  "contract": {
+    "ref": "solutions/writing/ai-drama-dialogue-engine/contracts/main.en.json",
+    "digest": "sha256:be94bdd9f81e55bdd0dd047565acf107fbc6b64e11f258d9d69a192114e0d5e2"
+  },
+  "document": {
+    "ref": "solutions/writing/ai-drama-dialogue-engine/contracts/documents/main.en.document.json",
+    "digest": "sha256:ecc98984ee3e93651b86b19d65e732e34d2b6997147b4901b26177e93738dd9c"
+  },
+  "schema": {
+    "ref": "solutions/writing/ai-drama-dialogue-engine/contracts/schemas/ai-drama-dialogue-engine-semantic-output-v1.schema.json",
+    "digest": "sha256:0a23602b8fd2787035240776ecfb35d59fb921411fe658387b87d23679af4618"
+  },
+  "compiler_profile": {
+    "ref": "solutions/writing/ai-drama-dialogue-engine/contracts/compilers/ai-drama-dialogue-engine.semantic-proposal.v1.json",
+    "digest": "sha256:891a77e81fdbd98c62d38c238b304d52034d95ec414d03d1d3fd6f764c181d66"
+  },
+  "semantic_schema_version": "ai-drama-dialogue-engine-semantic-output-v1",
+  "validator_command_ref": "writing.dialogue.semantic-proposal.v1",
+  "cases": [
+    {
+      "case_id": "failed-dialogue-live-test",
+      "kind": "valid",
+      "profile_id": "dialogue-planning-v1",
+      "input": {
+        "ref": "solutions/writing/ai-drama-dialogue-engine/fixtures/main.en/failed-dialogue-live-test.input.json",
+        "digest": "sha256:dce8d94a7ed2e74c73e9b908c2c1d08ba3d782dc39e22b0fcd41d6dca25b0aa9",
+        "bytes": 1044
+      },
+      "output": {
+        "ref": "solutions/writing/ai-drama-dialogue-engine/fixtures/main.en/failed-dialogue-live-test.output.json",
+        "digest": "sha256:44e373edf1ad1a02727cfc645f12b3a1eb2e7deeb896598b2154840894fffe64",
+        "bytes": 2777
+      }
+    },
+    {
+      "case_id": "missing-character-engine",
+      "kind": "invalid",
+      "profile_id": "dialogue-planning-v1",
+      "input": {
+        "ref": "solutions/writing/ai-drama-dialogue-engine/fixtures/main.en/missing-character-engine.input.json",
+        "digest": "sha256:5809a1897c558fad6a73ee671575b4ff6f6c1b2335b04a597a44de03caab1cb9",
+        "bytes": 812
+      },
+      "output": {
+        "ref": "solutions/writing/ai-drama-dialogue-engine/fixtures/main.en/missing-character-engine.output.json",
+        "digest": "sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "bytes": 2
+      },
+      "expected_codes": [
+        "INPUT_REQUIRED"
+      ]
+    },
+    {
+      "case_id": "unknown-knowledge-boundary",
+      "kind": "valid",
+      "profile_id": "dialogue-planning-v1",
+      "input": {
+        "ref": "solutions/writing/ai-drama-dialogue-engine/fixtures/main.en/unknown-knowledge-boundary.input.json",
+        "digest": "sha256:9a70022e0ab7e539685997d16f5b272f348f888ba2a0bd28b3caaa8939ccf9fd",
+        "bytes": 1084
+      },
+      "output": {
+        "ref": "solutions/writing/ai-drama-dialogue-engine/fixtures/main.en/unknown-knowledge-boundary.output.json",
+        "digest": "sha256:35404b8a8e905fd9704c5dbf0bb0f9c074318f9bd0044e5422c786ddb8532455",
+        "bytes": 2699
+      }
+    },
+    {
+      "case_id": "valid-dialogue-plan",
+      "kind": "valid",
+      "profile_id": "dialogue-planning-v1",
+      "input": {
+        "ref": "solutions/writing/ai-drama-dialogue-engine/fixtures/main.en/valid-dialogue-plan.input.json",
+        "digest": "sha256:9780763a612efc581d5ce5beb71d26b8f449958a0eb0cb04090d07a7bab9efb9",
+        "bytes": 1079
+      },
+      "output": {
+        "ref": "solutions/writing/ai-drama-dialogue-engine/fixtures/main.en/valid-dialogue-plan.output.json",
+        "digest": "sha256:358f8fa5f106c3232987be1b1cfb77839b0e8142a27c506876f2345a9b1457a0",
+        "bytes": 2472
+      }
+    }
+  ],
+  "digest": "sha256:a63b5bf48996139534571f3dd8f017bbcefd879a1e104959146e62318ca55419"
+}

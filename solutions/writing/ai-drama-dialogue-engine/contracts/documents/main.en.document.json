@@ -1,0 +1,33 @@
+{
+  "schema_version": "promptrepo.template-document.v0.1",
+  "package_id": "writing",
+  "solution_id": "ai-drama-dialogue-engine",
+  "version": "1.0.0",
+  "role": "main",
+  "locale": "en",
+  "template_path": "solutions/writing/ai-drama-dialogue-engine/prompts/main.en.md",
+  "source_digest": "sha256:395a738d8593a7c553913e8e3e7f3cf5677d29bee54ac434d67e16d1df2c3162",
+  "format": "markdown",
+  "media_type": "text/markdown",
+  "canonicalization": "raw_utf8",
+  "schema": {
+    "ref": "solutions/writing/ai-drama-dialogue-engine/contracts/schemas/ai-drama-dialogue-engine-semantic-output-v1.schema.json",
+    "digest": "sha256:0a23602b8fd2787035240776ecfb35d59fb921411fe658387b87d23679af4618"
+  },
+  "compiler_profile": {
+    "ref": "solutions/writing/ai-drama-dialogue-engine/contracts/compilers/ai-drama-dialogue-engine.semantic-proposal.v1.json",
+    "digest": "sha256:891a77e81fdbd98c62d38c238b304d52034d95ec414d03d1d3fd6f764c181d66"
+  },
+  "required_capabilities": [
+    "dialogue",
+    "semantic_proposal"
+  ],
+  "selector_kinds": [
+    "heading"
+  ],
+  "limits": {
+    "max_bytes": 2097152,
+    "max_depth": 64
+  },
+  "digest": "sha256:ecc98984ee3e93651b86b19d65e732e34d2b6997147b4901b26177e93738dd9c"
+}

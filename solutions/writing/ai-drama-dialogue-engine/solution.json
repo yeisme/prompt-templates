@@ -1,0 +1,43 @@
+{
+  "schema_version": "promptrepo.solution.v0.1",
+  "package_id": "writing",
+  "id": "ai-drama-dialogue-engine",
+  "version": "1.0.0",
+  "category": "writing",
+  "tags": [
+    "artifact:semantic_proposal",
+    "category:writing",
+    "domain:drama",
+    "job:dialogue_planning",
+    "modality:spoken_dialogue",
+    "modality:text"
+  ],
+  "capabilities": [
+    "dialogue",
+    "knowledge_boundary",
+    "live_test",
+    "semantic_proposal",
+    "voice",
+    "writing"
+  ],
+  "rights": "internal",
+  "maturity": "exploratory",
+  "locales": {
+    "en": {
+      "title": "AI drama dialogue engine",
+      "summary": "Plan character voice, dialogue turns, subtext, information release, and a bounded live test as a semantic proposal"
+    },
+    "zh-CN": {
+      "title": "AI 做剧对白引擎",
+      "summary": "把人物声音、对白轮次、潜台词与信息释放整理为语义提案",
+      "usage": "用于写作与对白人工审阅；中文仅供人工审阅，不作为可编译模板"
+    }
+  },
+  "templates": [
+    {
+      "role": "main",
+      "locale": "en",
+      "path": "solutions/writing/ai-drama-dialogue-engine/prompts/main.en.md"
+    }
+  ]
+}

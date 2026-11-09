@@ -1,0 +1,88 @@
+{
+  "schema_version": "promptrepo.tutorial-cases.v1",
+  "ref": "promptrepo://official/writing/ai-drama-dialogue-engine@1.0.0?locale=en",
+  "role": "main",
+  "template_digest": "sha256:395a738d8593a7c553913e8e3e7f3cf5677d29bee54ac434d67e16d1df2c3162",
+  "contract_digest": "sha256:be94bdd9f81e55bdd0dd047565acf107fbc6b64e11f258d9d69a192114e0d5e2",
+  "source_text": "林舟在旧车站发现一封未寄出的信；他想联系写信人，但只知道信封上的旧地址。",
+  "input_notes": {
+    "character_engine_json": "案例使用虚构人物声音投影；真实使用由消费方 owner 审阅。",
+    "dialogue_language": "案例使用 zh-CN；真实语言由用户确认。",
+    "knowledge_boundary_json": "案例明确区分已知、未知和未决知识；不得用推测补齐。",
+    "output_schema_version": "固定为本模板的语义输出版本。",
+    "scene_or_episode_contract_json": "案例使用虚构场景节拍与出口状态；不代表 canonical 剧本。",
+    "task_delta_json": "案例覆盖正常规划、知识边界未决和失败 live test 三种状态。",
+    "voice_constraints_json": "案例使用最小、可朗读的声音约束。"
+  },
+  "json_required_keys": {
+    "character_engine_json": [
+      "characters"
+    ],
+    "knowledge_boundary_json": [
+      "lin",
+      "gu"
+    ],
+    "scene_or_episode_contract_json": [
+      "goal",
+      "beats",
+      "exit_state"
+    ],
+    "task_delta_json": [
+      "scope",
+      "preserve"
+    ]
+  },
+  "cases": [
+    {
+      "id": "failed-dialogue-live-test",
+      "kind": "valid",
+      "fixture_case_id": "failed-dialogue-live-test",
+      "fixture_locale": "en",
+      "fixture_input_map": null,
+      "review_checks": [
+        "保留 failed 状态，不把声音不可区分误报为通过。",
+        "输出只包含语义提案字段，不包含 canonical refs、digests、provider 或 tool 字段。"
+      ]
+    },
+    {
+      "id": "missing-character-engine",
+      "kind": "invalid",
+      "inputs": {
+        "dialogue_language": "zh-CN",
+        "knowledge_boundary_json": "{\"lin\":{\"known\":[\"the letter exists\"]},\"gu\":{\"known\":[\"the address is old\"]}}",
+        "output_schema_version": "ai-drama-dialogue-engine-semantic-output-v1",
+        "scene_or_episode_contract_json": "{\"goal\":\"decide whether to verify the old address\",\"beats\":[\"find the letter\"],\"exit_state\":\"the address becomes the next action\"}",
+        "task_delta_json": "{\"scope\":[\"station-01\"],\"preserve\":[\"writer identity remains unknown\"]}",
+        "voice_constraints_json": "{\"global\":[\"no exposition dump\"]}"
+      },
+      "fixture_input_map": null,
+      "expected_code": "INPUT_REQUIRED",
+      "review_checks": [
+        "缺少 character_engine_json 时必须先补齐人物声音与压力投影。"
+      ]
+    },
+    {
+      "id": "unknown-knowledge-boundary",
+      "kind": "valid",
+      "fixture_case_id": "unknown-knowledge-boundary",
+      "fixture_locale": "en",
+      "fixture_input_map": null,
+      "review_checks": [
+        "知识归属不明时使用 unknown 并提出最小确认动作。",
+        "不得让角色确认投影没有提供的写信人位置。"
+      ]
+    },
+    {
+      "id": "valid-dialogue-plan",
+      "kind": "valid",
+      "fixture_case_id": "valid-dialogue-plan",
+      "fixture_locale": "en",
+      "fixture_input_map": null,
+      "review_checks": [
+        "声音规则、轮次策略、潜台词和信息释放顺序均有语义内容。",
+        "未执行 live test 时保持 unknown，并给出 provider-free 朗读下一步。"
+      ]
+    }
+  ],
+  "digest": "sha256:7bf4cf60c4050f98d96e83c584f33746baa56c68ddabec83813891c9a81fb9cd"
+}

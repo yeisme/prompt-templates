@@ -1,0 +1,1 @@
+{"constraints":{"body_fields_only":true,"forbidden_fields":["canonical_ref","digest","accepted","provider","credential","tool","chain_of_thought"]},"id":"ai-drama-dialogue-engine.semantic-proposal.v1","input_mode":"template-contract","output_media_type":"application/json","provider_calls":0,"schema_version":"promptrepo.compiler-profile.v1","selector":"semantic_proposal"}

@@ -1,0 +1,130 @@
+{
+  "schema_version": "promptrepo.template-contract.v0.1",
+  "package_id": "writing",
+  "solution_id": "ai-drama-dialogue-engine",
+  "version": "1.0.0",
+  "role": "main",
+  "locale": "en",
+  "template_path": "solutions/writing/ai-drama-dialogue-engine/prompts/main.en.md",
+  "template_digest": "sha256:395a738d8593a7c553913e8e3e7f3cf5677d29bee54ac434d67e16d1df2c3162",
+  "digest": "sha256:be94bdd9f81e55bdd0dd047565acf107fbc6b64e11f258d9d69a192114e0d5e2",
+  "license": "internal",
+  "permissions": [
+    "execute_requires_review",
+    "preview"
+  ],
+  "inputs": [
+    {
+      "name": "character_engine_json",
+      "type": "string",
+      "required": true,
+      "min_length": 2,
+      "max_length": 131072,
+      "labels": {
+        "en": "Character engine projection",
+        "zh-CN": "人物引擎投影"
+      },
+      "descriptions": {
+        "en": "Owner-screened character voice, motives, and pressure responses as JSON text",
+        "zh-CN": "由 owner 筛选的人物声音、动机与压力反应 JSON 文本"
+      },
+      "sensitivity": "sensitive"
+    },
+    {
+      "name": "dialogue_language",
+      "type": "string",
+      "required": true,
+      "default": "zh-CN",
+      "min_length": 2,
+      "max_length": 16,
+      "labels": {
+        "en": "Dialogue language",
+        "zh-CN": "对白语言"
+      },
+      "descriptions": {
+        "en": "BCP 47 language for the planned dialogue",
+        "zh-CN": "规划对白使用的 BCP 47 语言"
+      }
+    },
+    {
+      "name": "knowledge_boundary_json",
+      "type": "string",
+      "required": true,
+      "min_length": 2,
+      "max_length": 131072,
+      "labels": {
+        "en": "Knowledge boundary",
+        "zh-CN": "知识边界"
+      },
+      "descriptions": {
+        "en": "Per-speaker known, unknown, and not-yet-knowable facts as JSON text",
+        "zh-CN": "每个说话者已知、未知与当前不可知事实 JSON 文本"
+      },
+      "sensitivity": "sensitive"
+    },
+    {
+      "name": "output_schema_version",
+      "type": "enum",
+      "required": true,
+      "enum": [
+        "ai-drama-dialogue-engine-semantic-output-v1"
+      ],
+      "labels": {
+        "en": "Output schema version",
+        "zh-CN": "输出 Schema 版本"
+      },
+      "descriptions": {
+        "en": "Locked semantic output schema for this template",
+        "zh-CN": "本模板锁定的语义输出 Schema"
+      }
+    },
+    {
+      "name": "scene_or_episode_contract_json",
+      "type": "string",
+      "required": true,
+      "min_length": 2,
+      "max_length": 131072,
+      "labels": {
+        "en": "Scene or episode contract",
+        "zh-CN": "场景或分集合约"
+      },
+      "descriptions": {
+        "en": "Scene or episode goals, beats, information constraints, and exit state as JSON text",
+        "zh-CN": "场景或分集目标、节拍、信息约束与出口状态 JSON 文本"
+      },
+      "sensitivity": "sensitive"
+    },
+    {
+      "name": "task_delta_json",
+      "type": "string",
+      "required": true,
+      "min_length": 2,
+      "max_length": 65536,
+      "labels": {
+        "en": "Task delta",
+        "zh-CN": "任务增量"
+      },
+      "descriptions": {
+        "en": "This round scope, preserves, and decisions as JSON text",
+        "zh-CN": "本轮范围、保留项与待决策事项 JSON 文本"
+      },
+      "sensitivity": "sensitive"
+    },
+    {
+      "name": "voice_constraints_json",
+      "type": "string",
+      "required": true,
+      "min_length": 2,
+      "max_length": 65536,
+      "labels": {
+        "en": "Voice constraints",
+        "zh-CN": "声音约束"
+      },
+      "descriptions": {
+        "en": "Observable rhythm, vocabulary, avoidance, and forbidden phrasing constraints as JSON text",
+        "zh-CN": "可观察节奏、词汇、回避方式与禁用表达约束 JSON 文本"
+      },
+      "sensitivity": "sensitive"
+    }
+  ]
+}

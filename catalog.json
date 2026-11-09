@@ -1452,7 +1452,7 @@
     "taxonomy_version": "v1"
   },
   "generated_at": "1970-01-01T00:00:00Z",
-  "digest": "sha256:6dd00593b924b822447654e159fc9cc36ef4eba6be238e89e59224a39b2179f6",
+  "digest": "sha256:54ab0568aa7139539a647dd7ea61bd47a226d41dbab4db3f3261e5b4314016bd",
   "solutions": [
     {
       "package_id": "3d",
@@ -5225,6 +5225,50 @@
           "locale": "en",
           "path": "solutions/writing/ai-drama-critic-review/prompts/main.en.md",
           "digest": "sha256:2949519f18eec09d6a14844a8d30629f5bfe47b8650678205abc2e6523d7813e"
+        }
+      ]
+    },
+    {
+      "package_id": "writing",
+      "id": "ai-drama-dialogue-engine",
+      "version": "1.0.0",
+      "digest": "sha256:ad30ffbd0be6dc7fff6bedc3e7967ca8ba10ac06546110f97bb732a3f88c6be5",
+      "category": "writing",
+      "tags": [
+        "artifact:semantic_proposal",
+        "category:writing",
+        "domain:drama",
+        "job:dialogue_planning",
+        "modality:spoken_dialogue",
+        "modality:text"
+      ],
+      "capabilities": [
+        "dialogue",
+        "knowledge_boundary",
+        "live_test",
+        "semantic_proposal",
+        "voice",
+        "writing"
+      ],
+      "rights": "internal",
+      "maturity": "exploratory",
+      "locales": {
+        "en": {
+          "title": "AI drama dialogue engine",
+          "summary": "Plan character voice, dialogue turns, subtext, information release, and a bounded live test as a semantic proposal"
+        },
+        "zh-CN": {
+          "title": "AI 做剧对白引擎",
+          "summary": "把人物声音、对白轮次、潜台词与信息释放整理为语义提案",
+          "usage": "用于写作与对白人工审阅；中文仅供人工审阅，不作为可编译模板"
+        }
+      },
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/writing/ai-drama-dialogue-engine/prompts/main.en.md",
+          "digest": "sha256:395a738d8593a7c553913e8e3e7f3cf5677d29bee54ac434d67e16d1df2c3162"
         }
       ]
     },
