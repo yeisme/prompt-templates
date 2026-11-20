@@ -1,0 +1,79 @@
+{
+  "schema_version": "promptrepo.template-contract.v0.1",
+  "package_id": "image",
+  "solution_id": "gif-sticker-atlas",
+  "version": "1.0.0",
+  "role": "main",
+  "locale": "en",
+  "template_path": "solutions/image/gif-sticker-atlas/prompts/main.en.md",
+  "template_digest": "sha256:153257bcbebebb6c211c72d063ac350d8816e2fd3cec86d877f8334593205da6",
+  "digest": "sha256:9e1725b225b0cbc07dc2d37f83015a14fd2e873b9b4e013440ff194126783bec",
+  "license": "internal",
+  "permissions": [
+    "execute_requires_review",
+    "preview"
+  ],
+  "inputs": [
+    {
+      "name": "character",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "a round blue-haired whale mascot with a small sailor collar"
+      ],
+      "labels": {
+        "en": "Character",
+        "zh-CN": "角色"
+      },
+      "descriptions": {
+        "en": "One-line character description matching the reference",
+        "zh-CN": "与参考图一致的角色一句话"
+      }
+    },
+    {
+      "name": "reference_binding",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "the uploaded character reference image attached at generation time"
+      ],
+      "labels": {
+        "en": "Reference binding note",
+        "zh-CN": "参考图绑定说明"
+      },
+      "descriptions": {
+        "en": "How the reference is attached, or 'no reference image, design from description'",
+        "zh-CN": "参考图如何附加；无参考图时写 no reference image, design from description"
+      }
+    },
+    {
+      "name": "sticker_lines",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "1. got it\n2. nice\n3. hug\n4. good night\n5. thanks\n6. wait\n7. on my way\n8. no\n9. yes\n10. sleepy\n11. angry\n12. crying\n13. cheers\n14. working\n15. bye\n16. love you"
+      ],
+      "labels": {
+        "en": "Sticker lines",
+        "zh-CN": "台词清单"
+      },
+      "descriptions": {
+        "en": "Exactly 16 chat lines, one per line, in reading order",
+        "zh-CN": "正好 16 句聊天台词，每行一句，按阅读顺序"
+      }
+    },
+    {
+      "name": "style_direction",
+      "type": "string",
+      "default": "Clean chibi pixel art: crisp pixel edges, readable silhouettes, one consistent pixel scale, no soft painterly rendering.",
+      "labels": {
+        "en": "Style direction",
+        "zh-CN": "风格方向"
+      },
+      "descriptions": {
+        "en": "Look of the atlas; defaults to clean chibi pixel art",
+        "zh-CN": "图集画风；默认干净的 Q 版像素风"
+      }
+    }
+  ]
+}

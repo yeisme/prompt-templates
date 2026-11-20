@@ -1,0 +1,7 @@
+# 任务：官方做剧 Recipe 合同 v1
+
+- [ ] T1 Owner: data/yeisme-prompt-templates；Lane: contract；Dependencies: none。确认 `DramaRecipeDescriptor v1` 字段与现有 `promptrepo.recipe.v0.1` 的兼容投影。Acceptance: 不改写既有 exact ref/digest；Validation: `openspec validate --all --strict`；Failure re-check: 缺字段返回 unknown/needs_contract。
+- [ ] T2 Owner: data/yeisme-prompt-templates；Lane: conformance；Dependencies: T1。为三个 proof-slice Recipe 建立 exact ref、contract、step output、stage、artifact 与 format gate 对照表。Acceptance: manga/vertical/audio 三条链分别可审阅；Validation: provider-free recipe conformance；Failure re-check: semantic_alignment_only 不得升级为 exact。
+- [ ] T3 Owner: data/yeisme-prompt-templates；Lane: documentation；Dependencies: T1,T2。更新 `docs/drama-recipes.md`，补充 owner、side-effect、invalidation、recovery 和 maturity 说明。Acceptance: 文档不把 compile 写成执行；Validation: Markdown/link check；Failure re-check: 以现有 owner contracts 为准。
+- [ ] T4 Owner: backend-server/template-registry；Lane: registry-handoff；Dependencies: T1,T2。为后续 Registry projection 提供 Recipe inspect/validate/plan 的 owner change 入口。Acceptance: provider-free，正文和用户输入不进入普通输出；Validation: Template Registry owner tests；Failure re-check: 当前命令不足时保持 planned，不手写 catalog。
+- [ ] T5 Owner: data/yeisme-prompt-templates；Lane: closeout；Dependencies: T1,T2,T3。运行内容仓 strict validation、catalog build/validate，并交接到根 `drama-skill-template-integration-management-v1` 的 T4/T6。Acceptance: 结果只报告规格/语义 conformance，不报告 Provider 或生产完成；Validation: documented commands；Failure re-check: 保留独立 blocker。

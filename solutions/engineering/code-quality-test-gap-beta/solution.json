@@ -26,9 +26,9 @@
       "usage": "Use after a code quality review to plan validation."
     },
     "zh-CN": {
-      "title": "Code quality test-gap analysis",
-      "summary": "Identify evidence-backed test gaps and verification priorities from a code review.",
-      "usage": "中文仅供人工审阅；编译使用英文模板。"
+      "title": "代码质量测试缺口分析",
+      "summary": "从代码审查中识别有证据支持的测试缺口和验证优先级。",
+      "usage": "在代码质量审查后用于规划验证。"
     }
   },
   "templates": [

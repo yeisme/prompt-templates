@@ -16,11 +16,11 @@
   },
   "document": {
     "ref": "solutions/engineering/code-quality-refactor-plan-beta/contracts/documents/main.en.document.json",
-    "digest": "sha256:3946022c961cb08d2f6820660f6eb18bc8d6f26ac6471d1a13fe6e0ac418958a"
+    "digest": "sha256:c843825b6cc6c54a4c02ed07ada7c6c380c94156fbb03075d670c736b526a543"
   },
   "schema": {
     "ref": "solutions/engineering/code-quality-refactor-plan-beta/contracts/schemas/code-quality-refactor-plan-output-v1.schema.json",
-    "digest": "sha256:f8aab479ee90077b7e8cc3fe8d45881438107f06b4465e705d6f6f08eb6f40fe"
+    "digest": "sha256:14297632ea0713961cfa5ee0588b183aec5129a76e57126362a33a16e1bfeaf7"
   },
   "semantic_schema_version": "code_quality_refactor_plan_output.v1",
   "validator_command_ref": "template-registry.schema.code_quality_refactor_plan_output.v1",
@@ -54,10 +54,10 @@
       },
       "output": {
         "ref": "solutions/engineering/code-quality-refactor-plan-beta/fixtures/main.en/valid-basic.output.json",
-        "digest": "sha256:2b8ea834ecb42aa2b8116e7219c954b07e204ea56ff0f23e51e0ce19889b06dd",
-        "bytes": 1008
+        "digest": "sha256:c5c313019fd36db15b848091232347f521aad0e5eac10842d545c22a468319f0",
+        "bytes": 1374
       }
     }
   ],
-  "digest": "sha256:c4c9c4cd743dd31f1bb869d96f794374f9960e9b22d79b75edaea1ad47691cac"
+  "digest": "sha256:c88d56cba6ae50e19a271bf39f1b34710b4df3751e0f81cebd67db74619fb3a4"
 }

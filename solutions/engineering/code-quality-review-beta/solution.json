@@ -26,9 +26,9 @@
       "usage": "Use for provider-neutral code change review."
     },
     "zh-CN": {
-      "title": "Code quality review",
-      "summary": "Review bounded code changes with evidence-backed findings and safe verification.",
-      "usage": "中文仅供人工审阅；编译使用英文模板。"
+      "title": "代码质量审查",
+      "summary": "基于证据审查有界代码变更并提供安全验证。",
+      "usage": "用于 provider-neutral 的代码变更审查。"
     }
   },
   "templates": [

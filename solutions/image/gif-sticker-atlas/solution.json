@@ -1,0 +1,42 @@
+{
+  "schema_version": "promptrepo.solution.v0.1",
+  "package_id": "image",
+  "id": "gif-sticker-atlas",
+  "version": "1.0.0",
+  "category": "image",
+  "tags": [
+    "artifact:sprite_atlas",
+    "category:image",
+    "constraint:transparency",
+    "job:generate",
+    "modality:image",
+    "scenario:chat_sticker",
+    "stage:prompt_generation"
+  ],
+  "capabilities": [
+    "image",
+    "negative_prompt_governance",
+    "sprite_grid_contract"
+  ],
+  "rights": "internal",
+  "maturity": "exploratory",
+  "locales": {
+    "en": {
+      "title": "Chat Sticker Sprite Atlas (4x4, transparent)",
+      "summary": "Render one transparent 4x4 chat-sticker sprite atlas of a character, one distinct pose per cell and no lettering, for a coded GIF sticker pack",
+      "usage": "Bind the character, the exact 16 chat lines in reading order, and a reference note; compose captions and motion later in code"
+    },
+    "zh-CN": {
+      "title": "聊天表情精灵图集（4×4 透明）",
+      "summary": "把角色画成一张 4×4 透明聊天表情图集，每格一个不同姿势且不含文字，供代码合成 GIF 表情包",
+      "usage": "绑定角色、按阅读顺序排列的 16 句台词和参考图说明；台词与动作稍后用代码合成"
+    }
+  },
+  "templates": [
+    {
+      "role": "main",
+      "locale": "en",
+      "path": "solutions/image/gif-sticker-atlas/prompts/main.en.md"
+    }
+  ]
+}

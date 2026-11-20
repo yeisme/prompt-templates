@@ -12,7 +12,7 @@
   "canonicalization": "raw_utf8",
   "schema": {
     "ref": "solutions/engineering/code-quality-refactor-plan-beta/contracts/schemas/code-quality-refactor-plan-output-v1.schema.json",
-    "digest": "sha256:f8aab479ee90077b7e8cc3fe8d45881438107f06b4465e705d6f6f08eb6f40fe"
+    "digest": "sha256:14297632ea0713961cfa5ee0588b183aec5129a76e57126362a33a16e1bfeaf7"
   },
   "required_capabilities": [
     "code_quality_refactor_plan"
@@ -24,5 +24,5 @@
     "max_bytes": 2097152,
     "max_depth": 64
   },
-  "digest": "sha256:3946022c961cb08d2f6820660f6eb18bc8d6f26ac6471d1a13fe6e0ac418958a"
+  "digest": "sha256:c843825b6cc6c54a4c02ed07ada7c6c380c94156fbb03075d670c736b526a543"
 }

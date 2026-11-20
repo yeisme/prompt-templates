@@ -26,9 +26,9 @@
       "usage": "Use to produce a safe plan without editing source code."
     },
     "zh-CN": {
-      "title": "Code quality refactor plan",
-      "summary": "Turn review findings and test gaps into a minimal confirmed refactor plan.",
-      "usage": "中文仅供人工审阅；编译使用英文模板。"
+      "title": "代码质量重构计划",
+      "summary": "将审查发现和测试缺口转化为最小、需确认的重构计划。",
+      "usage": "用于生成不修改源代码的安全计划。"
     }
   },
   "templates": [
