@@ -1,0 +1,145 @@
+{
+  "schema_version": "promptrepo.template-contract.v0.1",
+  "package_id": "image",
+  "solution_id": "costume-gallery-secondary-style",
+  "version": "1.0.0",
+  "role": "main",
+  "locale": "en",
+  "template_path": "solutions/image/costume-gallery-secondary-style/prompts/main.en.md",
+  "template_digest": "sha256:b1e7154a9b2b805e017f285aebebe0901405bf27b6d5529917e99e7d3ef894ba",
+  "digest": "sha256:b7ae5257ef9055407f0fd1b828311e081efa0e717e2cdca961afacbddb4c4941",
+  "license": "internal",
+  "permissions": [
+    "execute_requires_review",
+    "preview"
+  ],
+  "inputs": [
+    {
+      "name": "garment_name",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "knit top and denim skirt"
+      ],
+      "labels": {
+        "en": "Garment name",
+        "zh-CN": "服装名称"
+      },
+      "descriptions": {
+        "en": "Structured garment name",
+        "zh-CN": "结构化服装名称"
+      }
+    },
+    {
+      "name": "output_language",
+      "type": "string",
+      "examples": [
+        "English"
+      ],
+      "labels": {
+        "en": "Output language",
+        "zh-CN": "输出语言"
+      },
+      "descriptions": {
+        "en": "Language for surrounding prose",
+        "zh-CN": "周边说明语言"
+      }
+    },
+    {
+      "name": "prompt_keywords",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "ivory knit denim skirt"
+      ],
+      "labels": {
+        "en": "English prompt keywords",
+        "zh-CN": "英文提示词关键词"
+      },
+      "descriptions": {
+        "en": "Paired English keyword fragment",
+        "zh-CN": "配对的英文关键词片段"
+      }
+    },
+    {
+      "name": "style_tags",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "象牙白, 针织, 牛仔"
+      ],
+      "labels": {
+        "en": "Chinese style facets",
+        "zh-CN": "中文风格标签"
+      },
+      "descriptions": {
+        "en": "Chinese labels joined for filtering and review",
+        "zh-CN": "用于筛选和审阅的中文标签"
+      }
+    },
+    {
+      "name": "style_variant",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "default"
+      ],
+      "labels": {
+        "en": "Style variant",
+        "zh-CN": "风格变体"
+      },
+      "descriptions": {
+        "en": "Named style variant of the wardrobe asset",
+        "zh-CN": "服装资产的命名风格变体"
+      }
+    },
+    {
+      "name": "subject",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "adult fictional subject"
+      ],
+      "labels": {
+        "en": "Subject",
+        "zh-CN": "主体"
+      },
+      "descriptions": {
+        "en": "A fictional subject description",
+        "zh-CN": "虚构主体描述"
+      }
+    },
+    {
+      "name": "view_angle",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "front"
+      ],
+      "labels": {
+        "en": "Camera/view angle",
+        "zh-CN": "镜头视角"
+      },
+      "descriptions": {
+        "en": "Camera/view layer kept separate from style",
+        "zh-CN": "与风格层分开的镜头或视角层"
+      }
+    },
+    {
+      "name": "wardrobe_category",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "seasonal"
+      ],
+      "labels": {
+        "en": "Wardrobe category",
+        "zh-CN": "服装大类"
+      },
+      "descriptions": {
+        "en": "Seasonal, historical, anime or secondary-style category",
+        "zh-CN": "季节、历代、动漫或二次元大类"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "promptrepo.solution.v0.1",
+  "package_id": "image",
+  "id": "pose-gallery-seated",
+  "version": "1.0.0",
+  "category": "image",
+  "tags": [
+    "artifact:pose_prompt",
+    "asset:pose",
+    "category:image",
+    "job:compile",
+    "modality:image",
+    "view:angle"
+  ],
+  "capabilities": [
+    "image",
+    "pose_dimensions",
+    "prompt_compilation"
+  ],
+  "rights": "internal",
+  "maturity": "exploratory",
+  "locales": {
+    "en": {
+      "title": "Seated pose dimension family",
+      "summary": "Seated and grounded pose family compiled from source dimensions and naming rules without source media.",
+      "usage": "Provider-neutral image prompt compilation with explicit source dimensions, style variants and view layers."
+    },
+    "zh-CN": {
+      "title": "坐姿维度模板族",
+      "summary": "按坐姿及接地姿势的体系、分类、角度与姿势名称编译可组合的图像提示片段。",
+      "usage": "中文维度用于筛选与审阅，英文模板用于 Agent 编译。"
+    }
+  },
+  "templates": [
+    {
+      "role": "main",
+      "locale": "en",
+      "path": "solutions/image/pose-gallery-seated/prompts/main.en.md"
+    }
+  ]
+}

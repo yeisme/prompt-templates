@@ -1,0 +1,41 @@
+{
+  "schema_version": "promptrepo.solution.v0.1",
+  "package_id": "image",
+  "id": "costume-gallery-anime",
+  "version": "1.0.0",
+  "category": "image",
+  "tags": [
+    "artifact:costume_prompt",
+    "asset:costume",
+    "category:image",
+    "job:compile",
+    "modality:image",
+    "view:angle"
+  ],
+  "capabilities": [
+    "costume_dimensions",
+    "image",
+    "prompt_compilation"
+  ],
+  "rights": "internal",
+  "maturity": "exploratory",
+  "locales": {
+    "en": {
+      "title": "Anime costume dimension family",
+      "summary": "Anime costume family carrying category, facets and paired English prompt fragments.",
+      "usage": "Provider-neutral image prompt compilation with explicit source dimensions, style variants and view layers."
+    },
+    "zh-CN": {
+      "title": "动漫服装维度模板族",
+      "summary": "以动漫服装为大类，保留中文分类、标签与英文关键词片段。",
+      "usage": "中文维度用于筛选与审阅，英文模板用于 Agent 编译。"
+    }
+  },
+  "templates": [
+    {
+      "role": "main",
+      "locale": "en",
+      "path": "solutions/image/costume-gallery-anime/prompts/main.en.md"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "digest": "sha256:4de1dd84caf00e717596ebc9ffccd41e6bac105983d7646ada7796c74071a797",
+  "digest": "sha256:1cfc4acb3bd539ad5bb359cedd4fed69f97abc3b21524f8dbc40621a18ad95a0",
   "discovery": [
     {
       "package_id": "3d",
@@ -2380,6 +2380,174 @@
     },
     {
       "capabilities": [
+        "costume_dimensions",
+        "image",
+        "prompt_compilation"
+      ],
+      "category": "image",
+      "digest": "sha256:eed02931016f454283055bc08b6ca717bf303d8f2840f41af68693bc5bea0ec0",
+      "id": "costume-gallery-anime",
+      "locales": {
+        "en": {
+          "title": "Anime costume dimension family",
+          "summary": "Anime costume family carrying category, facets and paired English prompt fragments.",
+          "usage": "Provider-neutral image prompt compilation with explicit source dimensions, style variants and view layers."
+        },
+        "zh-CN": {
+          "title": "动漫服装维度模板族",
+          "summary": "以动漫服装为大类，保留中文分类、标签与英文关键词片段。",
+          "usage": "中文维度用于筛选与审阅，英文模板用于 Agent 编译。"
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:costume_prompt",
+        "asset:costume",
+        "category:image",
+        "job:compile",
+        "modality:image",
+        "view:angle"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/costume-gallery-anime/prompts/main.en.md",
+          "digest": "sha256:b1e7154a9b2b805e017f285aebebe0901405bf27b6d5529917e99e7d3ef894ba"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "costume_dimensions",
+        "image",
+        "prompt_compilation"
+      ],
+      "category": "image",
+      "digest": "sha256:72b6cb993eedf678be382a20aacb1151e9ee7472a4910ba8da858398f9b1e5a4",
+      "id": "costume-gallery-historical",
+      "locales": {
+        "en": {
+          "title": "Chinese historical costume dimension family",
+          "summary": "Chinese historical costume family carrying period, garment and paired English prompt fragments.",
+          "usage": "Provider-neutral image prompt compilation with explicit source dimensions, style variants and view layers."
+        },
+        "zh-CN": {
+          "title": "中国历代服装维度模板族",
+          "summary": "以中国历代服装为大类，保留时代、服装标签与英文关键词片段。",
+          "usage": "中文维度用于筛选与审阅，英文模板用于 Agent 编译。"
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:costume_prompt",
+        "asset:costume",
+        "category:image",
+        "job:compile",
+        "modality:image",
+        "view:angle"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/costume-gallery-historical/prompts/main.en.md",
+          "digest": "sha256:b1e7154a9b2b805e017f285aebebe0901405bf27b6d5529917e99e7d3ef894ba"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "costume_dimensions",
+        "image",
+        "prompt_compilation"
+      ],
+      "category": "image",
+      "digest": "sha256:a2ff7d63a26f066b0189252b0d4ebfb866b02ad8cd992d8ed0781fc2b7b4e3b8",
+      "id": "costume-gallery-seasonal",
+      "locales": {
+        "en": {
+          "title": "Seasonal outfit dimension family",
+          "summary": "Seasonal outfit family carrying readable Chinese facets and paired English prompt fragments.",
+          "usage": "Provider-neutral image prompt compilation with explicit source dimensions, style variants and view layers."
+        },
+        "zh-CN": {
+          "title": "季节穿搭服装维度模板族",
+          "summary": "以季节穿搭为服装大类，成对承载中文标签与英文关键词片段。",
+          "usage": "中文维度用于筛选与审阅，英文模板用于 Agent 编译。"
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:costume_prompt",
+        "asset:costume",
+        "category:image",
+        "job:compile",
+        "modality:image",
+        "view:angle"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/costume-gallery-seasonal/prompts/main.en.md",
+          "digest": "sha256:b1e7154a9b2b805e017f285aebebe0901405bf27b6d5529917e99e7d3ef894ba"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "costume_dimensions",
+        "image",
+        "prompt_compilation"
+      ],
+      "category": "image",
+      "digest": "sha256:7250725bd4a7f340330dfdb8833ad100396a5eb72bde5730a4ac7ad18bae7b5e",
+      "id": "costume-gallery-secondary-style",
+      "locales": {
+        "en": {
+          "title": "Secondary-style costume dimension family",
+          "summary": "Secondary-style costume family carrying facets and paired English prompt fragments.",
+          "usage": "Provider-neutral image prompt compilation with explicit source dimensions, style variants and view layers."
+        },
+        "zh-CN": {
+          "title": "二次元服装维度模板族",
+          "summary": "以二次元风格服装为大类，保留可组合标签与英文关键词片段。",
+          "usage": "中文维度用于筛选与审阅，英文模板用于 Agent 编译。"
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:costume_prompt",
+        "asset:costume",
+        "category:image",
+        "job:compile",
+        "modality:image",
+        "view:angle"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/costume-gallery-secondary-style/prompts/main.en.md",
+          "digest": "sha256:b1e7154a9b2b805e017f285aebebe0901405bf27b6d5529917e99e7d3ef894ba"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
@@ -3484,6 +3652,174 @@
           "locale": "en",
           "path": "solutions/image/pop-science-encyclopedia/prompts/main.en.md",
           "digest": "sha256:0102603939c47608dc445d234bc0fdd6750e02fd355da541d8d0fe03611fb703"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "image",
+        "pose_dimensions",
+        "prompt_compilation"
+      ],
+      "category": "image",
+      "digest": "sha256:a52ff99a5f9233cf1c01a3054e2f590c35361cea6d48df880df5c9e1c2d2df7a",
+      "id": "pose-gallery-full-body",
+      "locales": {
+        "en": {
+          "title": "Full-body pose dimension family",
+          "summary": "Full-body pose family compiled from source dimensions and naming rules without source media.",
+          "usage": "Bind pose system, category, name, code and camera angle for provider-neutral image prompt compilation."
+        },
+        "zh-CN": {
+          "title": "全身姿势维度模板族",
+          "summary": "按体系、分类、角度与姿势名称编译可组合的图像提示片段。",
+          "usage": "中文维度用于筛选与审阅，英文模板用于 Agent 编译。"
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:pose_prompt",
+        "asset:pose",
+        "category:image",
+        "job:compile",
+        "modality:image",
+        "view:angle"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/pose-gallery-full-body/prompts/main.en.md",
+          "digest": "sha256:c260e3bb243e7b10fbcf4e8d3e9c6ba2525436d5cecfea7756dd77568f15b955"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "image",
+        "pose_dimensions",
+        "prompt_compilation"
+      ],
+      "category": "image",
+      "digest": "sha256:2a1890586879aea156ee8cfa6aedff08386893628e674b29798c9693577c6ced",
+      "id": "pose-gallery-group",
+      "locales": {
+        "en": {
+          "title": "Multi-subject pose dimension family",
+          "summary": "Multi-subject pose family compiled from source dimensions and naming rules without source media.",
+          "usage": "Provider-neutral image prompt compilation with explicit source dimensions, style variants and view layers."
+        },
+        "zh-CN": {
+          "title": "多人姿势维度模板族",
+          "summary": "按多人或组合姿势的体系、分类、角度与姿势名称编译可组合的图像提示片段。",
+          "usage": "中文维度用于筛选与审阅，英文模板用于 Agent 编译。"
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:pose_prompt",
+        "asset:pose",
+        "category:image",
+        "job:compile",
+        "modality:image",
+        "view:angle"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/pose-gallery-group/prompts/main.en.md",
+          "digest": "sha256:c260e3bb243e7b10fbcf4e8d3e9c6ba2525436d5cecfea7756dd77568f15b955"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "image",
+        "pose_dimensions",
+        "prompt_compilation"
+      ],
+      "category": "image",
+      "digest": "sha256:7dd271440d75af886de6e3ebba14e6e0ce45785fdf4c1f481acc32f77047eea4",
+      "id": "pose-gallery-half-body",
+      "locales": {
+        "en": {
+          "title": "Half-body pose dimension family",
+          "summary": "Half-body pose family compiled from source dimensions and naming rules without source media.",
+          "usage": "Provider-neutral image prompt compilation with explicit source dimensions, style variants and view layers."
+        },
+        "zh-CN": {
+          "title": "半身姿势维度模板族",
+          "summary": "按体系、分类、角度与姿势名称编译可组合的图像提示片段。",
+          "usage": "中文维度用于筛选与审阅，英文模板用于 Agent 编译。"
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:pose_prompt",
+        "asset:pose",
+        "category:image",
+        "job:compile",
+        "modality:image",
+        "view:angle"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/pose-gallery-half-body/prompts/main.en.md",
+          "digest": "sha256:c260e3bb243e7b10fbcf4e8d3e9c6ba2525436d5cecfea7756dd77568f15b955"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "image",
+        "pose_dimensions",
+        "prompt_compilation"
+      ],
+      "category": "image",
+      "digest": "sha256:a977a55c7e553e4849e06fcd0eac1c1c0161a0d4b4e1738a5e5fea0a10402ccd",
+      "id": "pose-gallery-seated",
+      "locales": {
+        "en": {
+          "title": "Seated pose dimension family",
+          "summary": "Seated and grounded pose family compiled from source dimensions and naming rules without source media.",
+          "usage": "Provider-neutral image prompt compilation with explicit source dimensions, style variants and view layers."
+        },
+        "zh-CN": {
+          "title": "坐姿维度模板族",
+          "summary": "按坐姿及接地姿势的体系、分类、角度与姿势名称编译可组合的图像提示片段。",
+          "usage": "中文维度用于筛选与审阅，英文模板用于 Agent 编译。"
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:pose_prompt",
+        "asset:pose",
+        "category:image",
+        "job:compile",
+        "modality:image",
+        "view:angle"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/pose-gallery-seated/prompts/main.en.md",
+          "digest": "sha256:c260e3bb243e7b10fbcf4e8d3e9c6ba2525436d5cecfea7756dd77568f15b955"
         }
       ],
       "version": "1.0.0"

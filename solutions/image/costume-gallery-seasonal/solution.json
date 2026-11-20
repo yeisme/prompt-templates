@@ -1,0 +1,41 @@
+{
+  "schema_version": "promptrepo.solution.v0.1",
+  "package_id": "image",
+  "id": "costume-gallery-seasonal",
+  "version": "1.0.0",
+  "category": "image",
+  "tags": [
+    "artifact:costume_prompt",
+    "asset:costume",
+    "category:image",
+    "job:compile",
+    "modality:image",
+    "view:angle"
+  ],
+  "capabilities": [
+    "costume_dimensions",
+    "image",
+    "prompt_compilation"
+  ],
+  "rights": "internal",
+  "maturity": "exploratory",
+  "locales": {
+    "en": {
+      "title": "Seasonal outfit dimension family",
+      "summary": "Seasonal outfit family carrying readable Chinese facets and paired English prompt fragments.",
+      "usage": "Provider-neutral image prompt compilation with explicit source dimensions, style variants and view layers."
+    },
+    "zh-CN": {
+      "title": "季节穿搭服装维度模板族",
+      "summary": "以季节穿搭为服装大类，成对承载中文标签与英文关键词片段。",
+      "usage": "中文维度用于筛选与审阅，英文模板用于 Agent 编译。"
+    }
+  },
+  "templates": [
+    {
+      "role": "main",
+      "locale": "en",
+      "path": "solutions/image/costume-gallery-seasonal/prompts/main.en.md"
+    }
+  ]
+}

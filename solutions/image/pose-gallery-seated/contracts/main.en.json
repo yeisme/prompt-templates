@@ -1,0 +1,129 @@
+{
+  "schema_version": "promptrepo.template-contract.v0.1",
+  "package_id": "image",
+  "solution_id": "pose-gallery-seated",
+  "version": "1.0.0",
+  "role": "main",
+  "locale": "en",
+  "template_path": "solutions/image/pose-gallery-seated/prompts/main.en.md",
+  "template_digest": "sha256:c260e3bb243e7b10fbcf4e8d3e9c6ba2525436d5cecfea7756dd77568f15b955",
+  "digest": "sha256:af580c3d097576d7b09a12ef8940e1f705d093b83ce58880359a72039b23e05c",
+  "license": "internal",
+  "permissions": [
+    "execute_requires_review",
+    "preview"
+  ],
+  "inputs": [
+    {
+      "name": "angle",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "front"
+      ],
+      "labels": {
+        "en": "Camera angle",
+        "zh-CN": "视角"
+      },
+      "descriptions": {
+        "en": "Camera/view variant",
+        "zh-CN": "镜头或视角变体"
+      }
+    },
+    {
+      "name": "output_language",
+      "type": "string",
+      "examples": [
+        "English"
+      ],
+      "labels": {
+        "en": "Output language",
+        "zh-CN": "输出语言"
+      },
+      "descriptions": {
+        "en": "Language for surrounding prose",
+        "zh-CN": "周边说明语言"
+      }
+    },
+    {
+      "name": "pose_category",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "standing"
+      ],
+      "labels": {
+        "en": "Pose category",
+        "zh-CN": "姿势分类"
+      },
+      "descriptions": {
+        "en": "Source pose category",
+        "zh-CN": "源姿势分类"
+      }
+    },
+    {
+      "name": "pose_code",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "P001"
+      ],
+      "labels": {
+        "en": "Pose code",
+        "zh-CN": "姿势编号"
+      },
+      "descriptions": {
+        "en": "Stable source pose code without media URL",
+        "zh-CN": "不含媒体 URL 的稳定姿势编号"
+      }
+    },
+    {
+      "name": "pose_name",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "S-curve standing pose"
+      ],
+      "labels": {
+        "en": "Pose name",
+        "zh-CN": "姿势名称"
+      },
+      "descriptions": {
+        "en": "Source naming label retained for review",
+        "zh-CN": "保留用于审阅的源命名标签"
+      }
+    },
+    {
+      "name": "pose_system",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "full-body single-person"
+      ],
+      "labels": {
+        "en": "Pose system",
+        "zh-CN": "姿势体系"
+      },
+      "descriptions": {
+        "en": "Source system label",
+        "zh-CN": "源体系标签"
+      }
+    },
+    {
+      "name": "subject",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "adult fictional subject"
+      ],
+      "labels": {
+        "en": "Subject",
+        "zh-CN": "主体"
+      },
+      "descriptions": {
+        "en": "A fictional subject description",
+        "zh-CN": "虚构主体描述"
+      }
+    }
+  ]
+}
