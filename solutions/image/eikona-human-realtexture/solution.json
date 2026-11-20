@@ -1,0 +1,57 @@
+{
+  "schema_version": "promptrepo.solution.v0.1",
+  "package_id": "image",
+  "id": "eikona-human-realtexture",
+  "version": "1.0.0-beta.1",
+  "category": "image",
+  "tags": [
+    "artifact:human_realtexture",
+    "category:image",
+    "constraint:character_consistency",
+    "constraint:negative_blacklist",
+    "constraint:quantified_foreground",
+    "constraint:realism",
+    "job:generate",
+    "modality:image",
+    "scenario:human_asset",
+    "stage:prompt_generation"
+  ],
+  "capabilities": [
+    "body_shape_lock",
+    "identity_lock",
+    "image",
+    "negative_prompt_governance",
+    "quantified_foreground",
+    "run_id_index_safety",
+    "texture_recipe"
+  ],
+  "rights": "internal",
+  "maturity": "exploratory",
+  "locales": {
+    "en": {
+      "title": "Eikona Human Realtexture Asset",
+      "summary": "Compile a locked-face, peach-shaped human-realistic asset prompt with observable texture groups, quantified foreground, and run_id-safe retrieval guidance",
+      "usage": "Use for Eikona preview and human review; preserve identity, body proportions, texture evidence, foreground parameters, and four-category negative blacklist",
+      "aliases": [
+        "human realtexture",
+        "真人写实资产"
+      ]
+    },
+    "zh-CN": {
+      "title": "Eikona 真人写实资产",
+      "summary": "锁脸、蜜桃型身形、六组真人质感与前景参数的 Eikona 写实资产 Prompt",
+      "usage": "用于 Eikona preview 与人工审查；按 run_id 与稳定结果 ID 取图，禁止按数组索引猜图",
+      "aliases": [
+        "真人写实",
+        "真人资产"
+      ]
+    }
+  },
+  "templates": [
+    {
+      "role": "main",
+      "locale": "en",
+      "path": "solutions/image/eikona-human-realtexture/prompts/main.en.md"
+    }
+  ]
+}

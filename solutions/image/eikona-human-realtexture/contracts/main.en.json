@@ -1,0 +1,210 @@
+{
+  "schema_version": "promptrepo.template-contract.v0.1",
+  "package_id": "image",
+  "solution_id": "eikona-human-realtexture",
+  "version": "1.0.0-beta.1",
+  "role": "main",
+  "locale": "en",
+  "template_path": "solutions/image/eikona-human-realtexture/prompts/main.en.md",
+  "template_digest": "sha256:648d8ef9c9594f3f44c71a4b5945ae50958decae1a9e50620ddbbd52737f1cb9",
+  "digest": "sha256:75a04b0cc22f6e0594288fe4669aed4a034e0753f3f9a2a2269e3e3dd572466c",
+  "license": "internal",
+  "permissions": [
+    "execute_requires_review",
+    "preview"
+  ],
+  "inputs": [
+    {
+      "name": "body_shape",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "shoulders 38cm, defined ribcage, narrow waist, wider hips, full glute volume, long legs, weight centered over the back foot"
+      ],
+      "labels": {
+        "en": "Peach-shaped body specification",
+        "zh-CN": "Peach-shaped body specification"
+      },
+      "descriptions": {
+        "en": "Quantified shoulder, ribcage, waist, hip, glute, leg, stance, and center-of-gravity specification.",
+        "zh-CN": "Quantified shoulder, ribcage, waist, hip, glute, leg, stance, and center-of-gravity specification."
+      }
+    },
+    {
+      "name": "camera",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "eye-level camera, 50mm lens, 1.8m distance, medium-full shot, shallow depth of field, vertical 4:5"
+      ],
+      "labels": {
+        "en": "Camera and framing",
+        "zh-CN": "Camera and framing"
+      },
+      "descriptions": {
+        "en": "Camera height, lens, distance, orientation, framing, aspect ratio, and depth of field.",
+        "zh-CN": "Camera height, lens, distance, orientation, framing, aspect ratio, and depth of field."
+      }
+    },
+    {
+      "name": "foreground",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "out-of-focus leaves, lower-left, 12% occlusion, between camera and subject"
+      ],
+      "labels": {
+        "en": "Foreground parameter",
+        "zh-CN": "Foreground parameter"
+      },
+      "descriptions": {
+        "en": "Foreground element, position, occlusion percentage, focus state, and spatial relation.",
+        "zh-CN": "Foreground element, position, occlusion percentage, focus state, and spatial relation."
+      }
+    },
+    {
+      "name": "lighting",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "soft north-window key, warm practical fill, neutral skin tones, low contrast"
+      ],
+      "labels": {
+        "en": "Lighting and palette",
+        "zh-CN": "Lighting and palette"
+      },
+      "descriptions": {
+        "en": "Declared light sources, contrast, color temperature, and restrained palette.",
+        "zh-CN": "Declared light sources, contrast, color temperature, and restrained palette."
+      }
+    },
+    {
+      "name": "negative_artificial_texture",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "plastic skin, waxy skin, CGI look, beauty filter, over-smoothed skin, sharpening halos"
+      ],
+      "labels": {
+        "en": "Artificial texture blacklist",
+        "zh-CN": "Artificial texture blacklist"
+      },
+      "descriptions": {
+        "en": "Negative constraints for plastic skin and over-processing.",
+        "zh-CN": "Negative constraints for plastic skin and over-processing."
+      }
+    },
+    {
+      "name": "negative_body_anatomy",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "body-proportion drift, extra limbs, extra fingers, broken joints, fused legs, stretched torso"
+      ],
+      "labels": {
+        "en": "Body and anatomy errors blacklist",
+        "zh-CN": "Body and anatomy errors blacklist"
+      },
+      "descriptions": {
+        "en": "Negative constraints for body proportion and anatomy errors.",
+        "zh-CN": "Negative constraints for body proportion and anatomy errors."
+      }
+    },
+    {
+      "name": "negative_face_identity",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "face swap, facial-feature redraw, changed eye spacing, age drift, duplicated face"
+      ],
+      "labels": {
+        "en": "Face and identity drift blacklist",
+        "zh-CN": "Face and identity drift blacklist"
+      },
+      "descriptions": {
+        "en": "Negative constraints for face and identity drift.",
+        "zh-CN": "Negative constraints for face and identity drift."
+      }
+    },
+    {
+      "name": "negative_studio_contamination",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "studio lighting, influencer pose, cluttered background, text, logo, watermark, border, UI"
+      ],
+      "labels": {
+        "en": "Studio and frame contamination blacklist",
+        "zh-CN": "Studio and frame contamination blacklist"
+      },
+      "descriptions": {
+        "en": "Negative constraints for commercial studio polish and frame contamination.",
+        "zh-CN": "Negative constraints for commercial studio polish and frame contamination."
+      }
+    },
+    {
+      "name": "reference_face",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "adult woman reference face"
+      ],
+      "labels": {
+        "en": "Reference face",
+        "zh-CN": "Reference face"
+      },
+      "descriptions": {
+        "en": "Reference face",
+        "zh-CN": "Reference face"
+      }
+    },
+    {
+      "name": "run_id",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "human-realtexture-2026-11-20-run-001"
+      ],
+      "labels": {
+        "en": "Run identifier",
+        "zh-CN": "Run identifier"
+      },
+      "descriptions": {
+        "en": "Stable batch key used to retrieve results; never replace with an array index.",
+        "zh-CN": "Stable batch key used to retrieve results; never replace with an array index."
+      }
+    },
+    {
+      "name": "scene",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "quiet apartment window light, washed cotton shirt, relaxed standing pose, neutral expression"
+      ],
+      "labels": {
+        "en": "Scene and wardrobe",
+        "zh-CN": "Scene and wardrobe"
+      },
+      "descriptions": {
+        "en": "Scene, wardrobe, pose, expression, and other declared visual facts.",
+        "zh-CN": "Scene, wardrobe, pose, expression, and other declared visual facts."
+      }
+    },
+    {
+      "name": "texture_groups",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "skin microstructure; restrained specular response; fabric and contact; capture imperfection"
+      ],
+      "labels": {
+        "en": "Texture groups",
+        "zh-CN": "Texture groups"
+      },
+      "descriptions": {
+        "en": "Selected realtexture groups from the six-group bilingual recipe.",
+        "zh-CN": "Selected realtexture groups from the six-group bilingual recipe."
+      }
+    }
+  ]
+}

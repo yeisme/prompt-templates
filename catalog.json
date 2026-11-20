@@ -1452,7 +1452,7 @@
     "taxonomy_version": "v1"
   },
   "generated_at": "1970-01-01T00:00:00Z",
-  "digest": "sha256:dc15b9e5ccafebbe6b5cb40888006cf9fdf7fd7cf61866750a477c3e90cc48e9",
+  "digest": "sha256:6c9dc20d0a937fb1b69f5a6fe25b2977d299d40f0d98639e934be8618a929359",
   "solutions": [
     {
       "package_id": "3d",
@@ -2553,6 +2553,120 @@
           "locale": "en",
           "path": "solutions/image/editorial-half-face-cover/prompts/main.en.md",
           "digest": "sha256:3d72a46a8fcb2b16376060f18079cdfea138fe49e1c7a646df9311d4462ae44b"
+        }
+      ]
+    },
+    {
+      "package_id": "image",
+      "id": "eikona-human-realtexture",
+      "version": "1.0.0-beta.1",
+      "digest": "sha256:aad42d3c0b00d1b15ce45cd820b68afc7cc73bff7cfcfd54c17d052529e741ba",
+      "category": "image",
+      "tags": [
+        "artifact:human_realtexture",
+        "category:image",
+        "constraint:character_consistency",
+        "constraint:negative_blacklist",
+        "constraint:quantified_foreground",
+        "constraint:realism",
+        "job:generate",
+        "modality:image",
+        "scenario:human_asset",
+        "stage:prompt_generation"
+      ],
+      "capabilities": [
+        "body_shape_lock",
+        "identity_lock",
+        "image",
+        "negative_prompt_governance",
+        "quantified_foreground",
+        "run_id_index_safety",
+        "texture_recipe"
+      ],
+      "rights": "internal",
+      "maturity": "exploratory",
+      "locales": {
+        "en": {
+          "title": "Eikona Human Realtexture Asset",
+          "summary": "Compile a locked-face, peach-shaped human-realistic asset prompt with observable texture groups, quantified foreground, and run_id-safe retrieval guidance",
+          "usage": "Use for Eikona preview and human review; preserve identity, body proportions, texture evidence, foreground parameters, and four-category negative blacklist",
+          "aliases": [
+            "human realtexture",
+            "真人写实资产"
+          ]
+        },
+        "zh-CN": {
+          "title": "Eikona 真人写实资产",
+          "summary": "锁脸、蜜桃型身形、六组真人质感与前景参数的 Eikona 写实资产 Prompt",
+          "usage": "用于 Eikona preview 与人工审查；按 run_id 与稳定结果 ID 取图，禁止按数组索引猜图",
+          "aliases": [
+            "真人写实",
+            "真人资产"
+          ]
+        }
+      },
+      "realtexture_recipe": {
+        "negative_blacklist": [
+          {
+            "id": "face_identity_drift",
+            "zh-CN": "脸与身份漂移：换脸、五官重绘、眼距改变、年龄漂移、重复脸",
+            "en": "Face and identity drift: face swap, facial-feature redraw, changed eye spacing, age drift, duplicated face"
+          },
+          {
+            "id": "body_anatomy_errors",
+            "zh-CN": "身形与解剖错误：腰胯比例漂移、额外肢体、额外手指、关节反折、腿部粘连、身体拉伸",
+            "en": "Body and anatomy errors: body-proportion drift, extra limbs, extra fingers, broken joints, fused legs, stretched torso"
+          },
+          {
+            "id": "artificial_texture",
+            "zh-CN": "假质感与过度处理：塑料皮肤、蜡像感、CGI、美颜滤镜、过度磨皮、锐化光晕",
+            "en": "Artificial texture and over-processing: plastic skin, waxy skin, CGI look, beauty filter, over-smoothed skin, sharpening halos"
+          },
+          {
+            "id": "studio_frame_contamination",
+            "zh-CN": "商业棚拍与画面污染：影楼布光、网红摆拍、杂乱背景、文字、Logo、水印、边框、UI",
+            "en": "Studio polish and frame contamination: studio lighting, influencer pose, cluttered background, text, logo, watermark, border, UI"
+          }
+        ],
+        "texture_fragments": [
+          {
+            "id": "skin_microstructure",
+            "zh-CN": "真实毛孔、细小肤纹、轻微肤色不均、自然绒毛，不磨皮",
+            "en": "visible pores, fine skin texture, subtle natural tonal variation, soft facial vellus hair, no skin smoothing"
+          },
+          {
+            "id": "sebum_specular",
+            "zh-CN": "额头、鼻梁、颧骨有受光驱动的细微油脂高光，亮部不过曝",
+            "en": "restrained sebum highlights on the forehead, bridge of the nose, and cheekbones, without clipped highlights"
+          },
+          {
+            "id": "hair_edge_detail",
+            "zh-CN": "发丝逐根可辨但不僵硬，边缘有自然散落与逆光透亮",
+            "en": "individually readable hair strands with natural flyaways, soft edge separation and believable backlit translucency"
+          },
+          {
+            "id": "fabric_contact",
+            "zh-CN": "织物纤维、褶皱、拉伸和身体接触处的压痕符合真实受力",
+            "en": "readable fabric fibers, physically coherent folds and stretch, with believable compression at body contact points"
+          },
+          {
+            "id": "environmental_reflection",
+            "zh-CN": "环境色以真实反射进入肤色与衣物，冷暖关系由现场光源决定",
+            "en": "environmental color enters skin and fabric through plausible reflection, with cool-warm balance driven by actual light sources"
+          },
+          {
+            "id": "capture_imperfection",
+            "zh-CN": "轻微镜头特性、细颗粒、真实景深和曝光波动，保留非完美摄影痕迹",
+            "en": "restrained lens character, fine grain, believable depth of field and slight exposure variation"
+          }
+        ]
+      },
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/eikona-human-realtexture/prompts/main.en.md",
+          "digest": "sha256:648d8ef9c9594f3f44c71a4b5945ae50958decae1a9e50620ddbbd52737f1cb9"
         }
       ]
     },
