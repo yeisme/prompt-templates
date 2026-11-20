@@ -1,4 +1,5 @@
 {
+  "digest": "sha256:4de1dd84caf00e717596ebc9ffccd41e6bac105983d7646ada7796c74071a797",
   "discovery": [
     {
       "package_id": "3d",
@@ -1444,36 +1445,24 @@
       ]
     }
   ],
-  "schema_version": "promptrepo.catalog.v0.1",
+  "generated_at": "1970-01-01T00:00:00Z",
   "repository": {
     "id": "official",
     "name": "Yeisme Official Prompt Solutions",
     "default_locale": "en",
     "taxonomy_version": "v1"
   },
-  "generated_at": "1970-01-01T00:00:00Z",
-  "digest": "sha256:6c9dc20d0a937fb1b69f5a6fe25b2977d299d40f0d98639e934be8618a929359",
+  "schema_version": "promptrepo.catalog.v0.1",
   "solutions": [
     {
-      "package_id": "3d",
-      "id": "3d-asset-review-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:b9cf1d28e687e528d8c9762bd11eac056e18f498429c0505804cef314b8aeddc",
-      "category": "3d",
-      "tags": [
-        "artifact:model_3d",
-        "category:3d",
-        "constraint:rights_aware",
-        "job:critic_review",
-        "modality:3d"
-      ],
       "capabilities": [
         "model3d",
         "review",
         "structured_output"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "3d",
+      "digest": "sha256:b9cf1d28e687e528d8c9762bd11eac056e18f498429c0505804cef314b8aeddc",
+      "id": "3d-asset-review-beta",
       "locales": {
         "en": {
           "title": "3D asset review checklist",
@@ -1486,6 +1475,16 @@
           "usage": "beta 试点：仅英文可编译；本中文条目为人工审阅说明，完整译文见包内 docs/template-zh-CN.md；任何 3D 执行均需另行授权"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "3d",
+      "rights": "internal",
+      "tags": [
+        "artifact:model_3d",
+        "category:3d",
+        "constraint:rights_aware",
+        "job:critic_review",
+        "modality:3d"
+      ],
       "templates": [
         {
           "role": "main",
@@ -1493,27 +1492,17 @@
           "path": "solutions/3d/3d-asset-review-beta/prompts/main.en.md",
           "digest": "sha256:3435f85bd81ce350646f6888ecbd411203b8c5f4a6a317667f599f51f9310755"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "3d",
-      "id": "3d-printable-design-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:27da3960d3e9be9c52ac80b9d9c519ad33cd9218aef6df0af1b0bfcc6376de41",
-      "category": "3d",
-      "tags": [
-        "artifact:model_3d",
-        "category:3d",
-        "constraint:manifold_geometry",
-        "job:design",
-        "modality:3d"
-      ],
       "capabilities": [
         "model3d",
         "structured_output"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "3d",
+      "digest": "sha256:27da3960d3e9be9c52ac80b9d9c519ad33cd9218aef6df0af1b0bfcc6376de41",
+      "id": "3d-printable-design-beta",
       "locales": {
         "en": {
           "title": "3D printable design constraints",
@@ -1526,6 +1515,16 @@
           "usage": "beta 试点：仅英文可编译；本中文条目为人工审阅说明，完整译文见包内 docs/template-zh-CN.md；任何 3D 执行均需另行授权"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "3d",
+      "rights": "internal",
+      "tags": [
+        "artifact:model_3d",
+        "category:3d",
+        "constraint:manifold_geometry",
+        "job:design",
+        "modality:3d"
+      ],
       "templates": [
         {
           "role": "main",
@@ -1533,27 +1532,17 @@
           "path": "solutions/3d/3d-printable-design-beta/prompts/main.en.md",
           "digest": "sha256:4c3da4b3c1e65a29e19341a5b07c441c5f44f6506542675735d1a3ca03973748"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "3d",
-      "id": "3d-scene-layout-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:9e8edbde7889cc5106b24d13baf784721b77d62c75aa154c4d4437566e2519d4",
-      "category": "3d",
-      "tags": [
-        "artifact:scene_layout",
-        "category:3d",
-        "constraint:scale_anchored",
-        "job:design",
-        "modality:3d"
-      ],
       "capabilities": [
         "scene_spatial",
         "structured_output"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "3d",
+      "digest": "sha256:9e8edbde7889cc5106b24d13baf784721b77d62c75aa154c4d4437566e2519d4",
+      "id": "3d-scene-layout-beta",
       "locales": {
         "en": {
           "title": "3D scene layout",
@@ -1566,6 +1555,16 @@
           "usage": "beta 试点：仅英文可编译；本中文条目为人工审阅说明，完整译文见包内 docs/template-zh-CN.md；任何 3D 执行均需另行授权"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "3d",
+      "rights": "internal",
+      "tags": [
+        "artifact:scene_layout",
+        "category:3d",
+        "constraint:scale_anchored",
+        "job:design",
+        "modality:3d"
+      ],
       "templates": [
         {
           "role": "main",
@@ -1573,28 +1572,18 @@
           "path": "solutions/3d/3d-scene-layout-beta/prompts/main.en.md",
           "digest": "sha256:285dde03fba3b39edcaea277c2f2b03491c3f9cdd9e457b4c414d0980986070a"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "3d",
-      "id": "image-to-3d-refine-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:a8991eab56709228f96d238479f9ee9cd693ebf5df0bdb281cd4e8af7a557be0",
-      "category": "3d",
-      "tags": [
-        "artifact:model_3d",
-        "category:3d",
-        "constraint:multi_view_consistency",
-        "job:generate",
-        "modality:3d"
-      ],
       "capabilities": [
         "model3d",
         "reference_image",
         "structured_output"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "3d",
+      "digest": "sha256:a8991eab56709228f96d238479f9ee9cd693ebf5df0bdb281cd4e8af7a557be0",
+      "id": "image-to-3d-refine-beta",
       "locales": {
         "en": {
           "title": "Image to 3D refine",
@@ -1607,6 +1596,16 @@
           "usage": "beta 试点：仅英文可编译；本中文条目为人工审阅说明，完整译文见包内 docs/template-zh-CN.md；任何 3D 执行均需另行授权"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "3d",
+      "rights": "internal",
+      "tags": [
+        "artifact:model_3d",
+        "category:3d",
+        "constraint:multi_view_consistency",
+        "job:generate",
+        "modality:3d"
+      ],
       "templates": [
         {
           "role": "main",
@@ -1614,27 +1613,18 @@
           "path": "solutions/3d/image-to-3d-refine-beta/prompts/main.en.md",
           "digest": "sha256:d3b347ed760e303705628fce0a016583fb597bb2e66d2ef57855e8a5b0891c0d"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "3d",
-      "id": "text-to-3d-object-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:adc02f8b7e11d57c0bbb7ac7c8df1b14de3b090ed27c0696bc51908e524a1ee8",
-      "category": "3d",
-      "tags": [
-        "artifact:model_3d",
-        "category:3d",
-        "job:generate",
-        "modality:3d"
-      ],
       "capabilities": [
         "model3d",
         "structured_output",
         "text"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "3d",
+      "digest": "sha256:adc02f8b7e11d57c0bbb7ac7c8df1b14de3b090ed27c0696bc51908e524a1ee8",
+      "id": "text-to-3d-object-beta",
       "locales": {
         "en": {
           "title": "Text to 3D object",
@@ -1647,6 +1637,15 @@
           "usage": "beta 试点：仅英文可编译；本中文条目为人工审阅说明，完整译文见包内 docs/template-zh-CN.md；任何 3D 执行均需另行授权"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "3d",
+      "rights": "internal",
+      "tags": [
+        "artifact:model_3d",
+        "category:3d",
+        "job:generate",
+        "modality:3d"
+      ],
       "templates": [
         {
           "role": "main",
@@ -1654,28 +1653,19 @@
           "path": "solutions/3d/text-to-3d-object-beta/prompts/main.en.md",
           "digest": "sha256:16eb62304bc86f0b19fc53ce57d7cb9ab568d82ab81458e7be4055ca468ef337"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "agent",
-      "id": "digital-human-persona-system",
-      "version": "1.0.0",
-      "digest": "sha256:74952ba57dbd174722c12f174a700c465188a598e81592de26eb2f4f2075bdf1",
-      "category": "agent",
-      "tags": [
-        "artifact:system_prompt",
-        "category:agent",
-        "job:configure_persona",
-        "modality:spoken_dialogue"
-      ],
       "capabilities": [
         "agent",
         "dialogue",
         "persona",
         "text"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "agent",
+      "digest": "sha256:74952ba57dbd174722c12f174a700c465188a598e81592de26eb2f4f2075bdf1",
+      "id": "digital-human-persona-system",
       "locales": {
         "en": {
           "title": "Digital-human persona system prompt",
@@ -1688,6 +1678,15 @@
           "usage": "用于 OpenTalking Persona Package 的 prompts/system.md"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "agent",
+      "rights": "internal",
+      "tags": [
+        "artifact:system_prompt",
+        "category:agent",
+        "job:configure_persona",
+        "modality:spoken_dialogue"
+      ],
       "templates": [
         {
           "role": "main",
@@ -1695,30 +1694,18 @@
           "path": "solutions/agent/digital-human-persona-system/prompts/main.en.md",
           "digest": "sha256:36f29a364af83567dc237e4133aac25db427783f5a3870118a6ba0874ecb40e1"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "agent",
-      "id": "template-skill-integration-design-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:0cbd11949773299639b577ebbd2a3af9232adc2fde0648489e4f87cf6d470a31",
-      "category": "agent",
-      "tags": [
-        "artifact:integration_brief",
-        "constraint:owner_boundary",
-        "constraint:provider_free_compile",
-        "job:design",
-        "modality:multimodal",
-        "scenario:agent_integration",
-        "stage:briefing"
-      ],
       "capabilities": [
         "agent_integration",
         "structured_output",
         "workflow_design"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "agent",
+      "digest": "sha256:0cbd11949773299639b577ebbd2a3af9232adc2fde0648489e4f87cf6d470a31",
+      "id": "template-skill-integration-design-beta",
       "locales": {
         "en": {
           "title": "Template and Skill Integration Design",
@@ -1731,6 +1718,18 @@
           "usage": "由集成设计 Skill 在实现可复用工作流前使用；中文正文仅供人工审阅"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "agent",
+      "rights": "internal",
+      "tags": [
+        "artifact:integration_brief",
+        "constraint:owner_boundary",
+        "constraint:provider_free_compile",
+        "job:design",
+        "modality:multimodal",
+        "scenario:agent_integration",
+        "stage:briefing"
+      ],
       "templates": [
         {
           "role": "main",
@@ -1738,28 +1737,18 @@
           "path": "solutions/agent/template-skill-integration-design-beta/prompts/main.en.md",
           "digest": "sha256:8fdd462575ba79d8ae64e3391f04d74b28714284f33e0b24156378e5cab3b4c9"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "agent",
-      "id": "tool-use-handoff",
-      "version": "1.0.0",
-      "digest": "sha256:be284eb435c8a23dfe992bce61f144b2b2b07ecfd036b66d0be97eea8c33b376",
-      "category": "agent",
-      "tags": [
-        "artifact:handoff_packet",
-        "category:agent",
-        "constraint:permission_gated",
-        "job:orchestrate",
-        "modality:text"
-      ],
       "capabilities": [
         "agent",
         "audit",
         "tool_use"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "agent",
+      "digest": "sha256:be284eb435c8a23dfe992bce61f144b2b2b07ecfd036b66d0be97eea8c33b376",
+      "id": "tool-use-handoff",
       "locales": {
         "en": {
           "title": "Agent tool use and handoff",
@@ -1775,6 +1764,16 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "agent",
+      "rights": "internal",
+      "tags": [
+        "artifact:handoff_packet",
+        "category:agent",
+        "constraint:permission_gated",
+        "job:orchestrate",
+        "modality:text"
+      ],
       "templates": [
         {
           "role": "main",
@@ -1788,29 +1787,19 @@
           "path": "solutions/agent/tool-use-handoff/prompts/main.zh-CN.md",
           "digest": "sha256:de02b9d975091f3df75d526f10956706ce9699407f45f83d032d704a10d8981a"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "audio",
-      "id": "ai-drama-audio-episode",
-      "version": "1.0.0",
-      "digest": "sha256:fb29ef2cfa73320ed0355bd9808a51a5a314a80cadbed624c7692d4b19574d40",
-      "category": "audio",
-      "tags": [
-        "artifact:audio_episode_semantic_proposal",
-        "job:design",
-        "modality:audio",
-        "scenario:audio_drama",
-        "stage:story_development"
-      ],
       "capabilities": [
         "audio_drama",
         "dialogue_review",
         "semantic_proposal",
         "sound_design"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "audio",
+      "digest": "sha256:fb29ef2cfa73320ed0355bd9808a51a5a314a80cadbed624c7692d4b19574d40",
+      "id": "ai-drama-audio-episode",
       "locales": {
         "en": {
           "title": "AI drama audio episode",
@@ -1823,6 +1812,16 @@
           "usage": "中文说明仅供人工审阅；编译使用英文模板"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "audio",
+      "rights": "internal",
+      "tags": [
+        "artifact:audio_episode_semantic_proposal",
+        "job:design",
+        "modality:audio",
+        "scenario:audio_drama",
+        "stage:story_development"
+      ],
       "templates": [
         {
           "role": "main",
@@ -1830,29 +1829,18 @@
           "path": "solutions/audio/ai-drama-audio-episode/prompts/main.en.md",
           "digest": "sha256:064f8b8f127a1ea9c7188e74122fc1fdd86ae16d06b2db2710dc755526640a87"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "audio",
-      "id": "podcast-narration",
-      "version": "1.0.0",
-      "digest": "sha256:5cf4473d40e3c7d5f8977233b4adfdb45ebcc48672912c88821bc2439dbe5dde",
-      "category": "audio",
-      "tags": [
-        "artifact:voiceover",
-        "category:audio",
-        "constraint:pronunciation_accuracy",
-        "job:generate",
-        "modality:audio",
-        "scenario:podcast"
-      ],
       "capabilities": [
         "audio",
         "tts",
         "voice"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "audio",
+      "digest": "sha256:5cf4473d40e3c7d5f8977233b4adfdb45ebcc48672912c88821bc2439dbe5dde",
+      "id": "podcast-narration",
       "locales": {
         "en": {
           "title": "Chinese podcast narration",
@@ -1869,6 +1857,17 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "audio",
+      "rights": "internal",
+      "tags": [
+        "artifact:voiceover",
+        "category:audio",
+        "constraint:pronunciation_accuracy",
+        "job:generate",
+        "modality:audio",
+        "scenario:podcast"
+      ],
       "templates": [
         {
           "role": "delivery",
@@ -1888,22 +1887,22 @@
           "path": "solutions/audio/podcast-narration/prompts/main.zh-CN.md",
           "digest": "sha256:0b3cf2ccf51774d6c33309aba45598ef88a46edcd86db2d3da7c5e81480e8ea0"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "design",
-      "id": "frontend-taste-brief-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:3246dd6149c117745ce1837a77f611e9b1665257ab2f6c0f2ee6c5c26775ae0c",
       "category": "design",
-      "rights": "MIT",
-      "maturity": "beta",
+      "digest": "sha256:3246dd6149c117745ce1837a77f611e9b1665257ab2f6c0f2ee6c5c26775ae0c",
+      "id": "frontend-taste-brief-beta",
       "locales": {
         "en": {
           "title": "Frontend Taste brief",
           "summary": "Frontend Taste brief"
         }
       },
+      "maturity": "beta",
+      "package_id": "design",
+      "rights": "MIT",
       "templates": [
         {
           "role": "main",
@@ -1911,22 +1910,22 @@
           "path": "solutions/design/frontend-taste-brief-beta/prompts/main.en.md",
           "digest": "sha256:12f3c4e1bcfce2b671a86160fbaeb8aed6cd725a610b83aca91769bd5b3275df"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "design",
-      "id": "frontend-taste-review-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:16939cbac29dd110047184250e40ca325dcf297b545d0506e81d8b27d39105cc",
       "category": "design",
-      "rights": "MIT",
-      "maturity": "beta",
+      "digest": "sha256:16939cbac29dd110047184250e40ca325dcf297b545d0506e81d8b27d39105cc",
+      "id": "frontend-taste-review-beta",
       "locales": {
         "en": {
           "title": "Frontend Taste review",
           "summary": "Frontend Taste review"
         }
       },
+      "maturity": "beta",
+      "package_id": "design",
+      "rights": "MIT",
       "templates": [
         {
           "role": "main",
@@ -1934,22 +1933,22 @@
           "path": "solutions/design/frontend-taste-review-beta/prompts/main.en.md",
           "digest": "sha256:e993374827591dc492b96bebd1eafdb44055e1883d3fea271d2f8866468b4f6a"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "design",
-      "id": "taste-extract-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:f734867e0d0f8fe93cf115d7761267cac225f80d74102d66ecb3300f38bd41b4",
       "category": "design",
-      "rights": "MIT",
-      "maturity": "beta",
+      "digest": "sha256:f734867e0d0f8fe93cf115d7761267cac225f80d74102d66ecb3300f38bd41b4",
+      "id": "taste-extract-beta",
       "locales": {
         "en": {
           "title": "Taste extraction",
           "summary": "Taste extraction"
         }
       },
+      "maturity": "beta",
+      "package_id": "design",
+      "rights": "MIT",
       "templates": [
         {
           "role": "main",
@@ -1957,28 +1956,18 @@
           "path": "solutions/design/taste-extract-beta/prompts/main.en.md",
           "digest": "sha256:239eebe271d1bf3aa99840838938f62d1aec481fa42da2aa5969039c67597e74"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "engineering",
-      "id": "bug-root-cause-analysis",
-      "version": "1.0.0",
-      "digest": "sha256:1b57ea043f2151c634a5f0a3d364a8bd64ca03d3ddd430e50b0c8542e1364545",
-      "category": "engineering",
-      "tags": [
-        "artifact:root_cause_report",
-        "category:engineering",
-        "constraint:evidence_first",
-        "job:debug",
-        "modality:code"
-      ],
       "capabilities": [
         "code",
         "diagnostics",
         "testing"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "engineering",
+      "digest": "sha256:1b57ea043f2151c634a5f0a3d364a8bd64ca03d3ddd430e50b0c8542e1364545",
+      "id": "bug-root-cause-analysis",
       "locales": {
         "en": {
           "title": "Bug root-cause analysis",
@@ -1994,6 +1983,16 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "engineering",
+      "rights": "internal",
+      "tags": [
+        "artifact:root_cause_report",
+        "category:engineering",
+        "constraint:evidence_first",
+        "job:debug",
+        "modality:code"
+      ],
       "templates": [
         {
           "role": "main",
@@ -2007,29 +2006,19 @@
           "path": "solutions/engineering/bug-root-cause-analysis/prompts/main.zh-CN.md",
           "digest": "sha256:92a678bdd2d3310d7730c3d2ad9929cdddd8bc179ec5ff860af97741397f76ef"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "engineering",
-      "id": "code-quality-refactor-plan-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:f4691ca8ad7dfbbae1f8c15e2eaff9c190c257a7d7b2a3fa68653abdbdb6d79f",
-      "category": "engineering",
-      "tags": [
-        "artifact:quality_report",
-        "category:engineering",
-        "constraint:evidence_first",
-        "job:code_quality",
-        "modality:code"
-      ],
       "capabilities": [
         "code",
         "diagnostics",
         "provider_neutral",
         "testing"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "engineering",
+      "digest": "sha256:42865d766d649bdc92b592f333d1b0b9397f7009fe2222f32bb7c6c0791ef731",
+      "id": "code-quality-refactor-plan-beta",
       "locales": {
         "en": {
           "title": "Code quality refactor plan",
@@ -2037,11 +2026,21 @@
           "usage": "Use to produce a safe plan without editing source code."
         },
         "zh-CN": {
-          "title": "Code quality refactor plan",
-          "summary": "Turn review findings and test gaps into a minimal confirmed refactor plan.",
-          "usage": "中文仅供人工审阅；编译使用英文模板。"
+          "title": "代码质量重构计划",
+          "summary": "将审查发现和测试缺口转化为最小、需确认的重构计划。",
+          "usage": "用于生成不修改源代码的安全计划。"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "engineering",
+      "rights": "internal",
+      "tags": [
+        "artifact:quality_report",
+        "category:engineering",
+        "constraint:evidence_first",
+        "job:code_quality",
+        "modality:code"
+      ],
       "templates": [
         {
           "role": "main",
@@ -2049,29 +2048,19 @@
           "path": "solutions/engineering/code-quality-refactor-plan-beta/prompts/main.en.md",
           "digest": "sha256:ad90fd827bf6852b20ab30f64b1f6f7439eee8afab3c2a5a27c1db4a08d645ef"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "engineering",
-      "id": "code-quality-review-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:ac9f632269be1011f7ca6099ae8f603420ae141ae754435ebc590b85651b47f6",
-      "category": "engineering",
-      "tags": [
-        "artifact:quality_report",
-        "category:engineering",
-        "constraint:evidence_first",
-        "job:code_quality",
-        "modality:code"
-      ],
       "capabilities": [
         "code",
         "diagnostics",
         "provider_neutral",
         "testing"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "engineering",
+      "digest": "sha256:d45b517cef561344e61f1b5a55d4ad682a5e01c87ff5b51cc3cafce2a489639a",
+      "id": "code-quality-review-beta",
       "locales": {
         "en": {
           "title": "Code quality review",
@@ -2079,26 +2068,14 @@
           "usage": "Use for provider-neutral code change review."
         },
         "zh-CN": {
-          "title": "Code quality review",
-          "summary": "Review bounded code changes with evidence-backed findings and safe verification.",
-          "usage": "中文仅供人工审阅；编译使用英文模板。"
+          "title": "代码质量审查",
+          "summary": "基于证据审查有界代码变更并提供安全验证。",
+          "usage": "用于 provider-neutral 的代码变更审查。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/engineering/code-quality-review-beta/prompts/main.en.md",
-          "digest": "sha256:be0e8b86ac181d198bc9b3a6924614a828695dca4885884581fb908a7ee5e92b"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "engineering",
-      "id": "code-quality-test-gap-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:7fb134d467d087dadb1724f1c3c41589d92bbef868996f472afd8aefe42f2f44",
-      "category": "engineering",
+      "rights": "internal",
       "tags": [
         "artifact:quality_report",
         "category:engineering",
@@ -2106,14 +2083,26 @@
         "job:code_quality",
         "modality:code"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/engineering/code-quality-review-beta/prompts/main.en.md",
+          "digest": "sha256:be0e8b86ac181d198bc9b3a6924614a828695dca4885884581fb908a7ee5e92b"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "code",
         "diagnostics",
         "provider_neutral",
         "testing"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "engineering",
+      "digest": "sha256:892bcd0030e3be1e5e82e4cace2af7d18365ebec1ede375edfe5053e24c4e3dd",
+      "id": "code-quality-test-gap-beta",
       "locales": {
         "en": {
           "title": "Code quality test-gap analysis",
@@ -2121,11 +2110,21 @@
           "usage": "Use after a code quality review to plan validation."
         },
         "zh-CN": {
-          "title": "Code quality test-gap analysis",
-          "summary": "Identify evidence-backed test gaps and verification priorities from a code review.",
-          "usage": "中文仅供人工审阅；编译使用英文模板。"
+          "title": "代码质量测试缺口分析",
+          "summary": "从代码审查中识别有证据支持的测试缺口和验证优先级。",
+          "usage": "在代码质量审查后用于规划验证。"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "engineering",
+      "rights": "internal",
+      "tags": [
+        "artifact:quality_report",
+        "category:engineering",
+        "constraint:evidence_first",
+        "job:code_quality",
+        "modality:code"
+      ],
       "templates": [
         {
           "role": "main",
@@ -2133,27 +2132,17 @@
           "path": "solutions/engineering/code-quality-test-gap-beta/prompts/main.en.md",
           "digest": "sha256:d20603407840f8f7059b6d3e36022576fb341cb17c0bf1eb2f953aafa0d86164"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "general",
-      "id": "structured-summary-beta",
-      "version": "2.0.0-beta.1",
-      "digest": "sha256:67bf660b9d5f9fd5f9ca6006a42e8464b538e8fa007438e97d8d998290b04502",
-      "category": "general",
-      "tags": [
-        "artifact:structured_summary",
-        "category:general",
-        "constraint:evidence_grounded",
-        "job:summarize",
-        "modality:text"
-      ],
       "capabilities": [
         "structured_output",
         "text"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "general",
+      "digest": "sha256:67bf660b9d5f9fd5f9ca6006a42e8464b538e8fa007438e97d8d998290b04502",
+      "id": "structured-summary-beta",
       "locales": {
         "en": {
           "title": "Structured summary for agents",
@@ -2166,21 +2155,9 @@
           "usage": "供 Template Registry 编译与显式导出；不执行模型"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/general/structured-summary-beta/prompts/main.en.md",
-          "digest": "sha256:1edbbde3305a62b864bf1f5d5e30bd582acf5ea4be292e26e7c5de624dbf95da"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "general",
-      "id": "structured-summary",
-      "version": "1.0.0",
-      "digest": "sha256:56772fa1f4be123ad9ee1c6d68070f5a420440baf613ecb66653e2a03ccb89bf",
-      "category": "general",
+      "rights": "internal",
       "tags": [
         "artifact:structured_summary",
         "category:general",
@@ -2188,12 +2165,24 @@
         "job:summarize",
         "modality:text"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/general/structured-summary-beta/prompts/main.en.md",
+          "digest": "sha256:1edbbde3305a62b864bf1f5d5e30bd582acf5ea4be292e26e7c5de624dbf95da"
+        }
+      ],
+      "version": "2.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "structured_output",
         "text"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "general",
+      "digest": "sha256:56772fa1f4be123ad9ee1c6d68070f5a420440baf613ecb66653e2a03ccb89bf",
+      "id": "structured-summary",
       "locales": {
         "en": {
           "title": "Structured summary",
@@ -2209,6 +2198,16 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "general",
+      "rights": "internal",
+      "tags": [
+        "artifact:structured_summary",
+        "category:general",
+        "constraint:evidence_grounded",
+        "job:summarize",
+        "modality:text"
+      ],
       "templates": [
         {
           "role": "main",
@@ -2222,25 +2221,17 @@
           "path": "solutions/general/structured-summary/prompts/main.zh-CN.md",
           "digest": "sha256:013c968269541a7a8c87085fd81474f83d8f70cc8bef1837224f78fdb929d218"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "graph",
-      "id": "longform.generic.v2",
-      "version": "1.0.0",
-      "digest": "sha256:979d9eaf00dba4626eb90a07c4e19e4f56efbac9fbd20e28657ea0e1ce691361",
-      "category": "graph",
-      "tags": [
-        "artifact:graph_kit",
-        "category:graph",
-        "scenario:longform_novel"
-      ],
       "capabilities": [
         "graph_kit_v2",
         "structured_document"
       ],
-      "rights": "internal",
-      "maturity": "first-support",
+      "category": "graph",
+      "digest": "sha256:979d9eaf00dba4626eb90a07c4e19e4f56efbac9fbd20e28657ea0e1ce691361",
+      "id": "longform.generic.v2",
       "locales": {
         "zh-CN": {
           "title": "Auctra 通用长篇知识图谱套件",
@@ -2248,6 +2239,14 @@
           "usage": "通过 Auctra Graph Kit 精确引用安装；先 preview/apply，再经 review accept 切换"
         }
       },
+      "maturity": "first-support",
+      "package_id": "graph",
+      "rights": "internal",
+      "tags": [
+        "artifact:graph_kit",
+        "category:graph",
+        "scenario:longform_novel"
+      ],
       "templates": [
         {
           "role": "lens",
@@ -2279,29 +2278,18 @@
           "path": "solutions/graph/longform.generic.v2/prompts/view.zh-CN.yaml",
           "digest": "sha256:f5a1a8d07c4eab8f31899d150ef7f9b5c76a257b38cb1fe53547ec6f6d3af73d"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "image",
-      "id": "baojing-xilankapu-weaving-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:2ffb865e7cc4cf05e9737682fe673c582525bab5d271942f04160ac462348102",
-      "category": "image",
-      "tags": [
-        "artifact:scene_prompt",
-        "category:image",
-        "constraint:cultural_grounding",
-        "job:compile",
-        "modality:image",
-        "scenario:china_cultural_visual"
-      ],
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:2ffb865e7cc4cf05e9737682fe673c582525bab5d271942f04160ac462348102",
+      "id": "baojing-xilankapu-weaving-beta",
       "locales": {
         "en": {
           "title": "Baojing Xilankapu Weaving",
@@ -2314,6 +2302,17 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:scene_prompt",
+        "category:image",
+        "constraint:cultural_grounding",
+        "job:compile",
+        "modality:image",
+        "scenario:china_cultural_visual"
+      ],
       "templates": [
         {
           "role": "main",
@@ -2321,31 +2320,18 @@
           "path": "solutions/image/baojing-xilankapu-weaving-beta/prompts/main.en.md",
           "digest": "sha256:592d37678bcd018b914b8a1cac913d7d2080fb413749eb5aa94d4372c61d35d6"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "image",
-      "id": "candid-portrait-matrix",
-      "version": "1.0.0",
-      "digest": "sha256:4152b344324d26359b1b527999f8d55d27df0aeea59af81e0bbbf8d4933d85fd",
-      "category": "image",
-      "tags": [
-        "artifact:candid_portrait",
-        "category:image",
-        "constraint:batch_dedup",
-        "constraint:realism",
-        "job:generate",
-        "modality:image",
-        "scenario:summer_candid",
-        "stage:prompt_generation"
-      ],
       "capabilities": [
         "image",
         "negative_prompt_governance",
         "random_matrix_sampling"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:4152b344324d26359b1b527999f8d55d27df0aeea59af81e0bbbf8d4933d85fd",
+      "id": "candid-portrait-matrix",
       "locales": {
         "en": {
           "title": "Candid Lifestyle Portrait (Random Matrix)",
@@ -2363,6 +2349,19 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:candid_portrait",
+        "category:image",
+        "constraint:batch_dedup",
+        "constraint:realism",
+        "job:generate",
+        "modality:image",
+        "scenario:summer_candid",
+        "stage:prompt_generation"
+      ],
       "templates": [
         {
           "role": "delivery",
@@ -2376,29 +2375,18 @@
           "path": "solutions/image/candid-portrait-matrix/prompts/main.en.md",
           "digest": "sha256:a0ba9fa986a3617c6d62f37e4b972b0be3ddab0358a8531ac1b26f9d22fb5c13"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "image",
-      "id": "danzhai-miao-batik-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:65e6b685fb5f3a0af77b2e3b81d053d26b953173f288332bf0d2472231213a86",
-      "category": "image",
-      "tags": [
-        "artifact:scene_prompt",
-        "category:image",
-        "constraint:cultural_grounding",
-        "job:compile",
-        "modality:image",
-        "scenario:china_cultural_visual"
-      ],
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:65e6b685fb5f3a0af77b2e3b81d053d26b953173f288332bf0d2472231213a86",
+      "id": "danzhai-miao-batik-beta",
       "locales": {
         "en": {
           "title": "Danzhai Miao Batik Workshop",
@@ -2411,21 +2399,9 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/danzhai-miao-batik-beta/prompts/main.en.md",
-          "digest": "sha256:33409acd83881217817da6bad6d8ba8267173ce925510a27234dd4cd91961cc8"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "dong-grand-song-drum-tower-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:da2fd84329bdf093b9c160be1c17376c761a0ac231edde1eeb59d7ead1ffd96f",
-      "category": "image",
+      "rights": "internal",
       "tags": [
         "artifact:scene_prompt",
         "category:image",
@@ -2434,13 +2410,25 @@
         "modality:image",
         "scenario:china_cultural_visual"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/danzhai-miao-batik-beta/prompts/main.en.md",
+          "digest": "sha256:33409acd83881217817da6bad6d8ba8267173ce925510a27234dd4cd91961cc8"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:da2fd84329bdf093b9c160be1c17376c761a0ac231edde1eeb59d7ead1ffd96f",
+      "id": "dong-grand-song-drum-tower-beta",
       "locales": {
         "en": {
           "title": "Dong Grand Song in a Drum Tower",
@@ -2453,21 +2441,9 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/dong-grand-song-drum-tower-beta/prompts/main.en.md",
-          "digest": "sha256:32aaa938b5d714cd8b31f4a0ab045b1998b68592a325c5a6f4deb6a3796031ca"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "dunhuang-tang-reinterpretation-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:1735d73958e2be79dca689c21d68ca36123c3650adfc78f2f35de859593665aa",
-      "category": "image",
+      "rights": "internal",
       "tags": [
         "artifact:scene_prompt",
         "category:image",
@@ -2476,13 +2452,25 @@
         "modality:image",
         "scenario:china_cultural_visual"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/dong-grand-song-drum-tower-beta/prompts/main.en.md",
+          "digest": "sha256:32aaa938b5d714cd8b31f4a0ab045b1998b68592a325c5a6f4deb6a3796031ca"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:1735d73958e2be79dca689c21d68ca36123c3650adfc78f2f35de859593665aa",
+      "id": "dunhuang-tang-reinterpretation-beta",
       "locales": {
         "en": {
           "title": "Dunhuang-Inspired Contemporary Composition",
@@ -2495,6 +2483,17 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:scene_prompt",
+        "category:image",
+        "constraint:cultural_grounding",
+        "job:compile",
+        "modality:image",
+        "scenario:china_cultural_visual"
+      ],
       "templates": [
         {
           "role": "main",
@@ -2502,34 +2501,19 @@
           "path": "solutions/image/dunhuang-tang-reinterpretation-beta/prompts/main.en.md",
           "digest": "sha256:7a089234b81a8bf26ad0476809d5ad538aec8008dfc9adc33087b96065b3e2a4"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "image",
-      "id": "editorial-half-face-cover",
-      "version": "1.0.0",
-      "digest": "sha256:c5f0fb61e071a725dff13278bc018a398df31cd4edbbf09c1673d584decb37d3",
-      "category": "image",
-      "tags": [
-        "artifact:editorial_cover",
-        "category:image",
-        "constraint:character_consistency",
-        "constraint:realism",
-        "constraint:style_lock",
-        "constraint:text_legibility",
-        "job:generate",
-        "modality:image",
-        "scenario:magazine_cover",
-        "stage:prompt_generation"
-      ],
       "capabilities": [
         "image",
         "negative_prompt_governance",
         "reference_image",
         "style_layer"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:c5f0fb61e071a725dff13278bc018a398df31cd4edbbf09c1673d584decb37d3",
+      "id": "editorial-half-face-cover",
       "locales": {
         "en": {
           "title": "Editorial Half-Face Magazine Cover Portrait",
@@ -2547,6 +2531,21 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:editorial_cover",
+        "category:image",
+        "constraint:character_consistency",
+        "constraint:realism",
+        "constraint:style_lock",
+        "constraint:text_legibility",
+        "job:generate",
+        "modality:image",
+        "scenario:magazine_cover",
+        "stage:prompt_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -2554,26 +2553,10 @@
           "path": "solutions/image/editorial-half-face-cover/prompts/main.en.md",
           "digest": "sha256:3d72a46a8fcb2b16376060f18079cdfea138fe49e1c7a646df9311d4462ae44b"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "image",
-      "id": "eikona-human-realtexture",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:aad42d3c0b00d1b15ce45cd820b68afc7cc73bff7cfcfd54c17d052529e741ba",
-      "category": "image",
-      "tags": [
-        "artifact:human_realtexture",
-        "category:image",
-        "constraint:character_consistency",
-        "constraint:negative_blacklist",
-        "constraint:quantified_foreground",
-        "constraint:realism",
-        "job:generate",
-        "modality:image",
-        "scenario:human_asset",
-        "stage:prompt_generation"
-      ],
       "capabilities": [
         "body_shape_lock",
         "identity_lock",
@@ -2583,8 +2566,9 @@
         "run_id_index_safety",
         "texture_recipe"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:aad42d3c0b00d1b15ce45cd820b68afc7cc73bff7cfcfd54c17d052529e741ba",
+      "id": "eikona-human-realtexture",
       "locales": {
         "en": {
           "title": "Eikona Human Realtexture Asset",
@@ -2605,6 +2589,8 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
       "realtexture_recipe": {
         "negative_blacklist": [
           {
@@ -2661,6 +2647,19 @@
           }
         ]
       },
+      "rights": "internal",
+      "tags": [
+        "artifact:human_realtexture",
+        "category:image",
+        "constraint:character_consistency",
+        "constraint:negative_blacklist",
+        "constraint:quantified_foreground",
+        "constraint:realism",
+        "job:generate",
+        "modality:image",
+        "scenario:human_asset",
+        "stage:prompt_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -2668,29 +2667,18 @@
           "path": "solutions/image/eikona-human-realtexture/prompts/main.en.md",
           "digest": "sha256:648d8ef9c9594f3f44c71a4b5945ae50958decae1a9e50620ddbbd52737f1cb9"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "image",
-      "id": "fenghuang-miao-embroidery-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:32bab8240be8252c1d2ed79c33bcf1c9e65a647810ac113db4caeb0b9d0551a0",
-      "category": "image",
-      "tags": [
-        "artifact:scene_prompt",
-        "category:image",
-        "constraint:cultural_grounding",
-        "job:compile",
-        "modality:image",
-        "scenario:china_cultural_visual"
-      ],
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:32bab8240be8252c1d2ed79c33bcf1c9e65a647810ac113db4caeb0b9d0551a0",
+      "id": "fenghuang-miao-embroidery-beta",
       "locales": {
         "en": {
           "title": "Fenghuang Miao Embroidery",
@@ -2703,21 +2691,9 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/fenghuang-miao-embroidery-beta/prompts/main.en.md",
-          "digest": "sha256:a7fbefee1a780ec4d2ebe13f33704c4a82f5eb7520aa37f2295060e642f5555f"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "fenghuang-miao-silversmith-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:69b0e52c1e355e0a780e9a9ebb3d655bf35c3b29d5cc9bbcd73a771ce57b37b7",
-      "category": "image",
+      "rights": "internal",
       "tags": [
         "artifact:scene_prompt",
         "category:image",
@@ -2726,13 +2702,25 @@
         "modality:image",
         "scenario:china_cultural_visual"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/fenghuang-miao-embroidery-beta/prompts/main.en.md",
+          "digest": "sha256:a7fbefee1a780ec4d2ebe13f33704c4a82f5eb7520aa37f2295060e642f5555f"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:69b0e52c1e355e0a780e9a9ebb3d655bf35c3b29d5cc9bbcd73a771ce57b37b7",
+      "id": "fenghuang-miao-silversmith-beta",
       "locales": {
         "en": {
           "title": "Fenghuang Miao Silversmith Workshop",
@@ -2745,6 +2733,17 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:scene_prompt",
+        "category:image",
+        "constraint:cultural_grounding",
+        "job:compile",
+        "modality:image",
+        "scenario:china_cultural_visual"
+      ],
       "templates": [
         {
           "role": "main",
@@ -2752,30 +2751,60 @@
           "path": "solutions/image/fenghuang-miao-silversmith-beta/prompts/main.en.md",
           "digest": "sha256:f6527f4f0c64f59046caec973e4ad63fee3759bc0300175d6a40246cc98a49b1"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "image",
-      "id": "grounded-pose-library",
-      "version": "1.0.0",
-      "digest": "sha256:ab6fb2cf2c120cf2e7d00f501612528675da42f9a12db2f8b744f2a117a61bb7",
+      "capabilities": [
+        "image",
+        "negative_prompt_governance",
+        "sprite_grid_contract"
+      ],
       "category": "image",
+      "digest": "sha256:d3068a54b59aa1a85ca86c58dccb4318a77121b14a0fea1ec569e3f0642f481c",
+      "id": "gif-sticker-atlas",
+      "locales": {
+        "en": {
+          "title": "Chat Sticker Sprite Atlas (4x4, transparent)",
+          "summary": "Render one transparent 4x4 chat-sticker sprite atlas of a character, one distinct pose per cell and no lettering, for a coded GIF sticker pack",
+          "usage": "Bind the character, the exact 16 chat lines in reading order, and a reference note; compose captions and motion later in code"
+        },
+        "zh-CN": {
+          "title": "聊天表情精灵图集（4×4 透明）",
+          "summary": "把角色画成一张 4×4 透明聊天表情图集，每格一个不同姿势且不含文字，供代码合成 GIF 表情包",
+          "usage": "绑定角色、按阅读顺序排列的 16 句台词和参考图说明；台词与动作稍后用代码合成"
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
       "tags": [
-        "artifact:pose_clause",
+        "artifact:sprite_atlas",
         "category:image",
-        "constraint:camera_relative_directions",
-        "constraint:style_neutral",
+        "constraint:transparency",
         "job:generate",
         "modality:image",
-        "scenario:pose_reference",
+        "scenario:chat_sticker",
         "stage:prompt_generation"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/gif-sticker-atlas/prompts/main.en.md",
+          "digest": "sha256:153257bcbebebb6c211c72d063ac350d8816e2fd3cec86d877f8334593205da6"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
       "capabilities": [
         "image",
         "pose_reference"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:ab6fb2cf2c120cf2e7d00f501612528675da42f9a12db2f8b744f2a117a61bb7",
+      "id": "grounded-pose-library",
       "locales": {
         "en": {
           "title": "Grounded Pose Library",
@@ -2793,6 +2822,19 @@
           "usage": "从 assets/poses 选姿势，直接复制 examples/\u003cid\u003e/pose-clause.en.md，或按五槽位绑定编译"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:pose_clause",
+        "category:image",
+        "constraint:camera_relative_directions",
+        "constraint:style_neutral",
+        "job:generate",
+        "modality:image",
+        "scenario:pose_reference",
+        "stage:prompt_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -2800,29 +2842,18 @@
           "path": "solutions/image/grounded-pose-library/prompts/main.en.md",
           "digest": "sha256:df94584e7239c316a42eab5f9d0cba3c6bcbbc80eb3a1d56d0f0d8cdb2ed0a13"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "image",
-      "id": "guyuan-brick-carving-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:87c3715910995e44399194cfd97e5d8280115566f6cc8412d6b96db7ca2e6fb1",
-      "category": "image",
-      "tags": [
-        "artifact:scene_prompt",
-        "category:image",
-        "constraint:cultural_grounding",
-        "job:compile",
-        "modality:image",
-        "scenario:china_cultural_visual"
-      ],
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:87c3715910995e44399194cfd97e5d8280115566f6cc8412d6b96db7ca2e6fb1",
+      "id": "guyuan-brick-carving-beta",
       "locales": {
         "en": {
           "title": "Guyuan Brick Carving Courtyard",
@@ -2835,21 +2866,9 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/guyuan-brick-carving-beta/prompts/main.en.md",
-          "digest": "sha256:71a8fc1809a54c819eb4e042cf35a74f6549fa17594231e23f338939d268b707"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "huayuan-contemporary-embroidery-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:1d6972b70139dbadac445ff92ded3eb779f02175b30220a8b210405e40ea74e6",
-      "category": "image",
+      "rights": "internal",
       "tags": [
         "artifact:scene_prompt",
         "category:image",
@@ -2858,13 +2877,25 @@
         "modality:image",
         "scenario:china_cultural_visual"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/guyuan-brick-carving-beta/prompts/main.en.md",
+          "digest": "sha256:71a8fc1809a54c819eb4e042cf35a74f6549fa17594231e23f338939d268b707"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:1d6972b70139dbadac445ff92ded3eb779f02175b30220a8b210405e40ea74e6",
+      "id": "huayuan-contemporary-embroidery-beta",
       "locales": {
         "en": {
           "title": "Huayuan Contemporary Embroidery Workshop",
@@ -2877,6 +2908,17 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:scene_prompt",
+        "category:image",
+        "constraint:cultural_grounding",
+        "job:compile",
+        "modality:image",
+        "scenario:china_cultural_visual"
+      ],
       "templates": [
         {
           "role": "main",
@@ -2884,33 +2926,19 @@
           "path": "solutions/image/huayuan-contemporary-embroidery-beta/prompts/main.en.md",
           "digest": "sha256:a78b65da947064197f789a67ba97172a91ac042c00411c9f6e56bed687847128"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "image",
-      "id": "iconic-landmark-poster",
-      "version": "1.0.0",
-      "digest": "sha256:48599f645399f5228bcb5329e99df30da69ab5a19c0a8fcd60d314fa4694b094",
-      "category": "image",
-      "tags": [
-        "artifact:poster",
-        "category:image",
-        "constraint:series_consistency",
-        "constraint:visual_system_lock",
-        "job:generate",
-        "modality:image",
-        "scenario:city_landmark",
-        "stage:prompt_generation",
-        "use:cover"
-      ],
       "capabilities": [
         "archival_typography",
         "image",
         "negative_prompt_governance",
         "series_visual_system"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:48599f645399f5228bcb5329e99df30da69ab5a19c0a8fcd60d314fa4694b094",
+      "id": "iconic-landmark-poster",
       "locales": {
         "en": {
           "title": "ICONIC LANDMARK SERIES City Landmark Poster",
@@ -2928,6 +2956,20 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:poster",
+        "category:image",
+        "constraint:series_consistency",
+        "constraint:visual_system_lock",
+        "job:generate",
+        "modality:image",
+        "scenario:city_landmark",
+        "stage:prompt_generation",
+        "use:cover"
+      ],
       "templates": [
         {
           "role": "main",
@@ -2935,29 +2977,18 @@
           "path": "solutions/image/iconic-landmark-poster/prompts/main.en.md",
           "digest": "sha256:d5cf6e7303bf9a4e5f3cab103bcf149e6cee78b2dc70b86429156dabc1070419"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "image",
-      "id": "jingxi-zhuang-brocade-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:6c85da68fc1aadaa4cbabe03fd070a7a881e9b980dd1e4efcd94d8675082ddaf",
-      "category": "image",
-      "tags": [
-        "artifact:scene_prompt",
-        "category:image",
-        "constraint:cultural_grounding",
-        "job:compile",
-        "modality:image",
-        "scenario:china_cultural_visual"
-      ],
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:6c85da68fc1aadaa4cbabe03fd070a7a881e9b980dd1e4efcd94d8675082ddaf",
+      "id": "jingxi-zhuang-brocade-beta",
       "locales": {
         "en": {
           "title": "Jingxi Zhuang Brocade",
@@ -2970,21 +3001,9 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/jingxi-zhuang-brocade-beta/prompts/main.en.md",
-          "digest": "sha256:14d1e353ac49bc9abbd07a3c5c939cbac514e28f39d03c83f5b984b5ad7d3d95"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "jishou-miao-drum-dance-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:537c905173503f91505d45aef5605e54d3c45a22a033d3c56d9b7be4be1abc76",
-      "category": "image",
+      "rights": "internal",
       "tags": [
         "artifact:scene_prompt",
         "category:image",
@@ -2993,13 +3012,25 @@
         "modality:image",
         "scenario:china_cultural_visual"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/jingxi-zhuang-brocade-beta/prompts/main.en.md",
+          "digest": "sha256:14d1e353ac49bc9abbd07a3c5c939cbac514e28f39d03c83f5b984b5ad7d3d95"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:537c905173503f91505d45aef5605e54d3c45a22a033d3c56d9b7be4be1abc76",
+      "id": "jishou-miao-drum-dance-beta",
       "locales": {
         "en": {
           "title": "Jishou Miao Drum Dance",
@@ -3012,21 +3043,9 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/jishou-miao-drum-dance-beta/prompts/main.en.md",
-          "digest": "sha256:f4970205f57db8b4f340ca4bd38f844d4c4e578a7e9bebb9db4a62ebded72ab1"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "kashgar-uyghur-muqam-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:e8c65d1c334504c386eefb29f3525a1d35fdc72a65842dd80da7811a67059ecd",
-      "category": "image",
+      "rights": "internal",
       "tags": [
         "artifact:scene_prompt",
         "category:image",
@@ -3035,13 +3054,25 @@
         "modality:image",
         "scenario:china_cultural_visual"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/jishou-miao-drum-dance-beta/prompts/main.en.md",
+          "digest": "sha256:f4970205f57db8b4f340ca4bd38f844d4c4e578a7e9bebb9db4a62ebded72ab1"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:e8c65d1c334504c386eefb29f3525a1d35fdc72a65842dd80da7811a67059ecd",
+      "id": "kashgar-uyghur-muqam-beta",
       "locales": {
         "en": {
           "title": "Kashgar Uyghur Muqam Courtyard",
@@ -3054,21 +3085,9 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/kashgar-uyghur-muqam-beta/prompts/main.en.md",
-          "digest": "sha256:f44ee7eeb0f589275843ef0e9575a44dc81d98ffd1263cfda404287c140bba04"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "laochehe-living-village-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:150a6263184de3bf35eab1aa7d3e5cf2bca7c48e41f20a348ac52374749e1736",
-      "category": "image",
+      "rights": "internal",
       "tags": [
         "artifact:scene_prompt",
         "category:image",
@@ -3077,13 +3096,25 @@
         "modality:image",
         "scenario:china_cultural_visual"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/kashgar-uyghur-muqam-beta/prompts/main.en.md",
+          "digest": "sha256:f44ee7eeb0f589275843ef0e9575a44dc81d98ffd1263cfda404287c140bba04"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:150a6263184de3bf35eab1aa7d3e5cf2bca7c48e41f20a348ac52374749e1736",
+      "id": "laochehe-living-village-beta",
       "locales": {
         "en": {
           "title": "Laochehe Living Timber Village",
@@ -3096,21 +3127,9 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/laochehe-living-village-beta/prompts/main.en.md",
-          "digest": "sha256:b2095f086407a424daf18b8e3e4fd0e2b4786b3e0ac2d8a29ad1a87f1405a2af"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "laosicheng-rainy-archaeology-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:d5c808ca81d6037e586f49207d5237f348bc4fa68ce6ce9c2957cb98f8506995",
-      "category": "image",
+      "rights": "internal",
       "tags": [
         "artifact:scene_prompt",
         "category:image",
@@ -3119,13 +3138,25 @@
         "modality:image",
         "scenario:china_cultural_visual"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/laochehe-living-village-beta/prompts/main.en.md",
+          "digest": "sha256:b2095f086407a424daf18b8e3e4fd0e2b4786b3e0ac2d8a29ad1a87f1405a2af"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:d5c808ca81d6037e586f49207d5237f348bc4fa68ce6ce9c2957cb98f8506995",
+      "id": "laosicheng-rainy-archaeology-beta",
       "locales": {
         "en": {
           "title": "Laosicheng Rainy Archaeological Landscape",
@@ -3138,21 +3169,9 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/laosicheng-rainy-archaeology-beta/prompts/main.en.md",
-          "digest": "sha256:6333d9685f9eeacbb0a7d3b1fc764d5641fe626af1a4e4486a1d02fe0dce25d1"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "lhasa-applique-thangka-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:509cab5626965d48fa9e1a4e4e309f29f2b18a7b52f829ece4fe3d0e6243a51f",
-      "category": "image",
+      "rights": "internal",
       "tags": [
         "artifact:scene_prompt",
         "category:image",
@@ -3161,13 +3180,25 @@
         "modality:image",
         "scenario:china_cultural_visual"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/laosicheng-rainy-archaeology-beta/prompts/main.en.md",
+          "digest": "sha256:6333d9685f9eeacbb0a7d3b1fc764d5641fe626af1a4e4486a1d02fe0dce25d1"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:509cab5626965d48fa9e1a4e4e309f29f2b18a7b52f829ece4fe3d0e6243a51f",
+      "id": "lhasa-applique-thangka-beta",
       "locales": {
         "en": {
           "title": "Lhasa Applique Thangka Craft",
@@ -3180,21 +3211,9 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/lhasa-applique-thangka-beta/prompts/main.en.md",
-          "digest": "sha256:1c047e3a9604db184205072078e5c6d0588765e17694685856494bf3f3f0838f"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "liye-qin-administration-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:c9f89ba1d08613bdcb66ab835dcfde21bbfc0d948310f9b54f3f64c31e2b47a9",
-      "category": "image",
+      "rights": "internal",
       "tags": [
         "artifact:scene_prompt",
         "category:image",
@@ -3203,13 +3222,25 @@
         "modality:image",
         "scenario:china_cultural_visual"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/lhasa-applique-thangka-beta/prompts/main.en.md",
+          "digest": "sha256:1c047e3a9604db184205072078e5c6d0588765e17694685856494bf3f3f0838f"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:c9f89ba1d08613bdcb66ab835dcfde21bbfc0d948310f9b54f3f64c31e2b47a9",
+      "id": "liye-qin-administration-beta",
       "locales": {
         "en": {
           "title": "Liye Qin Administrative Scene",
@@ -3222,21 +3253,9 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/liye-qin-administration-beta/prompts/main.en.md",
-          "digest": "sha256:2924de68344703c5b0f948bc78650acfb98852a2616645102bb09670bcbc9416"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "longsheng-red-yao-portrait-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:d8a943af139b0a5ca6d3c562d97f5317cda4b9292e2bf8062499773fdd08c1e2",
-      "category": "image",
+      "rights": "internal",
       "tags": [
         "artifact:scene_prompt",
         "category:image",
@@ -3245,13 +3264,25 @@
         "modality:image",
         "scenario:china_cultural_visual"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/liye-qin-administration-beta/prompts/main.en.md",
+          "digest": "sha256:2924de68344703c5b0f948bc78650acfb98852a2616645102bb09670bcbc9416"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:d8a943af139b0a5ca6d3c562d97f5317cda4b9292e2bf8062499773fdd08c1e2",
+      "id": "longsheng-red-yao-portrait-beta",
       "locales": {
         "en": {
           "title": "Longsheng Red Yao Environmental Portrait",
@@ -3264,21 +3295,9 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/longsheng-red-yao-portrait-beta/prompts/main.en.md",
-          "digest": "sha256:0c667a88251c5de445ca459ec7d7fa110afceac7df130c03a5442cfd72940735"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "mongolian-long-song-steppe-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:133f1eee83089f62c8cd030c8e6c47e2bc41d1b8278ff25c0dc35a7da284d4e8",
-      "category": "image",
+      "rights": "internal",
       "tags": [
         "artifact:scene_prompt",
         "category:image",
@@ -3287,13 +3306,25 @@
         "modality:image",
         "scenario:china_cultural_visual"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/longsheng-red-yao-portrait-beta/prompts/main.en.md",
+          "digest": "sha256:0c667a88251c5de445ca459ec7d7fa110afceac7df130c03a5442cfd72940735"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:133f1eee83089f62c8cd030c8e6c47e2bc41d1b8278ff25c0dc35a7da284d4e8",
+      "id": "mongolian-long-song-steppe-beta",
       "locales": {
         "en": {
           "title": "Mongolian Long Song on the Steppe",
@@ -3306,6 +3337,17 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:scene_prompt",
+        "category:image",
+        "constraint:cultural_grounding",
+        "job:compile",
+        "modality:image",
+        "scenario:china_cultural_visual"
+      ],
       "templates": [
         {
           "role": "main",
@@ -3313,31 +3355,18 @@
           "path": "solutions/image/mongolian-long-song-steppe-beta/prompts/main.en.md",
           "digest": "sha256:350a47fb6604d4830e9e57bec5f3416af6b9006c47b99965fa00c982b2e477c3"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "image",
-      "id": "new-england-gothic-documentary",
-      "version": "1.0.0",
-      "digest": "sha256:271825a75126103539f4e98da6a1f88acdc0df1036de4042b20991cc6669f2a3",
-      "category": "image",
-      "tags": [
-        "artifact:documentary_photograph",
-        "category:image",
-        "constraint:muted_palette",
-        "constraint:style_lock",
-        "job:generate",
-        "modality:image",
-        "scenario:small_town_documentary",
-        "stage:prompt_generation"
-      ],
       "capabilities": [
         "image",
         "negative_prompt_governance",
         "style_layer"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:271825a75126103539f4e98da6a1f88acdc0df1036de4042b20991cc6669f2a3",
+      "id": "new-england-gothic-documentary",
       "locales": {
         "en": {
           "title": "New England Gothic Documentary Style Layer",
@@ -3354,6 +3383,19 @@
           "usage": "绑定人物与场景变量，固定风格段落不变；可选画幅前缀"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:documentary_photograph",
+        "category:image",
+        "constraint:muted_palette",
+        "constraint:style_lock",
+        "job:generate",
+        "modality:image",
+        "scenario:small_town_documentary",
+        "stage:prompt_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -3361,14 +3403,28 @@
           "path": "solutions/image/new-england-gothic-documentary/prompts/main.en.md",
           "digest": "sha256:624e04cd85d3a0519802d8658df95622544d14a9cb0ee2dc2d1ca656ffbb6e08"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "image",
-      "id": "pixel-battle-sprite",
-      "version": "1.0.0",
-      "digest": "sha256:c94849a33c2e1ecfcde17188ada3525d54893867f878b237d0241754c09a3eaf",
+      "capabilities": [
+        "image",
+        "negative_prompt_governance",
+        "sprite_grid_contract"
+      ],
       "category": "image",
+      "digest": "sha256:c94849a33c2e1ecfcde17188ada3525d54893867f878b237d0241754c09a3eaf",
+      "id": "pixel-battle-sprite",
+      "locales": {
+        "en": {
+          "title": "Pixel Battle Sprite Sheet (4x4)",
+          "summary": "Convert a character into a chibi pixel-art battle sprite as a 4x4 transparent RGBA PNG with 16 loopable combat frames",
+          "usage": "Bind character (reference image and/or description) and optional combat style; pair with the sprite_to_gif.py code pipeline for GIF conversion"
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
       "tags": [
         "artifact:sprite_sheet",
         "category:image",
@@ -3379,20 +3435,6 @@
         "scenario:game_sprite",
         "stage:prompt_generation"
       ],
-      "capabilities": [
-        "image",
-        "negative_prompt_governance",
-        "sprite_grid_contract"
-      ],
-      "rights": "internal",
-      "maturity": "exploratory",
-      "locales": {
-        "en": {
-          "title": "Pixel Battle Sprite Sheet (4x4)",
-          "summary": "Convert a character into a chibi pixel-art battle sprite as a 4x4 transparent RGBA PNG with 16 loopable combat frames",
-          "usage": "Bind character (reference image and/or description) and optional combat style; pair with the sprite_to_gif.py code pipeline for GIF conversion"
-        }
-      },
       "templates": [
         {
           "role": "main",
@@ -3400,31 +3442,18 @@
           "path": "solutions/image/pixel-battle-sprite/prompts/main.en.md",
           "digest": "sha256:bf6a60585112f0114c75a388474881047dfc2a61371b3fe7ddcae8cf50b2f1df"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "image",
-      "id": "pop-science-encyclopedia",
-      "version": "1.0.0",
-      "digest": "sha256:7b7e4827a6240e51e7ff3e135923c5d2de39dc8c0161854cd8683b1625ef4144",
-      "category": "image",
-      "tags": [
-        "artifact:science_infographic",
-        "category:image",
-        "constraint:chinese_text",
-        "constraint:editorial_layout",
-        "job:generate",
-        "modality:image",
-        "scenario:popular_science",
-        "stage:prompt_generation"
-      ],
       "capabilities": [
         "image",
         "information_design",
         "style_layer"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:7b7e4827a6240e51e7ff3e135923c5d2de39dc8c0161854cd8683b1625ef4144",
+      "id": "pop-science-encyclopedia",
       "locales": {
         "en": {
           "title": "Popular Science Encyclopedia Infographic",
@@ -3436,6 +3465,19 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:science_infographic",
+        "category:image",
+        "constraint:chinese_text",
+        "constraint:editorial_layout",
+        "job:generate",
+        "modality:image",
+        "scenario:popular_science",
+        "stage:prompt_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -3443,31 +3485,18 @@
           "path": "solutions/image/pop-science-encyclopedia/prompts/main.en.md",
           "digest": "sha256:0102603939c47608dc445d234bc0fdd6750e02fd355da541d8d0fe03611fb703"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "image",
-      "id": "precision-candid-shot",
-      "version": "1.0.0",
-      "digest": "sha256:8d2245222857c14f5b0834cf6ab608c8affeed1d3cb4673643ce51dd59b0a915",
-      "category": "image",
-      "tags": [
-        "artifact:candid_photo",
-        "category:image",
-        "constraint:quantified_parameters",
-        "constraint:realism",
-        "job:generate",
-        "modality:image",
-        "scenario:precision_candid",
-        "stage:prompt_generation"
-      ],
       "capabilities": [
         "image",
         "negative_prompt_governance",
         "quantized_camera_parameters"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:8d2245222857c14f5b0834cf6ab608c8affeed1d3cb4673643ce51dd59b0a915",
+      "id": "precision-candid-shot",
       "locales": {
         "en": {
           "title": "Precision-Parameterized Candid Shot",
@@ -3485,6 +3514,19 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:candid_photo",
+        "category:image",
+        "constraint:quantified_parameters",
+        "constraint:realism",
+        "job:generate",
+        "modality:image",
+        "scenario:precision_candid",
+        "stage:prompt_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -3492,29 +3534,18 @@
           "path": "solutions/image/precision-candid-shot/prompts/main.en.md",
           "digest": "sha256:047a1f4d5ec0304d53682c9da1ef7a59c8a38999b5b678b9691a1b5ddab2cd19"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "image",
-      "id": "shiyanping-stilt-houses-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:702fef706f18d865e739b4f217247847dec2eab7918ddbb6030d423cb0721c4a",
-      "category": "image",
-      "tags": [
-        "artifact:scene_prompt",
-        "category:image",
-        "constraint:cultural_grounding",
-        "job:compile",
-        "modality:image",
-        "scenario:china_cultural_visual"
-      ],
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:702fef706f18d865e739b4f217247847dec2eab7918ddbb6030d423cb0721c4a",
+      "id": "shiyanping-stilt-houses-beta",
       "locales": {
         "en": {
           "title": "Shiyanping Timber Stilt Houses",
@@ -3527,6 +3558,17 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:scene_prompt",
+        "category:image",
+        "constraint:cultural_grounding",
+        "job:compile",
+        "modality:image",
+        "scenario:china_cultural_visual"
+      ],
       "templates": [
         {
           "role": "main",
@@ -3534,31 +3576,18 @@
           "path": "solutions/image/shiyanping-stilt-houses-beta/prompts/main.en.md",
           "digest": "sha256:f9ff47c18d495961af0e2024b6c8306b269e50f007dbf685af95fe8a4b90457a"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "image",
-      "id": "southern-gothic-documentary",
-      "version": "1.0.0",
-      "digest": "sha256:8617369bd711fe8a4f2d96b18e0aef9fe0056d16b40e2b8ff7730342042fd3df",
-      "category": "image",
-      "tags": [
-        "artifact:documentary_photograph",
-        "category:image",
-        "constraint:muted_palette",
-        "constraint:style_lock",
-        "job:generate",
-        "modality:image",
-        "scenario:southern_gothic",
-        "stage:prompt_generation"
-      ],
       "capabilities": [
         "image",
         "negative_prompt_governance",
         "style_layer"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:8617369bd711fe8a4f2d96b18e0aef9fe0056d16b40e2b8ff7730342042fd3df",
+      "id": "southern-gothic-documentary",
       "locales": {
         "en": {
           "title": "Southern Gothic Documentary Style Layer",
@@ -3575,23 +3604,11 @@
           "usage": "绑定人物与场景变量，固定风格段落不变；可选画幅前缀"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/southern-gothic-documentary/prompts/main.en.md",
-          "digest": "sha256:822c42e6bf98bc7831259785fc9af82360351b9ebc6a8c46a985ab0c335d2f9c"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "southern-gothic-style-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:f3d8efbf6f53c8e272d6be00343b0a500de8ec44e3602cdf6306ed9c97583365",
-      "category": "image",
+      "rights": "internal",
       "tags": [
-        "artifact:styled_image",
+        "artifact:documentary_photograph",
         "category:image",
         "constraint:muted_palette",
         "constraint:style_lock",
@@ -3600,13 +3617,25 @@
         "scenario:southern_gothic",
         "stage:prompt_generation"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/southern-gothic-documentary/prompts/main.en.md",
+          "digest": "sha256:822c42e6bf98bc7831259785fc9af82360351b9ebc6a8c46a985ab0c335d2f9c"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
       "capabilities": [
         "image",
         "negative_prompt_governance",
         "style_layer"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:f3d8efbf6f53c8e272d6be00343b0a500de8ec44e3602cdf6306ed9c97583365",
+      "id": "southern-gothic-style-beta",
       "locales": {
         "en": {
           "title": "Southern Gothic Style Pack",
@@ -3618,6 +3647,19 @@
           "usage": "换场景、人物与主题句，风格段固定；安静纪实滤镜走 southern-gothic-documentary；出图执行交 Eikona"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:styled_image",
+        "category:image",
+        "constraint:muted_palette",
+        "constraint:style_lock",
+        "job:generate",
+        "modality:image",
+        "scenario:southern_gothic",
+        "stage:prompt_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -3625,33 +3667,19 @@
           "path": "solutions/image/southern-gothic-style-beta/prompts/main.en.md",
           "digest": "sha256:c6ec6bca634b75cfcc227c72c117cb5c4f8d85237b90122bd206265a3ed7f5b0"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "image",
-      "id": "style-scene-pairing-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:f96773516a4f08ca4aecde706d8147eb783216f43ec9e0a2bf6874cabbca31a8",
-      "category": "image",
-      "tags": [
-        "artifact:scene_prompt",
-        "category:image",
-        "constraint:cultural_grounding",
-        "constraint:sensitivity_guarded",
-        "job:compile",
-        "modality:image",
-        "modality:text",
-        "scenario:style_pairing",
-        "stage:prompt_generation"
-      ],
       "capabilities": [
         "cultural_legitimacy_grading",
         "provider_neutral",
         "sensitivity_guard",
         "style_pairing"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:f96773516a4f08ca4aecde706d8147eb783216f43ec9e0a2bf6874cabbca31a8",
+      "id": "style-scene-pairing-beta",
       "locales": {
         "en": {
           "title": "Style-Scene-Theme Pairing Compiler",
@@ -3663,6 +3691,20 @@
           "usage": "地区事实先进合理性判断再选风格；产出喂给各风格层模板或 video-prompt-optimization-beta 的 style_requirements"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:scene_prompt",
+        "category:image",
+        "constraint:cultural_grounding",
+        "constraint:sensitivity_guarded",
+        "job:compile",
+        "modality:image",
+        "modality:text",
+        "scenario:style_pairing",
+        "stage:prompt_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -3670,25 +3712,17 @@
           "path": "solutions/image/style-scene-pairing-beta/prompts/main.en.md",
           "digest": "sha256:ae166ac641ffbcd81694f8333635c2d82172483fa61b1949a915e6d9d22b84b8"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "image",
-      "id": "visual-exploration-starter-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:c9e37947061ba7e35c52d71a7596f73b947904e9a815438016489e154bb6b5bf",
-      "category": "image",
-      "tags": [
-        "artifact:visual_direction",
-        "job:explore",
-        "modality:image"
-      ],
       "capabilities": [
         "structured_output",
         "text"
       ],
-      "rights": "free-evaluation",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:c9e37947061ba7e35c52d71a7596f73b947904e9a815438016489e154bb6b5bf",
+      "id": "visual-exploration-starter-beta",
       "locales": {
         "en": {
           "title": "Visual exploration starter",
@@ -3700,6 +3734,14 @@
           "usage": "免费 beta；英文编译，中文指南，出图另行确认"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "free-evaluation",
+      "tags": [
+        "artifact:visual_direction",
+        "job:explore",
+        "modality:image"
+      ],
       "templates": [
         {
           "role": "main",
@@ -3707,30 +3749,19 @@
           "path": "solutions/image/visual-exploration-starter-beta/prompts/main.en.md",
           "digest": "sha256:1d45b8238ee717d5e33e5f20070e95fedb51e2986335cf3893c2b93cd6d03885"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "image",
-      "id": "xhs-product-cover-v2",
-      "version": "2.0.0",
-      "digest": "sha256:33399e982160127e116d38dc819031a69f7aa8ff966e2eb0e660ce8a709f8322",
-      "category": "image",
-      "tags": [
-        "artifact:cover_image",
-        "category:image",
-        "constraint:text_legibility",
-        "job:generate",
-        "modality:image",
-        "platform:xiaohongshu"
-      ],
       "capabilities": [
         "generation",
         "image",
         "visual",
         "visual_composition"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:33399e982160127e116d38dc819031a69f7aa8ff966e2eb0e660ce8a709f8322",
+      "id": "xhs-product-cover-v2",
       "locales": {
         "en": {
           "title": "Xiaohongshu product cover v2",
@@ -3747,6 +3778,17 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:cover_image",
+        "category:image",
+        "constraint:text_legibility",
+        "job:generate",
+        "modality:image",
+        "platform:xiaohongshu"
+      ],
       "templates": [
         {
           "role": "delivery",
@@ -3760,28 +3802,17 @@
           "path": "solutions/image/xhs-product-cover-v2/prompts/main.en.md",
           "digest": "sha256:b768436847208699ec8752386e79343df1feb99d423d28f72ee6bf7cc5ba7efd"
         }
-      ]
+      ],
+      "version": "2.0.0"
     },
     {
-      "package_id": "image",
-      "id": "xhs-product-cover",
-      "version": "1.0.0",
-      "digest": "sha256:13cbe5fda23a06bccde2d0cd883205bb7a532381adf1204227ce83422de20451",
-      "category": "image",
-      "tags": [
-        "artifact:cover_image",
-        "category:image",
-        "constraint:text_legibility",
-        "job:generate",
-        "modality:image",
-        "platform:xiaohongshu"
-      ],
       "capabilities": [
         "image",
         "visual_composition"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:13cbe5fda23a06bccde2d0cd883205bb7a532381adf1204227ce83422de20451",
+      "id": "xhs-product-cover",
       "locales": {
         "en": {
           "title": "Xiaohongshu product cover",
@@ -3798,6 +3829,17 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:cover_image",
+        "category:image",
+        "constraint:text_legibility",
+        "job:generate",
+        "modality:image",
+        "platform:xiaohongshu"
+      ],
       "templates": [
         {
           "role": "main",
@@ -3811,31 +3853,18 @@
           "path": "solutions/image/xhs-product-cover/prompts/main.zh-CN.md",
           "digest": "sha256:c731bfe27a14c7c741284c2ce9c5abab7a9111af2fe5d8dbc4fef481b8ae263c"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "image",
-      "id": "xianxia-hazy-fantasy",
-      "version": "1.0.0",
-      "digest": "sha256:030f39b3b5c530337828b3f3ef3508e2b3ce33f816f757de3044ddd2a38b3859",
-      "category": "image",
-      "tags": [
-        "artifact:fantasy_portrait",
-        "category:image",
-        "constraint:low_saturation",
-        "constraint:style_lock",
-        "job:generate",
-        "modality:image",
-        "scenario:xianxia",
-        "stage:prompt_generation"
-      ],
       "capabilities": [
         "image",
         "negative_prompt_governance",
         "style_layer"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:030f39b3b5c530337828b3f3ef3508e2b3ce33f816f757de3044ddd2a38b3859",
+      "id": "xianxia-hazy-fantasy",
       "locales": {
         "en": {
           "title": "Xianxia Hazy Fantasy Style Layer",
@@ -3847,6 +3876,19 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:fantasy_portrait",
+        "category:image",
+        "constraint:low_saturation",
+        "constraint:style_lock",
+        "job:generate",
+        "modality:image",
+        "scenario:xianxia",
+        "stage:prompt_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -3854,29 +3896,18 @@
           "path": "solutions/image/xianxia-hazy-fantasy/prompts/main.en.md",
           "digest": "sha256:c03ef9bf2ee48ee973bdbfdf6ddc0f38ed083fec7563e4c3afba121ceabcd43e"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "image",
-      "id": "xide-yi-lacquerware-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:8255f31f4694cac0f2bbe5c554f66289e54e600bd81b22c499da1cdea5e06605",
-      "category": "image",
-      "tags": [
-        "artifact:scene_prompt",
-        "category:image",
-        "constraint:cultural_grounding",
-        "job:compile",
-        "modality:image",
-        "scenario:china_cultural_visual"
-      ],
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:8255f31f4694cac0f2bbe5c554f66289e54e600bd81b22c499da1cdea5e06605",
+      "id": "xide-yi-lacquerware-beta",
       "locales": {
         "en": {
           "title": "Xide Yi Lacquerware",
@@ -3889,21 +3920,9 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/image/xide-yi-lacquerware-beta/prompts/main.en.md",
-          "digest": "sha256:0c63ebe5f64040eb47933b1f144515cfe58260430d2f0dc63a48e806d9264c71"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "image",
-      "id": "yongshun-baishou-dance-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:676cbffcc97688b3113c98a5517013cd01d31f53177c6039913411fc60db14b6",
-      "category": "image",
+      "rights": "internal",
       "tags": [
         "artifact:scene_prompt",
         "category:image",
@@ -3912,13 +3931,25 @@
         "modality:image",
         "scenario:china_cultural_visual"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/xide-yi-lacquerware-beta/prompts/main.en.md",
+          "digest": "sha256:0c63ebe5f64040eb47933b1f144515cfe58260430d2f0dc63a48e806d9264c71"
+        }
+      ],
+      "version": "1.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "image",
         "prompt_compilation",
         "provider_neutral"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "image",
+      "digest": "sha256:676cbffcc97688b3113c98a5517013cd01d31f53177c6039913411fc60db14b6",
+      "id": "yongshun-baishou-dance-beta",
       "locales": {
         "en": {
           "title": "Yongshun Tujia Baishou Dance",
@@ -3931,6 +3962,17 @@
           "usage": "详细地方风格提示词；英文编译、中文待审；依据用户研究整理，未独立核验来源或生成验收。"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:scene_prompt",
+        "category:image",
+        "constraint:cultural_grounding",
+        "job:compile",
+        "modality:image",
+        "scenario:china_cultural_visual"
+      ],
       "templates": [
         {
           "role": "main",
@@ -3938,27 +3980,17 @@
           "path": "solutions/image/yongshun-baishou-dance-beta/prompts/main.en.md",
           "digest": "sha256:fd8fd08d82c23998f5de0b628781c88a5b7d596f8969f1f9a809efc1cf18d5f4"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "learning",
-      "id": "socratic-study-plan",
-      "version": "1.0.0",
-      "digest": "sha256:256e01e025903830b0167c4344de71a8a6c83e30a5bdee92d312b87361e3c223",
-      "category": "learning",
-      "tags": [
-        "artifact:study_plan",
-        "category:learning",
-        "constraint:adaptive",
-        "job:learn",
-        "modality:text"
-      ],
       "capabilities": [
         "interactive_learning",
         "text"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "learning",
+      "digest": "sha256:256e01e025903830b0167c4344de71a8a6c83e30a5bdee92d312b87361e3c223",
+      "id": "socratic-study-plan",
       "locales": {
         "en": {
           "title": "Socratic study plan",
@@ -3974,6 +4006,16 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "learning",
+      "rights": "internal",
+      "tags": [
+        "artifact:study_plan",
+        "category:learning",
+        "constraint:adaptive",
+        "job:learn",
+        "modality:text"
+      ],
       "templates": [
         {
           "role": "main",
@@ -3987,28 +4029,17 @@
           "path": "solutions/learning/socratic-study-plan/prompts/main.zh-CN.md",
           "digest": "sha256:45e9a10a23b024618225932ae09cc7059a0890b4517e46de3d1f49acfc11113b"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "marketing",
-      "id": "xhs-campaign-copy",
-      "version": "1.0.0",
-      "digest": "sha256:ee9d7c0a01d987d8e4f4a0e7028476cc0e8d25a43aa8f2ea2854ab0437955217",
-      "category": "marketing",
-      "tags": [
-        "artifact:social_post",
-        "category:marketing",
-        "constraint:claim_verification",
-        "job:write",
-        "modality:text",
-        "platform:xiaohongshu"
-      ],
       "capabilities": [
         "marketing_copy",
         "text"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "marketing",
+      "digest": "sha256:ee9d7c0a01d987d8e4f4a0e7028476cc0e8d25a43aa8f2ea2854ab0437955217",
+      "id": "xhs-campaign-copy",
       "locales": {
         "en": {
           "title": "Xiaohongshu campaign copy",
@@ -4024,6 +4055,17 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "marketing",
+      "rights": "internal",
+      "tags": [
+        "artifact:social_post",
+        "category:marketing",
+        "constraint:claim_verification",
+        "job:write",
+        "modality:text",
+        "platform:xiaohongshu"
+      ],
       "templates": [
         {
           "role": "main",
@@ -4037,27 +4079,17 @@
           "path": "solutions/marketing/xhs-campaign-copy/prompts/main.zh-CN.md",
           "digest": "sha256:a4dbd814a5e0fc04e1da21a0f1f759076b8096593ab4b7e98e4fbd6e50a53c06"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "office",
-      "id": "meeting-action-summary-beta",
-      "version": "2.0.0-beta.1",
-      "digest": "sha256:6e75dd36ef4b5fa25d1787454cb48460fa6e45439f9a96542d78f8bf7438b8d2",
-      "category": "office",
-      "tags": [
-        "artifact:meeting_minutes",
-        "category:office",
-        "constraint:actionable",
-        "job:summarize",
-        "modality:text"
-      ],
       "capabilities": [
         "structured_output",
         "text"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "office",
+      "digest": "sha256:6e75dd36ef4b5fa25d1787454cb48460fa6e45439f9a96542d78f8bf7438b8d2",
+      "id": "meeting-action-summary-beta",
       "locales": {
         "en": {
           "title": "Meeting action summary for agents",
@@ -4070,21 +4102,9 @@
           "usage": "供 Template Registry 编译与显式导出；不执行模型"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/office/meeting-action-summary-beta/prompts/main.en.md",
-          "digest": "sha256:f3a050a6aa86586a7ae9d0f6e24cb10418ac99d41f0117b8742c2e65f23ebe4b"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "office",
-      "id": "meeting-action-summary",
-      "version": "1.0.0",
-      "digest": "sha256:8659571bea6aa5667c2152e09a1972c1825325c51200b806cb2188d1667f1e83",
-      "category": "office",
+      "rights": "internal",
       "tags": [
         "artifact:meeting_minutes",
         "category:office",
@@ -4092,12 +4112,24 @@
         "job:summarize",
         "modality:text"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/office/meeting-action-summary-beta/prompts/main.en.md",
+          "digest": "sha256:f3a050a6aa86586a7ae9d0f6e24cb10418ac99d41f0117b8742c2e65f23ebe4b"
+        }
+      ],
+      "version": "2.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "structured_output",
         "text"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "office",
+      "digest": "sha256:8659571bea6aa5667c2152e09a1972c1825325c51200b806cb2188d1667f1e83",
+      "id": "meeting-action-summary",
       "locales": {
         "en": {
           "title": "Meeting action summary",
@@ -4113,6 +4145,16 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "office",
+      "rights": "internal",
+      "tags": [
+        "artifact:meeting_minutes",
+        "category:office",
+        "constraint:actionable",
+        "job:summarize",
+        "modality:text"
+      ],
       "templates": [
         {
           "role": "main",
@@ -4126,27 +4168,17 @@
           "path": "solutions/office/meeting-action-summary/prompts/main.zh-CN.md",
           "digest": "sha256:ef60a4a5c9196185329fe6ee37eabba848f77c03f8e1fa1b2af38bd605b27ebd"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "product",
-      "id": "prd-acceptance-criteria",
-      "version": "1.0.0",
-      "digest": "sha256:038365351719324684ec4419df26b764bf2b14fe516291547ff5d9d68108a23c",
-      "category": "product",
-      "tags": [
-        "artifact:prd",
-        "category:product",
-        "constraint:testable_acceptance",
-        "job:design",
-        "modality:text"
-      ],
       "capabilities": [
         "structured_output",
         "text"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "product",
+      "digest": "sha256:038365351719324684ec4419df26b764bf2b14fe516291547ff5d9d68108a23c",
+      "id": "prd-acceptance-criteria",
       "locales": {
         "en": {
           "title": "PRD and acceptance criteria",
@@ -4162,6 +4194,16 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "product",
+      "rights": "internal",
+      "tags": [
+        "artifact:prd",
+        "category:product",
+        "constraint:testable_acceptance",
+        "job:design",
+        "modality:text"
+      ],
       "templates": [
         {
           "role": "main",
@@ -4175,28 +4217,18 @@
           "path": "solutions/product/prd-acceptance-criteria/prompts/main.zh-CN.md",
           "digest": "sha256:cf88d1d9f4ccf58b9a0f2c582b9e24a425f21c3fd4a0db647769bd9799e796b5"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "research",
-      "id": "evidence-research-brief-beta",
-      "version": "2.0.0-beta.1",
-      "digest": "sha256:1846e6cf00bb503bab041e013b914aa6cfa22c7c7c6f79b01f012a3e6d0dc961",
-      "category": "research",
-      "tags": [
-        "artifact:research_brief",
-        "category:research",
-        "constraint:source_citation",
-        "job:analyze",
-        "modality:text"
-      ],
       "capabilities": [
         "citations",
         "evidence_synthesis",
         "text"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "research",
+      "digest": "sha256:1846e6cf00bb503bab041e013b914aa6cfa22c7c7c6f79b01f012a3e6d0dc961",
+      "id": "evidence-research-brief-beta",
       "locales": {
         "en": {
           "title": "Evidence research brief for agents",
@@ -4209,21 +4241,9 @@
           "usage": "供 Template Registry 编译与显式导出；不执行模型"
         }
       },
-      "templates": [
-        {
-          "role": "main",
-          "locale": "en",
-          "path": "solutions/research/evidence-research-brief-beta/prompts/main.en.md",
-          "digest": "sha256:a55e4f485321d94d4b5d7d798fc32ec475b5455ee23fa4964d7dddb20df0f4fd"
-        }
-      ]
-    },
-    {
+      "maturity": "exploratory",
       "package_id": "research",
-      "id": "evidence-research-brief",
-      "version": "1.0.0",
-      "digest": "sha256:df07efd39e55e8db814ef24548166efaef3ec8214fe7bd596577b4315eb100af",
-      "category": "research",
+      "rights": "internal",
       "tags": [
         "artifact:research_brief",
         "category:research",
@@ -4231,13 +4251,25 @@
         "job:analyze",
         "modality:text"
       ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/research/evidence-research-brief-beta/prompts/main.en.md",
+          "digest": "sha256:a55e4f485321d94d4b5d7d798fc32ec475b5455ee23fa4964d7dddb20df0f4fd"
+        }
+      ],
+      "version": "2.0.0-beta.1"
+    },
+    {
       "capabilities": [
         "citations",
         "evidence_synthesis",
         "text"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "research",
+      "digest": "sha256:df07efd39e55e8db814ef24548166efaef3ec8214fe7bd596577b4315eb100af",
+      "id": "evidence-research-brief",
       "locales": {
         "en": {
           "title": "Evidence-based research brief",
@@ -4253,6 +4285,16 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "research",
+      "rights": "internal",
+      "tags": [
+        "artifact:research_brief",
+        "category:research",
+        "constraint:source_citation",
+        "job:analyze",
+        "modality:text"
+      ],
       "templates": [
         {
           "role": "main",
@@ -4266,26 +4308,18 @@
           "path": "solutions/research/evidence-research-brief/prompts/main.zh-CN.md",
           "digest": "sha256:9adf95637f7cc4e7c5b88bc8649b0be22f6cf4eb56d78cf39861f8a2f40ef857"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "video",
-      "id": "ai-drama-background-assets-v2",
-      "version": "2.0.0",
-      "digest": "sha256:e7d3d7a07b09a75f211a53b213ac1e3bdc6f12f9d89a3a8917acc27f181c9fe9",
-      "category": "video",
-      "tags": [
-        "domain:video",
-        "maturity:exploratory",
-        "workflow:modular-visual-assets"
-      ],
       "capabilities": [
         "background_asset",
         "environment_isolation",
         "modular_asset_slots"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:e7d3d7a07b09a75f211a53b213ac1e3bdc6f12f9d89a3a8917acc27f181c9fe9",
+      "id": "ai-drama-background-assets-v2",
       "locales": {
         "en": {
           "title": "AI drama modular environment assets v2",
@@ -4301,6 +4335,14 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "domain:video",
+        "maturity:exploratory",
+        "workflow:modular-visual-assets"
+      ],
       "templates": [
         {
           "role": "empty-scene-shell-v1",
@@ -4350,23 +4392,17 @@
           "path": "solutions/video/ai-drama-background-assets-v2/prompts/semantic-object-v1.zh-CN.md",
           "digest": "sha256:877c1b0e7e8a30ed83bef5bf1dfbae9e398fd7b5016a67f2d561b13c3706963e"
         }
-      ]
+      ],
+      "version": "2.0.0"
     },
     {
-      "package_id": "video",
-      "id": "ai-drama-background-assets",
-      "version": "1.0.0",
-      "digest": "sha256:ca06eadba4a64a338367071270901e0c402ff159695c3d7552ce4b23da9220bf",
-      "category": "video",
-      "tags": [
-        "domain:video"
-      ],
       "capabilities": [
         "background_asset",
         "environment_plate"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:ca06eadba4a64a338367071270901e0c402ff159695c3d7552ce4b23da9220bf",
+      "id": "ai-drama-background-assets",
       "locales": {
         "en": {
           "title": "AI drama empty-scene background assets",
@@ -4379,6 +4415,12 @@
           "usage": "人物与背景分开生成和审阅，基础资产阶段不合成"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "domain:video"
+      ],
       "templates": [
         {
           "role": "clean-background-plate-v1",
@@ -4404,26 +4446,18 @@
           "path": "solutions/video/ai-drama-background-assets/prompts/validate-background-plate-v1.zh-CN.md",
           "digest": "sha256:7c50244f61bee54a44d0723143bb4ffa9cd71cc399bb130aed9225d22674efbd"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "video",
-      "id": "ai-drama-character-assets",
-      "version": "1.0.0",
-      "digest": "sha256:b226faf229c0b82376611488ad17ff32c43ac962b9f2ea399995a0a965a38f80",
-      "category": "video",
-      "tags": [
-        "domain:video",
-        "maturity:exploratory",
-        "workflow:modular-visual-assets"
-      ],
       "capabilities": [
         "character_asset",
         "modular_asset_slots",
         "subject_continuity"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:b226faf229c0b82376611488ad17ff32c43ac962b9f2ea399995a0a965a38f80",
+      "id": "ai-drama-character-assets",
       "locales": {
         "en": {
           "title": "AI drama modular character assets",
@@ -4439,6 +4473,14 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "domain:video",
+        "maturity:exploratory",
+        "workflow:modular-visual-assets"
+      ],
       "templates": [
         {
           "role": "body-core-neutral-v1",
@@ -4524,32 +4566,18 @@
           "path": "solutions/video/ai-drama-character-assets/prompts/wearable-garment-v1.zh-CN.md",
           "digest": "sha256:59eda9958bb013d53a268a8dbb315624daaeb7defb3589088e47b6e0116e710d"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "video",
-      "id": "ai-drama-shot-video-generation",
-      "version": "1.0.0",
-      "digest": "sha256:b2b570d349d85dcf760333cee64e512f4ddfaa00003cdff1b50dc213843024a8",
-      "category": "video",
-      "tags": [
-        "artifact:shot_video",
-        "category:video",
-        "constraint:character_consistency",
-        "constraint:source_grounded",
-        "job:generate",
-        "modality:video",
-        "scenario:ai_drama",
-        "stage:shot_generation",
-        "workflow:film-production"
-      ],
       "capabilities": [
         "asset_reference_binding",
         "negative_prompt_governance",
         "shot_video_generation"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:b2b570d349d85dcf760333cee64e512f4ddfaa00003cdff1b50dc213843024a8",
+      "id": "ai-drama-shot-video-generation",
       "locales": {
         "en": {
           "title": "AI Drama Shot Video Generation",
@@ -4561,6 +4589,20 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "artifact:shot_video",
+        "category:video",
+        "constraint:character_consistency",
+        "constraint:source_grounded",
+        "job:generate",
+        "modality:video",
+        "scenario:ai_drama",
+        "stage:shot_generation",
+        "workflow:film-production"
+      ],
       "templates": [
         {
           "role": "main",
@@ -4568,29 +4610,18 @@
           "path": "solutions/video/ai-drama-shot-video-generation/prompts/main.en.md",
           "digest": "sha256:409707a917987bceb952de011a8d1b91c6acf7a99f65f55a7bfdb75e8250a04f"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "video",
-      "id": "ai-drama-storyboard-breakdown",
-      "version": "1.0.0",
-      "digest": "sha256:9ce622a89cfdd290e555336797fa2e8a31cb7e9373e19755481f88f54807c35c",
-      "category": "video",
-      "tags": [
-        "artifact:storyboard_candidate",
-        "category:video",
-        "job:shot_planning",
-        "modality:text",
-        "scenario:ai_drama",
-        "stage:director_plan"
-      ],
       "capabilities": [
         "shot_planning",
         "source_mapping",
         "storyboard"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:9ce622a89cfdd290e555336797fa2e8a31cb7e9373e19755481f88f54807c35c",
+      "id": "ai-drama-storyboard-breakdown",
       "locales": {
         "en": {
           "title": "AI Drama Storyboard Breakdown",
@@ -4611,6 +4642,17 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "artifact:storyboard_candidate",
+        "category:video",
+        "job:shot_planning",
+        "modality:text",
+        "scenario:ai_drama",
+        "stage:director_plan"
+      ],
       "templates": [
         {
           "role": "main",
@@ -4636,26 +4678,18 @@
           "path": "solutions/video/ai-drama-storyboard-breakdown/prompts/repair.zh-CN.md",
           "digest": "sha256:61def1458a712741b43861c350ba4e2fd7976dc078cb19527aabf6476c5da3b7"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "video",
-      "id": "ai-film-multi-profile-production",
-      "version": "1.0.0",
-      "digest": "sha256:e1f1c405b578875329ac6333918f811cf3bce7ea55f98cf266b0d73cc8d8b097",
-      "category": "video",
-      "tags": [
-        "domain:video",
-        "maturity:exploratory",
-        "workflow:film-production"
-      ],
       "capabilities": [
         "film_production",
         "provider_neutral",
         "semantic_compilation"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:e1f1c405b578875329ac6333918f811cf3bce7ea55f98cf266b0d73cc8d8b097",
+      "id": "ai-film-multi-profile-production",
       "locales": {
         "en": {
           "title": "AI Film Multi-Profile Production",
@@ -4672,6 +4706,14 @@
           "usage": "由 Auctra、Scaena、Eikona、Sonora 消费安全投影；不执行 Provider 或接受 canonical state"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "domain:video",
+        "maturity:exploratory",
+        "workflow:film-production"
+      ],
       "templates": [
         {
           "role": "asset-dependency",
@@ -4757,30 +4799,18 @@
           "path": "solutions/video/ai-film-multi-profile-production/prompts/shot-prompt.zh-CN.md",
           "digest": "sha256:cd88d83948d78250494b5fff36997c97cab1de67f5dfcdec3cfce14bba0172ce"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "video",
-      "id": "auctra-creative-storyboard-plan",
-      "version": "1.0.0",
-      "digest": "sha256:d8b35c5c8a27f808266afc8408c0e7d016929d4435a6badc3c83639343ea0ba9",
-      "category": "video",
-      "tags": [
-        "artifact:storyboard_plan_candidate",
-        "category:video",
-        "consumer:auctra",
-        "job:storyboard_planning",
-        "modality:text",
-        "scenario:ai_drama",
-        "stage:creative_storyboard"
-      ],
       "capabilities": [
         "shot_planning",
         "source_mapping",
         "storyboard"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:d8b35c5c8a27f808266afc8408c0e7d016929d4435a6badc3c83639343ea0ba9",
+      "id": "auctra-creative-storyboard-plan",
       "locales": {
         "en": {
           "title": "Auctra creative storyboard plan",
@@ -4792,6 +4822,18 @@
           "usage": "用于 Auctra 创作分镜主生成与有界修复；不生成生产候选"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "artifact:storyboard_plan_candidate",
+        "category:video",
+        "consumer:auctra",
+        "job:storyboard_planning",
+        "modality:text",
+        "scenario:ai_drama",
+        "stage:creative_storyboard"
+      ],
       "templates": [
         {
           "role": "main",
@@ -4799,35 +4841,18 @@
           "path": "solutions/video/auctra-creative-storyboard-plan/prompts/main.en.md",
           "digest": "sha256:fc0c63e86c23280674100e315499ade39fe9304c505f25575248b8a79c5fc317"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "video",
-      "id": "cinematique-shot-techniques-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:6243a8eb4746e965619adb671cee00feb67c46494ae669c63e91e5704b75c25d",
-      "category": "video",
-      "tags": [
-        "artifact:shot_prompt",
-        "category:video",
-        "constraint:single_technique_per_shot",
-        "constraint:source_grounded",
-        "job:generate",
-        "job:shot_planning",
-        "modality:image",
-        "modality:text",
-        "modality:video",
-        "scenario:ai_drama",
-        "stage:director_plan",
-        "stage:shot_generation"
-      ],
       "capabilities": [
         "negative_prompt_governance",
         "shot_technique_selection",
         "subject_binding"
       ],
-      "rights": "external-attributed",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:6243a8eb4746e965619adb671cee00feb67c46494ae669c63e91e5704b75c25d",
+      "id": "cinematique-shot-techniques-beta",
       "locales": {
         "en": {
           "title": "Cinematique Shot Technique Prompts",
@@ -4848,6 +4873,23 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "external-attributed",
+      "tags": [
+        "artifact:shot_prompt",
+        "category:video",
+        "constraint:single_technique_per_shot",
+        "constraint:source_grounded",
+        "job:generate",
+        "job:shot_planning",
+        "modality:image",
+        "modality:text",
+        "modality:video",
+        "scenario:ai_drama",
+        "stage:director_plan",
+        "stage:shot_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -4855,24 +4897,10 @@
           "path": "solutions/video/cinematique-shot-techniques-beta/prompts/main.en.md",
           "digest": "sha256:efb203ef80aa727fc85fea0ae008f753d052b2025cc707f576c66364fb499035"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "video",
-      "id": "fpv-sword-duel-generation-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:9185ca1ff6f1d04fe95e559eab8aca00cfaceae0c46a25fa493e6730c9d64b67",
-      "category": "video",
-      "tags": [
-        "artifact:shot_video",
-        "category:video",
-        "constraint:character_consistency",
-        "constraint:spatial_continuity",
-        "job:generate",
-        "modality:video",
-        "scenario:action_scene",
-        "stage:shot_generation"
-      ],
       "capabilities": [
         "dual_character_lock",
         "dual_vfx_binding",
@@ -4883,8 +4911,9 @@
         "shot_video_generation",
         "spatial_continuity"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:9185ca1ff6f1d04fe95e559eab8aca00cfaceae0c46a25fa493e6730c9d64b67",
+      "id": "fpv-sword-duel-generation-beta",
       "locales": {
         "en": {
           "title": "Cinematic FPV Sword Duel Generation",
@@ -4907,6 +4936,19 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "artifact:shot_video",
+        "category:video",
+        "constraint:character_consistency",
+        "constraint:spatial_continuity",
+        "job:generate",
+        "modality:video",
+        "scenario:action_scene",
+        "stage:shot_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -4914,33 +4956,19 @@
           "path": "solutions/video/fpv-sword-duel-generation-beta/prompts/main.en.md",
           "digest": "sha256:a955f44f2c0ba6c7b924862f356a00ee3e7ee42f898fc748590443b69a3b431c"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "video",
-      "id": "outfit-collage-transition-director",
-      "version": "1.0.0",
-      "digest": "sha256:71175d65bdc7a9f24efc412c05374e15e61168a82d4ecb047211c07af8a091ba",
-      "category": "video",
-      "tags": [
-        "artifact:cover_image",
-        "artifact:shot_video",
-        "category:video",
-        "constraint:character_consistency",
-        "job:generate",
-        "modality:image",
-        "modality:video",
-        "scenario:outfit_transition",
-        "stage:director_plan"
-      ],
       "capabilities": [
         "collage_first_frame",
         "negative_prompt_governance",
         "outfit_transition_choreography",
         "prompt_direction"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:71175d65bdc7a9f24efc412c05374e15e61168a82d4ecb047211c07af8a091ba",
+      "id": "outfit-collage-transition-director",
       "locales": {
         "en": {
           "title": "Outfit Collage + Beat-Synced Transition Video Director",
@@ -4961,6 +4989,20 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "artifact:cover_image",
+        "artifact:shot_video",
+        "category:video",
+        "constraint:character_consistency",
+        "job:generate",
+        "modality:image",
+        "modality:video",
+        "scenario:outfit_transition",
+        "stage:director_plan"
+      ],
       "templates": [
         {
           "role": "main",
@@ -4968,26 +5010,10 @@
           "path": "solutions/video/outfit-collage-transition-director/prompts/main.en.md",
           "digest": "sha256:93aca787d288ccbf6c49abfc5dfb206070272ecb885192b285bcbe1b0224bcc0"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "video",
-      "id": "product-promo-shot-design-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:3a6380921cca186b925613af37616ffd18575c610f205c9fd0e708d34e887c72",
-      "category": "video",
-      "tags": [
-        "artifact:product_video_brief",
-        "artifact:shot_plan",
-        "category:video",
-        "constraint:rights_aware",
-        "constraint:source_grounded",
-        "job:shot_planning",
-        "modality:video",
-        "scenario:product_promo",
-        "stage:director_plan",
-        "workflow:film-production"
-      ],
       "capabilities": [
         "product_video_briefing",
         "rights_awareness",
@@ -4996,8 +5022,9 @@
         "source_mapping",
         "structured_output"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:3a6380921cca186b925613af37616ffd18575c610f205c9fd0e708d34e887c72",
+      "id": "product-promo-shot-design-beta",
       "locales": {
         "en": {
           "title": "Product Promo Shot Design",
@@ -5018,6 +5045,21 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "artifact:product_video_brief",
+        "artifact:shot_plan",
+        "category:video",
+        "constraint:rights_aware",
+        "constraint:source_grounded",
+        "job:shot_planning",
+        "modality:video",
+        "scenario:product_promo",
+        "stage:director_plan",
+        "workflow:film-production"
+      ],
       "templates": [
         {
           "role": "brief",
@@ -5031,33 +5073,19 @@
           "path": "solutions/video/product-promo-shot-design-beta/prompts/shot-plan.en.md",
           "digest": "sha256:679a452d341d60388a8a690fdd1405ce87afab6497288ede0b680b900a293a92"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "video",
-      "id": "realistic-diary-vlog-generation",
-      "version": "1.0.0",
-      "digest": "sha256:99103e562510d1303ef9eb85f7da7cad089da8dd6c1034f3da141bee156441eb",
-      "category": "video",
-      "tags": [
-        "artifact:shot_video",
-        "category:video",
-        "constraint:character_consistency",
-        "constraint:lip_sync",
-        "constraint:realism",
-        "job:generate",
-        "modality:video",
-        "scenario:realistic_vlog",
-        "stage:shot_generation"
-      ],
       "capabilities": [
         "character_consistency_lock",
         "dialogue_lip_sync",
         "negative_prompt_governance",
         "shot_video_generation"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:99103e562510d1303ef9eb85f7da7cad089da8dd6c1034f3da141bee156441eb",
+      "id": "realistic-diary-vlog-generation",
       "locales": {
         "en": {
           "title": "Realistic Diary Vlog Generation",
@@ -5069,6 +5097,20 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "artifact:shot_video",
+        "category:video",
+        "constraint:character_consistency",
+        "constraint:lip_sync",
+        "constraint:realism",
+        "job:generate",
+        "modality:video",
+        "scenario:realistic_vlog",
+        "stage:shot_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5076,32 +5118,19 @@
           "path": "solutions/video/realistic-diary-vlog-generation/prompts/main.en.md",
           "digest": "sha256:88734793d67fff5d4379e14ff1f33fa300b51182382deeed325c5ed680087369"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "video",
-      "id": "realistic-docu-vlog-generation",
-      "version": "1.0.0",
-      "digest": "sha256:20a610bd2d8f979639ce39afd09966b0edce19f44933166f21f46aac24c84926",
-      "category": "video",
-      "tags": [
-        "artifact:shot_video",
-        "category:video",
-        "constraint:character_consistency",
-        "constraint:realism",
-        "job:generate",
-        "modality:video",
-        "scenario:realistic_vlog",
-        "stage:shot_generation"
-      ],
       "capabilities": [
         "character_consistency_lock",
         "negative_prompt_governance",
         "shot_video_generation",
         "voiceover_script"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:20a610bd2d8f979639ce39afd09966b0edce19f44933166f21f46aac24c84926",
+      "id": "realistic-docu-vlog-generation",
       "locales": {
         "en": {
           "title": "Realistic Docu-Vlog Generation",
@@ -5113,6 +5142,19 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "artifact:shot_video",
+        "category:video",
+        "constraint:character_consistency",
+        "constraint:realism",
+        "job:generate",
+        "modality:video",
+        "scenario:realistic_vlog",
+        "stage:shot_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5120,25 +5162,10 @@
           "path": "solutions/video/realistic-docu-vlog-generation/prompts/main.en.md",
           "digest": "sha256:cf861d1747c61a5604efc645d7b3b440f0cc140859b7f3c92d012d6939e6f013"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "video",
-      "id": "realistic-fight-scene-generation",
-      "version": "1.0.0",
-      "digest": "sha256:3dd813b3764abf320a638fd0f91ade349fd15c8be127ed9d48e21983bd7a5cbb",
-      "category": "video",
-      "tags": [
-        "artifact:shot_video",
-        "category:video",
-        "constraint:character_consistency",
-        "constraint:realism",
-        "constraint:spatial_continuity",
-        "job:generate",
-        "modality:video",
-        "scenario:action_scene",
-        "stage:shot_generation"
-      ],
       "capabilities": [
         "dual_character_lock",
         "fight_choreography",
@@ -5146,8 +5173,9 @@
         "shot_video_generation",
         "spatial_continuity"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:3dd813b3764abf320a638fd0f91ade349fd15c8be127ed9d48e21983bd7a5cbb",
+      "id": "realistic-fight-scene-generation",
       "locales": {
         "en": {
           "title": "Realistic Fight Scene Generation",
@@ -5159,6 +5187,20 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "artifact:shot_video",
+        "category:video",
+        "constraint:character_consistency",
+        "constraint:realism",
+        "constraint:spatial_continuity",
+        "job:generate",
+        "modality:video",
+        "scenario:action_scene",
+        "stage:shot_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5166,31 +5208,18 @@
           "path": "solutions/video/realistic-fight-scene-generation/prompts/main.en.md",
           "digest": "sha256:be3474fc01eea432acca5620ee03960843985a771706ad68578ba81b03ebe392"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "video",
-      "id": "realistic-vlog-shot-generation",
-      "version": "1.0.0",
-      "digest": "sha256:ef315733cc3b1a36f03509acf1fdadfd7ac16dd79a98dc111a16fe3228da4895",
-      "category": "video",
-      "tags": [
-        "artifact:shot_video",
-        "category:video",
-        "constraint:character_consistency",
-        "constraint:realism",
-        "job:generate",
-        "modality:video",
-        "scenario:realistic_vlog",
-        "stage:shot_generation"
-      ],
       "capabilities": [
         "character_consistency_lock",
         "negative_prompt_governance",
         "shot_video_generation"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:ef315733cc3b1a36f03509acf1fdadfd7ac16dd79a98dc111a16fe3228da4895",
+      "id": "realistic-vlog-shot-generation",
       "locales": {
         "en": {
           "title": "Realistic Vlog Shot Generation",
@@ -5202,6 +5231,19 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "artifact:shot_video",
+        "category:video",
+        "constraint:character_consistency",
+        "constraint:realism",
+        "job:generate",
+        "modality:video",
+        "scenario:realistic_vlog",
+        "stage:shot_generation"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5209,29 +5251,18 @@
           "path": "solutions/video/realistic-vlog-shot-generation/prompts/main.en.md",
           "digest": "sha256:26a7d85091ef3b12a9224ae03d5cc27b678dc298cef9c8f5f6972985e53f9b90"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "video",
-      "id": "short-drama-character-consistency",
-      "version": "1.0.0",
-      "digest": "sha256:2f95db358618804f94239d3c91c596c8809bef5f7b3ed443a5299a67af1215e7",
-      "category": "video",
-      "tags": [
-        "artifact:shot_video",
-        "category:video",
-        "constraint:character_consistency",
-        "job:generate",
-        "modality:video",
-        "scenario:short_drama"
-      ],
       "capabilities": [
         "reference_image",
         "timeline",
         "video"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "video",
+      "digest": "sha256:2f95db358618804f94239d3c91c596c8809bef5f7b3ed443a5299a67af1215e7",
+      "id": "short-drama-character-consistency",
       "locales": {
         "en": {
           "title": "Short-drama character-consistent shot",
@@ -5247,6 +5278,17 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "internal",
+      "tags": [
+        "artifact:shot_video",
+        "category:video",
+        "constraint:character_consistency",
+        "job:generate",
+        "modality:video",
+        "scenario:short_drama"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5260,14 +5302,33 @@
           "path": "solutions/video/short-drama-character-consistency/prompts/main.zh-CN.md",
           "digest": "sha256:0fa5845dd1f85afcaad8c2f3d509af9374c89660a5b1cc8913241df881d84b27"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "video",
-      "id": "video-prompt-optimization-beta",
-      "version": "1.0.0-beta.1",
-      "digest": "sha256:1915656514ae3b4a0a4ab2b64af2477de4f716d3aa0471f5d1e37ec85c478907",
+      "capabilities": [
+        "audio_visual_joint_planning",
+        "prompt_compilation",
+        "provider_neutral",
+        "reference_mapping"
+      ],
       "category": "video",
+      "digest": "sha256:1915656514ae3b4a0a4ab2b64af2477de4f716d3aa0471f5d1e37ec85c478907",
+      "id": "video-prompt-optimization-beta",
+      "locales": {
+        "en": {
+          "title": "Video Prompt Optimization",
+          "summary": "Compile a rough brief or storyboard into one submission-ready prompt body for diffusion-based audio-video joint generation models, provider-neutral: positive-exclusion, sound, and object discipline plus duration and speech-rate calibration, with platform differences declared via inputs"
+        },
+        "zh-CN": {
+          "title": "视频提示词编译（模型无关）",
+          "summary": "把粗略分镜或故事概要编译成一条扩散类音视频联合生成模型可直接提交的提示词正文：正向排除、声音与器物纪律、时长与逐句语速核算，平台差异经输入变量声明",
+          "usage": "由 Scaena 等 Agent 消费方编译使用；提交参数、生成执行与验收归生成层与验证层"
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "video",
+      "rights": "unknown",
       "tags": [
         "artifact:shot_prompt",
         "category:video",
@@ -5280,25 +5341,6 @@
         "modality:video",
         "stage:prompt_authoring"
       ],
-      "capabilities": [
-        "audio_visual_joint_planning",
-        "prompt_compilation",
-        "provider_neutral",
-        "reference_mapping"
-      ],
-      "rights": "unknown",
-      "maturity": "exploratory",
-      "locales": {
-        "en": {
-          "title": "Video Prompt Optimization",
-          "summary": "Compile a rough brief or storyboard into one submission-ready prompt body for diffusion-based audio-video joint generation models, provider-neutral: positive-exclusion, sound, and object discipline plus duration and speech-rate calibration, with platform differences declared via inputs"
-        },
-        "zh-CN": {
-          "title": "视频提示词编译（模型无关）",
-          "summary": "把粗略分镜或故事概要编译成一条扩散类音视频联合生成模型可直接提交的提示词正文：正向排除、声音与器物纪律、时长与逐句语速核算，平台差异经输入变量声明",
-          "usage": "由 Scaena 等 Agent 消费方编译使用；提交参数、生成执行与验收归生成层与验证层"
-        }
-      },
       "templates": [
         {
           "role": "main",
@@ -5306,26 +5348,18 @@
           "path": "solutions/video/video-prompt-optimization-beta/prompts/main.en.md",
           "digest": "sha256:9a2ca7a6a7a6361db5891b6eb6f99aa9430a0235a5566c05e02a1d9d0f3b0625"
         }
-      ]
+      ],
+      "version": "1.0.0-beta.1"
     },
     {
-      "package_id": "writing",
-      "id": "ai-drama-character-engine",
-      "version": "1.0.0",
-      "digest": "sha256:5e6f4dffed182dbab2fcffad99a97b2f110f0e982402d4b6a8e789ae0114d9d2",
-      "category": "writing",
-      "tags": [
-        "category:writing",
-        "domain:drama",
-        "job:character_engine"
-      ],
       "capabilities": [
         "character_design",
         "drama",
         "semantic_compilation"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "writing",
+      "digest": "sha256:5e6f4dffed182dbab2fcffad99a97b2f110f0e982402d4b6a8e789ae0114d9d2",
+      "id": "ai-drama-character-engine",
       "locales": {
         "en": {
           "title": "AI drama character engine",
@@ -5337,6 +5371,14 @@
           "usage": "用于 Auctra 人物设定与对白前置"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "writing",
+      "rights": "internal",
+      "tags": [
+        "category:writing",
+        "domain:drama",
+        "job:character_engine"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5344,26 +5386,18 @@
           "path": "solutions/writing/ai-drama-character-engine/prompts/main.en.md",
           "digest": "sha256:3e40040b6dfcc0ab0de62078859bb33b23f120c875de4c06d66346511fa10f39"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "writing",
-      "id": "ai-drama-critic-review",
-      "version": "1.0.0",
-      "digest": "sha256:fb359e108e6afa567857ccaacb08fb5c2c1428f03c1b2024338663ec6f19ad5f",
-      "category": "writing",
-      "tags": [
-        "category:writing",
-        "domain:drama",
-        "job:critic_review"
-      ],
       "capabilities": [
         "drama",
         "review",
         "semantic_compilation"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "writing",
+      "digest": "sha256:fb359e108e6afa567857ccaacb08fb5c2c1428f03c1b2024338663ec6f19ad5f",
+      "id": "ai-drama-critic-review",
       "locales": {
         "en": {
           "title": "AI drama critic review",
@@ -5375,6 +5409,14 @@
           "usage": "用于 Auctra 候选评审与选优建议"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "writing",
+      "rights": "internal",
+      "tags": [
+        "category:writing",
+        "domain:drama",
+        "job:critic_review"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5382,22 +5424,10 @@
           "path": "solutions/writing/ai-drama-critic-review/prompts/main.en.md",
           "digest": "sha256:2949519f18eec09d6a14844a8d30629f5bfe47b8650678205abc2e6523d7813e"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "writing",
-      "id": "ai-drama-dialogue-engine",
-      "version": "1.0.0",
-      "digest": "sha256:ad30ffbd0be6dc7fff6bedc3e7967ca8ba10ac06546110f97bb732a3f88c6be5",
-      "category": "writing",
-      "tags": [
-        "artifact:semantic_proposal",
-        "category:writing",
-        "domain:drama",
-        "job:dialogue_planning",
-        "modality:spoken_dialogue",
-        "modality:text"
-      ],
       "capabilities": [
         "dialogue",
         "knowledge_boundary",
@@ -5406,8 +5436,9 @@
         "voice",
         "writing"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "writing",
+      "digest": "sha256:ad30ffbd0be6dc7fff6bedc3e7967ca8ba10ac06546110f97bb732a3f88c6be5",
+      "id": "ai-drama-dialogue-engine",
       "locales": {
         "en": {
           "title": "AI drama dialogue engine",
@@ -5419,6 +5450,17 @@
           "usage": "用于写作与对白人工审阅；中文仅供人工审阅，不作为可编译模板"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "writing",
+      "rights": "internal",
+      "tags": [
+        "artifact:semantic_proposal",
+        "category:writing",
+        "domain:drama",
+        "job:dialogue_planning",
+        "modality:spoken_dialogue",
+        "modality:text"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5426,26 +5468,18 @@
           "path": "solutions/writing/ai-drama-dialogue-engine/prompts/main.en.md",
           "digest": "sha256:395a738d8593a7c553913e8e3e7f3cf5677d29bee54ac434d67e16d1df2c3162"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "writing",
-      "id": "ai-drama-format-strategy",
-      "version": "1.0.0",
-      "digest": "sha256:49606531c25d370d43ff3672f8ad5cf7ef5c3f886c99a4a706b45d5059de29e3",
-      "category": "writing",
-      "tags": [
-        "category:writing",
-        "domain:drama",
-        "job:format_strategy"
-      ],
       "capabilities": [
         "drama",
         "format_strategy",
         "semantic_compilation"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "writing",
+      "digest": "sha256:49606531c25d370d43ff3672f8ad5cf7ef5c3f886c99a4a706b45d5059de29e3",
+      "id": "ai-drama-format-strategy",
       "locales": {
         "en": {
           "title": "AI drama format strategy",
@@ -5457,6 +5491,14 @@
           "usage": "用于 Auctra 项目立项与做剧路由的阶段前置决策"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "writing",
+      "rights": "internal",
+      "tags": [
+        "category:writing",
+        "domain:drama",
+        "job:format_strategy"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5464,26 +5506,18 @@
           "path": "solutions/writing/ai-drama-format-strategy/prompts/main.en.md",
           "digest": "sha256:28181a6362f459ce9145bbf674812e33581cbec058fea659b5382ecf0cdb9915"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "writing",
-      "id": "ai-drama-scene-writing",
-      "version": "1.0.0",
-      "digest": "sha256:48b55434a96ab774d164cfb9c4aaae333b09e85e49bd27bea8fd6812c29250df",
-      "category": "writing",
-      "tags": [
-        "category:writing",
-        "domain:drama",
-        "job:scene_writing"
-      ],
       "capabilities": [
         "drama",
         "scene_writing",
         "semantic_compilation"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "writing",
+      "digest": "sha256:48b55434a96ab774d164cfb9c4aaae333b09e85e49bd27bea8fd6812c29250df",
+      "id": "ai-drama-scene-writing",
       "locales": {
         "en": {
           "title": "AI drama scene writing",
@@ -5495,6 +5529,14 @@
           "usage": "用于 Auctra 场景候选与 A/B 策略试写"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "writing",
+      "rights": "internal",
+      "tags": [
+        "category:writing",
+        "domain:drama",
+        "job:scene_writing"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5502,26 +5544,18 @@
           "path": "solutions/writing/ai-drama-scene-writing/prompts/main.en.md",
           "digest": "sha256:d2ab86426a01347a612118f2acd75f7cebfd5f3fee9a074b95efa5e5ee743c9a"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "writing",
-      "id": "ai-drama-showrunner",
-      "version": "1.0.0",
-      "digest": "sha256:773b38b82e04bafd15cee6534eae89c73eb5416a35448320439153e1ab940ca8",
-      "category": "writing",
-      "tags": [
-        "category:writing",
-        "domain:drama",
-        "job:showrunner"
-      ],
       "capabilities": [
         "drama",
         "episode_planning",
         "semantic_compilation"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "writing",
+      "digest": "sha256:773b38b82e04bafd15cee6534eae89c73eb5416a35448320439153e1ab940ca8",
+      "id": "ai-drama-showrunner",
       "locales": {
         "en": {
           "title": "AI drama showrunner",
@@ -5533,6 +5567,14 @@
           "usage": "用于 Auctra 分集与批次扩写控制"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "writing",
+      "rights": "internal",
+      "tags": [
+        "category:writing",
+        "domain:drama",
+        "job:showrunner"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5540,26 +5582,18 @@
           "path": "solutions/writing/ai-drama-showrunner/prompts/main.en.md",
           "digest": "sha256:60ba1d2aa9ea4cb461d9f6f97c3fa3fcfb4cccd42a5348323b67ad3546da94eb"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "writing",
-      "id": "ai-drama-story-architecture",
-      "version": "1.0.0",
-      "digest": "sha256:d9e488589941e66736b04c3bb33e1e07f55784fd86d53098dd06687f98528917",
-      "category": "writing",
-      "tags": [
-        "category:writing",
-        "domain:drama",
-        "job:story_architecture"
-      ],
       "capabilities": [
         "drama",
         "semantic_compilation",
         "story_architecture"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "writing",
+      "digest": "sha256:d9e488589941e66736b04c3bb33e1e07f55784fd86d53098dd06687f98528917",
+      "id": "ai-drama-story-architecture",
       "locales": {
         "en": {
           "title": "AI drama story architecture",
@@ -5571,6 +5605,14 @@
           "usage": "用于 Auctra 剧本前置结构与分集依据"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "writing",
+      "rights": "internal",
+      "tags": [
+        "category:writing",
+        "domain:drama",
+        "job:story_architecture"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5578,27 +5620,17 @@
           "path": "solutions/writing/ai-drama-story-architecture/prompts/main.en.md",
           "digest": "sha256:2177ab4f05c5edcf0a37aa288bb5ce485d1e48faa0dc4a0ebe0a0fd3f3a38b95"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "writing",
-      "id": "longform-outline",
-      "version": "1.0.0",
-      "digest": "sha256:383902bf5d249d4d7f023dcc8452c0fc49563dcbd714c146e24d162daf3225a2",
-      "category": "writing",
-      "tags": [
-        "artifact:outline",
-        "category:writing",
-        "constraint:source_grounded",
-        "job:plan",
-        "modality:text"
-      ],
       "capabilities": [
         "long_context",
         "text"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "writing",
+      "digest": "sha256:383902bf5d249d4d7f023dcc8452c0fc49563dcbd714c146e24d162daf3225a2",
+      "id": "longform-outline",
       "locales": {
         "en": {
           "title": "Long-form outline",
@@ -5614,6 +5646,16 @@
           ]
         }
       },
+      "maturity": "exploratory",
+      "package_id": "writing",
+      "rights": "internal",
+      "tags": [
+        "artifact:outline",
+        "category:writing",
+        "constraint:source_grounded",
+        "job:plan",
+        "modality:text"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5627,27 +5669,18 @@
           "path": "solutions/writing/longform-outline/prompts/main.zh-CN.md",
           "digest": "sha256:913d9a35aa23a9ef2b7cfb30b86cbf38557b91d65c5b96292c4d7075187a28db"
         }
-      ]
+      ],
+      "version": "1.0.0"
     },
     {
-      "package_id": "writing",
-      "id": "revision-assistant",
-      "version": "1.0.0",
-      "digest": "sha256:309a0772fcd80c995d5ef6c24faa3c64abe17802733c6957355c46f4d15f5821",
-      "category": "writing",
-      "tags": [
-        "artifact:revised_text",
-        "category:writing",
-        "constraint:source_grounded",
-        "job:revise"
-      ],
       "capabilities": [
         "revision",
         "text",
         "writing"
       ],
-      "rights": "internal",
-      "maturity": "exploratory",
+      "category": "writing",
+      "digest": "sha256:309a0772fcd80c995d5ef6c24faa3c64abe17802733c6957355c46f4d15f5821",
+      "id": "revision-assistant",
       "locales": {
         "en": {
           "title": "Text revision assistant",
@@ -5660,6 +5693,15 @@
           "usage": "用于 Auctra 候选修订、文章编辑和审阅前改稿"
         }
       },
+      "maturity": "exploratory",
+      "package_id": "writing",
+      "rights": "internal",
+      "tags": [
+        "artifact:revised_text",
+        "category:writing",
+        "constraint:source_grounded",
+        "job:revise"
+      ],
       "templates": [
         {
           "role": "main",
@@ -5667,7 +5709,8 @@
           "path": "solutions/writing/revision-assistant/prompts/main.en.md",
           "digest": "sha256:3cb11c26fd335bbfca19a7f6b605ea9f7fdbae6be68df4ac82518b07fc531978"
         }
-      ]
+      ],
+      "version": "1.0.0"
     }
   ]
 }

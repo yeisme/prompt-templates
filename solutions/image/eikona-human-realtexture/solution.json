@@ -47,6 +47,62 @@
       ]
     }
   },
+  "realtexture_recipe": {
+    "negative_blacklist": [
+      {
+        "id": "face_identity_drift",
+        "zh-CN": "脸与身份漂移：换脸、五官重绘、眼距改变、年龄漂移、重复脸",
+        "en": "Face and identity drift: face swap, facial-feature redraw, changed eye spacing, age drift, duplicated face"
+      },
+      {
+        "id": "body_anatomy_errors",
+        "zh-CN": "身形与解剖错误：腰胯比例漂移、额外肢体、额外手指、关节反折、腿部粘连、身体拉伸",
+        "en": "Body and anatomy errors: body-proportion drift, extra limbs, extra fingers, broken joints, fused legs, stretched torso"
+      },
+      {
+        "id": "artificial_texture",
+        "zh-CN": "假质感与过度处理：塑料皮肤、蜡像感、CGI、美颜滤镜、过度磨皮、锐化光晕",
+        "en": "Artificial texture and over-processing: plastic skin, waxy skin, CGI look, beauty filter, over-smoothed skin, sharpening halos"
+      },
+      {
+        "id": "studio_frame_contamination",
+        "zh-CN": "商业棚拍与画面污染：影楼布光、网红摆拍、杂乱背景、文字、Logo、水印、边框、UI",
+        "en": "Studio polish and frame contamination: studio lighting, influencer pose, cluttered background, text, logo, watermark, border, UI"
+      }
+    ],
+    "texture_fragments": [
+      {
+        "id": "skin_microstructure",
+        "zh-CN": "真实毛孔、细小肤纹、轻微肤色不均、自然绒毛，不磨皮",
+        "en": "visible pores, fine skin texture, subtle natural tonal variation, soft facial vellus hair, no skin smoothing"
+      },
+      {
+        "id": "sebum_specular",
+        "zh-CN": "额头、鼻梁、颧骨有受光驱动的细微油脂高光，亮部不过曝",
+        "en": "restrained sebum highlights on the forehead, bridge of the nose, and cheekbones, without clipped highlights"
+      },
+      {
+        "id": "hair_edge_detail",
+        "zh-CN": "发丝逐根可辨但不僵硬，边缘有自然散落与逆光透亮",
+        "en": "individually readable hair strands with natural flyaways, soft edge separation and believable backlit translucency"
+      },
+      {
+        "id": "fabric_contact",
+        "zh-CN": "织物纤维、褶皱、拉伸和身体接触处的压痕符合真实受力",
+        "en": "readable fabric fibers, physically coherent folds and stretch, with believable compression at body contact points"
+      },
+      {
+        "id": "environmental_reflection",
+        "zh-CN": "环境色以真实反射进入肤色与衣物，冷暖关系由现场光源决定",
+        "en": "environmental color enters skin and fabric through plausible reflection, with cool-warm balance driven by actual light sources"
+      },
+      {
+        "id": "capture_imperfection",
+        "zh-CN": "轻微镜头特性、细颗粒、真实景深和曝光波动，保留非完美摄影痕迹",
+        "en": "restrained lens character, fine grain, believable depth of field and slight exposure variation"
+      }
+    ]
+  },
   "templates": [
     {
       "role": "main",
