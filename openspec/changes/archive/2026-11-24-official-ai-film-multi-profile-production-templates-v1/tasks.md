@@ -1,6 +1,7 @@
 ## 1. Solution authoring foundation
 
-- [ ] 1.1 Use Template Registry authoring commands to create the solution, roles, contracts and fixture skeletons
+- [x] 1.1 Use Template Registry authoring commands to create the solution, roles, contracts and fixture skeletons
+  - Evidence: Existing Registry authoring evidence records solution add, contract/document/fixture validation, deterministic catalog digest, and seven-role fixture validation. The remaining 3.3 immutable release remains an external blocker and is unchanged.
   - Acceptance：no hand-written `solution.json`/schema/fixture manifest/catalog；stable exact dependency refs to existing official solutions。
   - Verify：catalog build/validate commands from local `AGENTS.md`。
   - 当前状态（2026-09-03 复验）：结构化 metadata 已全部经 Registry authoring 命令生成或重放——`solution add`（zh-CN×7 + en×7）、`contract init/input set/validate`（14 个 sidecar）、`document init/validate`（14 个 descriptor）、`fixture validate`（7 组 zh-CN manifest）与 `catalog build/validate`（2026-09-03 复验 digest `sha256:cb1dda68199eed2150f7bcd4c6128ab19322f693a980b5f59d003fdcffb35582`，19 solutions 连续两次构建一致、工作树零漂移）；无手写结构化文件。仍无法完成的唯一子项：依赖 solution（`ai-drama-character-assets@1.0.0`、`ai-drama-storyboard-breakdown@1.0.0`）需要 exact released `promptrepo://` dependency refs，而 Registry 当前 `graph-kit release create` 的 required-role 合同锁定 graph-kit profile（`internal/structuredrelease` `requiredGraphKitRoles`），尚无覆盖普通 prompt solution 的 immutable release/snapshot CLI 面（2026-09-03 对照 template-registry HEAD 复验：新增的 `ui-template release` family 面向 UI template artifact，与本 solution 的七 role prompt 形态不匹配；内容仓 `releases/` 仍无任何 prompt solution release；`solution add` 亦无 dependency-ref 参数）；不得伪造 receipt，消费方继续 fail-closed 返回 `DEPENDENCY_RELEASE_UNAVAILABLE`。
