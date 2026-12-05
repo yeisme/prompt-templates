@@ -1,5 +1,5 @@
 {
-  "digest": "sha256:1cfc4acb3bd539ad5bb359cedd4fed69f97abc3b21524f8dbc40621a18ad95a0",
+  "digest": "sha256:195550d539cf50516e009ccf44f69a5dbceb06f4c88cab8e9baa0ad7a7f7d72e",
   "discovery": [
     {
       "package_id": "3d",
@@ -265,6 +265,20 @@
       ],
       "consumers": [
         "auctra"
+      ]
+    },
+    {
+      "package_id": "image",
+      "solution_id": "business-suit-turnaround-3view",
+      "role": "main",
+      "locale": "en",
+      "title": "Character turnaround main",
+      "summary": "Single orthographic view of a fixed character in business attire.",
+      "media": [
+        "image"
+      ],
+      "consumers": [
+        "eikona"
       ]
     },
     {
@@ -2325,6 +2339,50 @@
     },
     {
       "capabilities": [
+        "character_asset",
+        "orthographic_views",
+        "subject_continuity"
+      ],
+      "category": "image",
+      "digest": "sha256:f9df5b35b63c3b7e4b87804b233d14d047147af4a1cb36d40395958c6b461fe8",
+      "id": "business-suit-turnaround-3view",
+      "locales": {
+        "en": {
+          "title": "Business suit character turnaround (3 views)",
+          "summary": "Fixed character in business attire, three orthographic views: front, left profile, back. One view per render, identity locked across views.",
+          "usage": "Compile one view at a time; compose the contact sheet locally. Never ask the model for a grid."
+        },
+        "zh-CN": {
+          "title": "正装角色三视图",
+          "summary": "固定角色正装造型，三个正交视角：正面、左侧脸、背面。一张一个视角，身份事实跨视角锁定。",
+          "usage": "每次只编译一个视角，对照表由本地后期拼接；不要让模型一次画网格。",
+          "aliases": [
+            "三视图",
+            "正装三视图",
+            "角色转身图"
+          ]
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "domain:image",
+        "maturity:exploratory",
+        "workflow:character-turnaround"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/business-suit-turnaround-3view/prompts/main.en.md",
+          "digest": "sha256:3019ce74a722638a5199bfe27bb9bc3e938ab9f54ff7bff0ffaf61fafebca186"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
         "image",
         "negative_prompt_governance",
         "random_matrix_sampling"
@@ -2542,6 +2600,68 @@
           "locale": "en",
           "path": "solutions/image/costume-gallery-secondary-style/prompts/main.en.md",
           "digest": "sha256:b1e7154a9b2b805e017f285aebebe0901405bf27b6d5529917e99e7d3ef894ba"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "costume_reference",
+        "image",
+        "prompt_compilation",
+        "provider_neutral",
+        "style_variant_binding"
+      ],
+      "category": "image",
+      "digest": "sha256:48bc044a11bff71f0a2a3aa280fe27d713138e2f4ef8cd18dd9f7f2c3c6469d5",
+      "id": "costume-template-family",
+      "locales": {
+        "en": {
+          "title": "Costume Axis Template Family",
+          "summary": "Compose a provider-neutral wardrobe clause from costume family, season or period, style variant, and reviewed garment tags",
+          "usage": "Choose one family, bind a style variant and tags, then combine with pose and camera layers",
+          "aliases": [
+            "costume templates",
+            "wardrobe family",
+            "衣服模板"
+          ]
+        },
+        "zh-CN": {
+          "title": "衣服轴模板族",
+          "summary": "按服装大类、季节或历史分期、风格变体和人工审阅的穿搭标签组合衣服提示词",
+          "usage": "选择服装大类，绑定风格变体与标签，再与姿势和镜头层组合",
+          "aliases": [
+            "衣服模板",
+            "服装模板"
+          ]
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:wardrobe_clause",
+        "category:image",
+        "constraint:axis_composition",
+        "constraint:rights_internal",
+        "constraint:style_variant",
+        "job:compile",
+        "modality:image",
+        "scenario:costume_reference",
+        "stage:prompt_generation"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/costume-template-family/prompts/main.en.md",
+          "digest": "sha256:2563b82dcb8ea87d17149ee3c241059c9b0f763f7d3592c3e5561a8dd28c5b5a"
+        },
+        {
+          "role": "main",
+          "locale": "zh-CN",
+          "path": "solutions/image/costume-template-family/prompts/main.zh-CN.md",
+          "digest": "sha256:715effdaedc80d05dbc95acfce10d2b3a8fdfdcf65d288d5092b22f7bf7ddd25"
         }
       ],
       "version": "1.0.0"
@@ -3827,6 +3947,67 @@
     {
       "capabilities": [
         "image",
+        "pose_reference",
+        "prompt_compilation",
+        "provider_neutral"
+      ],
+      "category": "image",
+      "digest": "sha256:eeecbd325edd6936c369e18f9b5940e7380fb7862eaa62d8b6234379fc1d2700",
+      "id": "pose-template-family",
+      "locales": {
+        "en": {
+          "title": "Pose Axis Template Family",
+          "summary": "Compose a provider-neutral pose clause from body system, pose category, viewing angle, and a reviewed action name",
+          "usage": "Bind the four axes and keep camera and style terms in their own layers",
+          "aliases": [
+            "pose templates",
+            "pose family",
+            "姿势模板"
+          ]
+        },
+        "zh-CN": {
+          "title": "姿势轴模板族",
+          "summary": "按体系、分类、角度和人工审阅的动作名称组合图像姿势提示词",
+          "usage": "绑定四个轴与已审阅的姿势名称；镜头和风格词放在各自层",
+          "aliases": [
+            "姿势模板",
+            "姿势族"
+          ]
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "rights": "internal",
+      "tags": [
+        "artifact:pose_clause",
+        "category:image",
+        "constraint:axis_composition",
+        "constraint:camera_view",
+        "constraint:style_neutral",
+        "job:compile",
+        "modality:image",
+        "scenario:pose_reference",
+        "stage:prompt_generation"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/pose-template-family/prompts/main.en.md",
+          "digest": "sha256:6c2791cbe07b27e817e343a35d34cfcc0d9564e8ea67a22a735843530a802f34"
+        },
+        {
+          "role": "main",
+          "locale": "zh-CN",
+          "path": "solutions/image/pose-template-family/prompts/main.zh-CN.md",
+          "digest": "sha256:94b0306012e719f22104838573f91e5010782c00bec90a69eeff17999eac96d4"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "image",
         "negative_prompt_governance",
         "quantized_camera_parameters"
       ],
@@ -4318,6 +4499,243 @@
         }
       ],
       "version": "1.0.0-beta.1"
+    },
+    {
+      "capabilities": [
+        "body_shape_lock",
+        "identity_lock",
+        "image",
+        "negative_prompt_governance",
+        "panel_layout_lock",
+        "run_id_index_safety",
+        "skin_finish_switch"
+      ],
+      "category": "image",
+      "digest": "sha256:127bd741453bb66d7b734dbc6f4e8ebb842a994cd21fb589fb1106528484c5f7",
+      "id": "yunwan-character-refsheet",
+      "locales": {
+        "en": {
+          "title": "Yunwan Character Reference Sheet",
+          "summary": "Four-panel character reference sheet: one locked-face close-up on the left plus frontal, 45-degree and 90-degree body elevations on the right, cropped just below the chin to the complete feet",
+          "usage": "Use to fix one character for asset production; keep the panel ratios, crop line, cross-panel scale and body lock unchanged, swap only wardrobe, backdrop and lighting per series",
+          "aliases": [
+            "character reference sheet",
+            "four panel refsheet",
+            "三视图"
+          ]
+        },
+        "zh-CN": {
+          "title": "云婉 角色三视图设定稿",
+          "summary": "四栏角色设定稿：左侧锁脸特写，右侧正面 / 45° / 90° 三视图，裁到下颌下方到完整足部",
+          "usage": "用于固定人物与批量出资产；栏宽比例、裁切线、跨栏比例与身形锁不改，只按系列换服装、背景与布光",
+          "aliases": [
+            "三视图",
+            "角色设定稿",
+            "人物资产图"
+          ]
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "refsheet_spec": {
+        "canvas": "2048x1152 landscape, aspect 16:9, 16-pixel aligned",
+        "panels": [
+          "panel 1: 40 percent, face close-up, chest-up, 85mm at 1.2m",
+          "panel 2: 24 percent, frontal 0 degree, 50mm at waist height",
+          "panel 3: 20 percent, 45 degree turn, 50mm at waist height",
+          "panel 4: 16 percent, 90 degree profile, 50mm at waist height"
+        ],
+        "gutter": "3 gutters of 6px neutral grey",
+        "crop_line": "panels 2 to 4 frame from just below the chin to the complete feet; the top of the head stays outside the frame, the jaw edge may remain visible",
+        "cross_panel_lock": [
+          "identical camera height",
+          "identical focal length and camera distance",
+          "identical subject pixel height",
+          "identical foot baseline",
+          "identical backdrop value and exposure"
+        ],
+        "owner_note_zh": "主人 2026-11-26 提供 web 端出图定为标准样张：白 V 领短胸衣 + 三层白纱短裙 + 赤脚，纯灰底，脸特写带锁骨，三视图裁到下颌。此方案为其固定版本，以后三视图默认走这里。"
+      },
+      "rights": "internal",
+      "tags": [
+        "artifact:character_refsheet",
+        "category:image",
+        "constraint:character_consistency",
+        "constraint:identity_lock",
+        "constraint:negative_blacklist",
+        "constraint:panel_layout",
+        "job:generate",
+        "modality:image",
+        "scenario:character_asset",
+        "stage:prompt_generation"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/yunwan-character-refsheet/prompts/main.en.md",
+          "digest": "sha256:7b2b4ce1cee78280fa7b94be0789cb20582c87ccb98ace6b8a59c2be778fb065"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "body_shape_lock",
+        "identity_lock",
+        "image",
+        "negative_prompt_governance",
+        "panel_layout_lock",
+        "run_id_index_safety",
+        "skin_finish_switch"
+      ],
+      "category": "image",
+      "digest": "sha256:b84ef8270bb15f385557a3b9f9af62f758e682e995255b52106066d7d29127ad",
+      "id": "yunwan-refsheet-occidental-elegant",
+      "locales": {
+        "en": {
+          "title": "Yunwan Character Reference Sheet — Occidental Elegant",
+          "summary": "Four-panel character sheet in quiet old-money tailoring: locked-face close-up plus frontal, true profile and back body elevations; cream boucle tweed jacket, silk bow shirt, wool trousers, loafers",
+          "usage": "Use to fix one character for asset production; keep panel ratios, view angles, crop line and body lock unchanged; swap only wardrobe, backdrop, lighting and skin finish per series",
+          "aliases": [
+            "occidental refsheet",
+            "old money turnaround",
+            "quiet luxury character sheet"
+          ]
+        },
+        "zh-CN": {
+          "title": "云婉 角色三视图·西式贵族",
+          "summary": "四栏角色设定稿·西式老钱：左侧锁脸特写，右侧正面 / 正侧 90° / 背面 180° 三视图，裁到下颌到完整足部；米色粗花呢短外套＋真丝蝴蝶结衬衫＋直筒长裤＋乐福鞋，quiet luxury",
+          "usage": "用于固定人物与批量出资产；栏宽比例、三视图角度、裁切线与身形锁不改，只按系列换服装、背景、布光与皮肤质感档",
+          "aliases": [
+            "西式三视图",
+            "老钱三视图",
+            "通勤贵族三视图"
+          ]
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "refsheet_spec": {
+        "canvas": "2048x1152 landscape, aspect 16:9, 16-pixel aligned",
+        "panels": [
+          "panel 1: 40 percent, face close-up, chest-up, 85mm at 1.2m",
+          "panel 2: 22 percent, frontal 0 degree, 50mm at waist height",
+          "panel 3: 22 percent, true profile 90 degree, 50mm at waist height",
+          "panel 4: 16 percent, back view 180 degree, 50mm at waist height"
+        ],
+        "gutter": "3 gutters of 6px neutral grey",
+        "crop_line": "panels 2 to 4 frame from just below the chin to the complete feet; top of head outside the frame, jaw edge may remain visible",
+        "cross_panel_lock": [
+          "identical camera height",
+          "identical focal length and camera distance",
+          "identical subject pixel height",
+          "identical foot baseline",
+          "identical backdrop value and exposure"
+        ],
+        "owner_note_zh": "主人 2026-11-26 指定：日常普通使用的三视图，优雅贵气，西方风格一套（米色粗花呢短外套配金色扣与滚边＋真丝蝴蝶结衬衫＋米灰直筒长裤＋焦糖细腰带＋米白乐福鞋，纯灰底）"
+      },
+      "rights": "internal",
+      "tags": [
+        "artifact:character_refsheet",
+        "category:image",
+        "constraint:character_consistency",
+        "constraint:identity_lock",
+        "constraint:negative_blacklist",
+        "constraint:panel_layout",
+        "job:generate",
+        "modality:image",
+        "scenario:character_asset",
+        "stage:prompt_generation"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/yunwan-refsheet-occidental-elegant/prompts/main.en.md",
+          "digest": "sha256:e2f57d301d7a6aaad69a904db2c4fa65a1dd1aa2ab59c74c191576550d55295d"
+        }
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "body_shape_lock",
+        "identity_lock",
+        "image",
+        "negative_prompt_governance",
+        "panel_layout_lock",
+        "run_id_index_safety",
+        "skin_finish_switch"
+      ],
+      "category": "image",
+      "digest": "sha256:41925995f46477e4e157145e0dbccf3211095d246486b63193af626f5a43d3c4",
+      "id": "yunwan-refsheet-oriental-elegant",
+      "locales": {
+        "en": {
+          "title": "Yunwan Character Reference Sheet — Oriental Elegant",
+          "summary": "Four-panel character sheet in oriental elegance: locked-face close-up plus frontal, true profile and back body elevations, cropped below the chin to complete feet; silk mandarin-collar top with frog buttons and sheer embroidered skirt",
+          "usage": "Use to fix one character for asset production; keep panel ratios, view angles, crop line and body lock unchanged; swap only wardrobe, backdrop, lighting and skin finish per series",
+          "aliases": [
+            "oriental refsheet",
+            "chinese elegant turnaround",
+            "east asian elegant character sheet"
+          ]
+        },
+        "zh-CN": {
+          "title": "云婉 角色三视图·东方雅致",
+          "summary": "四栏角色设定稿·东方雅致：左侧锁脸特写，右侧正面 / 正侧 90° / 背面 180° 三视图，裁到下颌到完整足部；中式立领盘扣丝质上衣＋薄纱绣花长裙＋流苏，克制的贵族感",
+          "usage": "用于固定人物与批量出资产；栏宽比例、三视图角度、裁切线与身形锁不改，只按系列换服装、背景、布光与皮肤质感档",
+          "aliases": [
+            "东方三视图",
+            "新中式雅致",
+            "中式三视图"
+          ]
+        }
+      },
+      "maturity": "exploratory",
+      "package_id": "image",
+      "refsheet_spec": {
+        "canvas": "2048x1152 landscape, aspect 16:9, 16-pixel aligned",
+        "panels": [
+          "panel 1: 40 percent, face close-up, chest-up, 85mm at 1.2m",
+          "panel 2: 22 percent, frontal 0 degree, 50mm at waist height",
+          "panel 3: 22 percent, true profile 90 degree, 50mm at waist height",
+          "panel 4: 16 percent, back view 180 degree, 50mm at waist height"
+        ],
+        "gutter": "3 gutters of 6px neutral grey",
+        "crop_line": "panels 2 to 4 frame from just below the chin to the complete feet; top of head outside the frame, jaw edge may remain visible",
+        "cross_panel_lock": [
+          "identical camera height",
+          "identical focal length and camera distance",
+          "identical subject pixel height",
+          "identical foot baseline",
+          "identical backdrop value and exposure"
+        ],
+        "owner_note_zh": "主人 2026-11-26 指定：日常普通使用的三视图，优雅贵气，东方风格一套（米白丝质立领盘扣上衣＋同色苏绣＋米色薄纱绣花长裙＋豆绿流苏＋米白中跟单鞋，纯灰底）"
+      },
+      "rights": "internal",
+      "tags": [
+        "artifact:character_refsheet",
+        "category:image",
+        "constraint:character_consistency",
+        "constraint:identity_lock",
+        "constraint:negative_blacklist",
+        "constraint:panel_layout",
+        "job:generate",
+        "modality:image",
+        "scenario:character_asset",
+        "stage:prompt_generation"
+      ],
+      "templates": [
+        {
+          "role": "main",
+          "locale": "en",
+          "path": "solutions/image/yunwan-refsheet-oriental-elegant/prompts/main.en.md",
+          "digest": "sha256:063558b9706d1b2c0d63c3313371540c3680527a0f891f2190e960e292eac807"
+        }
+      ],
+      "version": "1.0.0"
     },
     {
       "capabilities": [

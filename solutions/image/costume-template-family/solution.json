@@ -1,0 +1,19 @@
+{
+  "schema_version": "promptrepo.solution.v0.1",
+  "package_id": "image",
+  "id": "costume-template-family",
+  "version": "1.0.0",
+  "category": "image",
+  "tags": ["artifact:wardrobe_clause", "category:image", "constraint:axis_composition", "constraint:rights_internal", "constraint:style_variant", "job:compile", "modality:image", "scenario:costume_reference", "stage:prompt_generation"],
+  "capabilities": ["costume_reference", "image", "prompt_compilation", "provider_neutral", "style_variant_binding"],
+  "rights": "internal",
+  "maturity": "exploratory",
+  "locales": {
+    "en": {"title": "Costume Axis Template Family", "summary": "Compose a provider-neutral wardrobe clause from costume family, season or period, style variant, and reviewed garment tags", "usage": "Choose one family, bind a style variant and tags, then combine with pose and camera layers", "aliases": ["costume templates", "wardrobe family", "衣服模板"]},
+    "zh-CN": {"title": "衣服轴模板族", "summary": "按服装大类、季节或历史分期、风格变体和人工审阅的穿搭标签组合衣服提示词", "usage": "选择服装大类，绑定风格变体与标签，再与姿势和镜头层组合", "aliases": ["衣服模板", "服装模板"]}
+  },
+  "templates": [
+    {"role": "main", "locale": "en", "path": "solutions/image/costume-template-family/prompts/main.en.md"},
+    {"role": "main", "locale": "zh-CN", "path": "solutions/image/costume-template-family/prompts/main.zh-CN.md"}
+  ]
+}

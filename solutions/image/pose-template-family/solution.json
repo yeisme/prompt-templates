@@ -1,0 +1,19 @@
+{
+  "schema_version": "promptrepo.solution.v0.1",
+  "package_id": "image",
+  "id": "pose-template-family",
+  "version": "1.0.0",
+  "category": "image",
+  "tags": ["artifact:pose_clause", "category:image", "constraint:axis_composition", "constraint:camera_view", "constraint:style_neutral", "job:compile", "modality:image", "scenario:pose_reference", "stage:prompt_generation"],
+  "capabilities": ["image", "pose_reference", "prompt_compilation", "provider_neutral"],
+  "rights": "internal",
+  "maturity": "exploratory",
+  "locales": {
+    "en": {"title": "Pose Axis Template Family", "summary": "Compose a provider-neutral pose clause from body system, pose category, viewing angle, and a reviewed action name", "usage": "Bind the four axes and keep camera and style terms in their own layers", "aliases": ["pose templates", "pose family", "姿势模板"]},
+    "zh-CN": {"title": "姿势轴模板族", "summary": "按体系、分类、角度和人工审阅的动作名称组合图像姿势提示词", "usage": "绑定四个轴与已审阅的姿势名称；镜头和风格词放在各自层", "aliases": ["姿势模板", "姿势族"]}
+  },
+  "templates": [
+    {"role": "main", "locale": "en", "path": "solutions/image/pose-template-family/prompts/main.en.md"},
+    {"role": "main", "locale": "zh-CN", "path": "solutions/image/pose-template-family/prompts/main.zh-CN.md"}
+  ]
+}

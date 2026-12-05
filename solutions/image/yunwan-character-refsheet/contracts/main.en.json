@@ -1,0 +1,211 @@
+{
+  "schema_version": "promptrepo.template-contract.v0.1",
+  "package_id": "image",
+  "solution_id": "yunwan-character-refsheet",
+  "version": "1.0.0",
+  "role": "main",
+  "locale": "en",
+  "template_path": "solutions/image/yunwan-character-refsheet/prompts/main.en.md",
+  "template_digest": "sha256:7b2b4ce1cee78280fa7b94be0789cb20582c87ccb98ace6b8a59c2be778fb065",
+  "license": "internal",
+  "permissions": [
+    "execute_requires_review",
+    "preview"
+  ],
+  "inputs": [
+    {
+      "name": "backdrop",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "clean seamless medium-grey studio backdrop, back wall slightly lighter than the floor, foreground occlusion exactly 0 percent, no props, no scenery"
+      ],
+      "labels": {
+        "en": "Backdrop and foreground",
+        "zh-CN": "背景与前景"
+      },
+      "descriptions": {
+        "en": "Backdrop tone, floor value, foreground occlusion percentage and any excluded scenery.",
+        "zh-CN": "背景色调、地面明度、前景遮挡率与排除的布景。"
+      }
+    },
+    {
+      "name": "body_shape",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "height 170cm, weight 52kg, eight-head proportion, narrow shoulders, thin upper arms, small waist, flat abdomen, full bust held high, normal glute volume not wider than the ribcage by more than one inch, long legs, thin calves and ankles"
+      ],
+      "labels": {
+        "en": "Body specification",
+        "zh-CN": "身形锁"
+      },
+      "descriptions": {
+        "en": "Quantified shoulder, waist, abdomen, hip, glute, leg and ankle specification that no panel may rewrite.",
+        "zh-CN": "量化肩腰腹胯臀腿踝，任何一栏都不得改写。"
+      }
+    },
+    {
+      "name": "layout",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "landscape canvas 2048x1152, four panels in one horizontal row with 6px neutral gutters: panel 1 40 percent face close-up chest-up at 85mm, panel 2 24 percent frontal body at 50mm, panel 3 20 percent 45-degree body, panel 4 16 percent 90-degree profile; panels 2 to 4 identical camera height, identical focal length, identical subject pixel height and identical foot baseline, framed from just below the chin to the complete feet with the top of the head outside the frame"
+      ],
+      "labels": {
+        "en": "Canvas layout",
+        "zh-CN": "画布版式"
+      },
+      "descriptions": {
+        "en": "Panel count, width ratios, crop line, per-panel lens and the cross-panel alignment rules.",
+        "zh-CN": "栏目数量、宽度比例、裁切线、各栏焦段与跨栏对齐规则。"
+      }
+    },
+    {
+      "name": "lighting",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "large soft frontal key slightly above eye line, gentle fill from camera right, low contrast 2:1, neutral 5500K, identical exposure on all four panels"
+      ],
+      "labels": {
+        "en": "Lighting",
+        "zh-CN": "布光"
+      },
+      "descriptions": {
+        "en": "Key and fill position, contrast ratio, colour temperature and cross-panel exposure consistency.",
+        "zh-CN": "主辅光位置、反差比、色温与跨栏曝光一致。"
+      }
+    },
+    {
+      "name": "negative_artificial_texture",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "plastic skin, waxy sheen, CGI look, beauty filter, porcelain texture, blown highlights, plastic fabric sheen, artificial pore overlay"
+      ],
+      "labels": {
+        "en": "Artificial texture blacklist",
+        "zh-CN": "假质感黑名单"
+      },
+      "descriptions": {
+        "en": "Negative constraints for plastic skin and over-processing.",
+        "zh-CN": "塑料皮肤与过度处理的负面约束。"
+      }
+    },
+    {
+      "name": "negative_body_anatomy",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "wide hips, wide pelvis, pear-shaped body, slim-thick, curvy-plus, thick thighs, thick calves, short legs, low knee position, soft midriff, padded roundness, extra fingers, extra toes, fused legs, inconsistent anatomy between panels, inconsistent body scale"
+      ],
+      "labels": {
+        "en": "Body and anatomy blacklist",
+        "zh-CN": "身形与解剖黑名单"
+      },
+      "descriptions": {
+        "en": "Negative constraints for body proportion and anatomy errors.",
+        "zh-CN": "身形比例与解剖错误的负面约束。"
+      }
+    },
+    {
+      "name": "negative_face_identity",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "different person across panels, slimmed face, pointed chin, lifted cheekbones, lengthened face, enlarged eyes, widened eye spacing, heavy makeup, age drift, added facial marks, doll face"
+      ],
+      "labels": {
+        "en": "Face and identity blacklist",
+        "zh-CN": "脸与身份黑名单"
+      },
+      "descriptions": {
+        "en": "Negative constraints for face and identity drift.",
+        "zh-CN": "脸与身份漂移的负面约束。"
+      }
+    },
+    {
+      "name": "negative_studio_contamination",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "watermark, logo, caption text, letters, numbers, arrows, border lines, cropped feet, floating limbs, outdoor scenery, decorative plants, jewellery, hairpins, heavy clothing, high heels, coloured lighting, visible head in panels 2 to 4 above the chin line"
+      ],
+      "labels": {
+        "en": "Frame contamination blacklist",
+        "zh-CN": "画面污染黑名单"
+      },
+      "descriptions": {
+        "en": "Negative constraints for commercial polish and frame contamination.",
+        "zh-CN": "商业棚拍腔与画面污染的负面约束。"
+      }
+    },
+    {
+      "name": "reference_face",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "locked to the supplied face anchor: narrow upswept eyes, low flat nose bridge, small round nose tip, thin closed lips, black long straight hair with a side part, adult early-to-mid twenties"
+      ],
+      "labels": {
+        "en": "Reference face",
+        "zh-CN": "锁脸参考"
+      },
+      "descriptions": {
+        "en": "The single supplied face anchor and the features that must not drift.",
+        "zh-CN": "唯一锁脸锚与不允许漂移的五官特征。"
+      }
+    },
+    {
+      "name": "run_id",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "run_20261126_yunwan_refsheet_v3"
+      ],
+      "labels": {
+        "en": "Run identifier",
+        "zh-CN": "批次标识"
+      },
+      "descriptions": {
+        "en": "Stable batch key for retrieval by run_id and artifact ID, never by array position.",
+        "zh-CN": "按 run_id 与产物 ID 取图的批次键，禁止按数组下标取图。"
+      }
+    },
+    {
+      "name": "skin_finish",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "clean matte finish level as seen in the approved sheet: even skin tone, faint pore texture only at close range, one soft highlight on the nose tip and one on the lower lip, no grain, no added blemishes",
+        "realtexture level: visible pores on the cheeks, vellus hair along the jawline, restrained specular points no more than three, fine grain retained"
+      ],
+      "labels": {
+        "en": "Skin and material finish",
+        "zh-CN": "皮肤质感档"
+      },
+      "descriptions": {
+        "en": "Choose clean or realtexture finishing; state the highlight budget and whether grain is retained.",
+        "zh-CN": "在 clean 与 realtexture 两档间选一个，写明高光预算与是否保留颗粒。"
+      }
+    },
+    {
+      "name": "wardrobe",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "white cropped V-neck bralette in soft matte cotton with thin straps, plus a three-tier sheer white tulle mini skirt with an opaque inner layer at natural waist, bare feet with natural toenails, no jewellery, no hair ornaments"
+      ],
+      "labels": {
+        "en": "Wardrobe",
+        "zh-CN": "服装"
+      },
+      "descriptions": {
+        "en": "The single outfit worn in all four panels, plus accessories and footwear state.",
+        "zh-CN": "四栏共用的同一套服装，以及饰品与足部状态。"
+      }
+    }
+  ],
+  "digest": "sha256:cfa584a7cc3a274d081232a8e7a957f2ac4d3221d746d064b45a319d5564ab67"
+}

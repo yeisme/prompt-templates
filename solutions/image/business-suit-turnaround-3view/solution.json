@@ -1,0 +1,35 @@
+{
+  "schema_version": "promptrepo.solution.v0.1",
+  "package_id": "image",
+  "id": "business-suit-turnaround-3view",
+  "version": "1.0.0",
+  "category": "image",
+  "tags": ["domain:image", "maturity:exploratory", "workflow:character-turnaround"],
+  "capabilities": ["character_asset", "subject_continuity", "orthographic_views"],
+  "rights": "internal",
+  "maturity": "exploratory",
+  "locales": {
+    "en": {
+      "title": "Business suit character turnaround (3 views)",
+      "summary": "Fixed character in business attire, three orthographic views: front, left profile, back. One view per render, identity locked across views.",
+      "usage": "Compile one view at a time; compose the contact sheet locally. Never ask the model for a grid."
+    },
+    "zh-CN": {
+      "title": "正装角色三视图",
+      "summary": "固定角色正装造型，三个正交视角：正面、左侧脸、背面。一张一个视角，身份事实跨视角锁定。",
+      "usage": "每次只编译一个视角，对照表由本地后期拼接；不要让模型一次画网格。",
+      "aliases": ["三视图", "正装三视图", "角色转身图"]
+    }
+  },
+  "templates": [
+    {
+      "title": "Character turnaround main",
+      "summary": "Single orthographic view of a fixed character in business attire.",
+      "media": ["image"],
+      "consumers": ["eikona"],
+      "role": "main",
+      "locale": "en",
+      "path": "solutions/image/business-suit-turnaround-3view/prompts/main.en.md"
+    }
+  ]
+}

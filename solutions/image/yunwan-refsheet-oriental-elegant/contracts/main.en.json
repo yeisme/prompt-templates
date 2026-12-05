@@ -1,0 +1,210 @@
+{
+  "schema_version": "promptrepo.template-contract.v0.1",
+  "package_id": "image",
+  "solution_id": "yunwan-refsheet-oriental-elegant",
+  "version": "1.0.0",
+  "role": "main",
+  "locale": "en",
+  "template_path": "solutions/image/yunwan-refsheet-oriental-elegant/prompts/main.en.md",
+  "template_digest": "sha256:063558b9706d1b2c0d63c3313371540c3680527a0f891f2190e960e292eac807",
+  "digest": "sha256:94cd5d5b14868346d4251e9dadda86829d2c174686d0fb323c95c8075413f92a",
+  "license": "internal",
+  "permissions": [
+    "execute_requires_review",
+    "preview"
+  ],
+  "inputs": [
+    {
+      "name": "backdrop",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "clean seamless medium-grey studio backdrop, back wall one stop lighter than the floor, foreground occlusion exactly 0 percent"
+      ],
+      "labels": {
+        "en": "Backdrop and foreground",
+        "zh-CN": "背景与前景"
+      },
+      "descriptions": {
+        "en": "Backdrop tone, floor value, foreground occlusion.",
+        "zh-CN": "背景色调、地面明度、前景遮挡率。"
+      }
+    },
+    {
+      "name": "body_shape",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "height 170cm, weight 52kg, lean and healthy, eight-head proportion, small head, long neck, narrow shoulders, thin upper arms, small waist, flat abdomen, full bust held high, normal glute volume not wider than the ribcage by more than one natural inch, long legs with hip-to-floor above 55 percent of height, thigh longer than calf, thin calves, thin ankles"
+      ],
+      "labels": {
+        "en": "Body specification",
+        "zh-CN": "身形锁"
+      },
+      "descriptions": {
+        "en": "Quantified shoulder, waist, abdomen, hip, glute, leg and ankle specification.",
+        "zh-CN": "量化肩腰腹胯臀腿踝，任何一栏都不得改写。"
+      }
+    },
+    {
+      "name": "layout",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "landscape canvas 2048x1152, four panels in one horizontal row separated by three 6px neutral gutters; panel 1 40 percent face close-up chest-up at 85mm from 1.2 metres with collarbones inside the frame; panel 2 22 percent frontal 0 degree body at 50mm at waist height; panel 3 22 percent true profile 90 degree facing camera left at 50mm at waist height; panel 4 16 percent back view 180 degree at 50mm at waist height; panels 2 to 4 share identical camera height, identical focal length, identical camera distance, identical subject pixel height and identical foot baseline, framed from just below the chin to the complete feet with the top of the head outside the frame"
+      ],
+      "labels": {
+        "en": "Canvas layout",
+        "zh-CN": "画布版式"
+      },
+      "descriptions": {
+        "en": "Panel count, width ratios, view angles, crop line and cross-panel alignment.",
+        "zh-CN": "栏目数量、宽度比例、三视图角度、裁切线与跨栏对齐规则。"
+      }
+    },
+    {
+      "name": "lighting",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "large soft frontal key slightly above eye line from 20 degrees camera left, gentle fill from camera right, contrast ratio 2:1, neutral 5500K, identical exposure and identical shadow direction on all four panels"
+      ],
+      "labels": {
+        "en": "Lighting",
+        "zh-CN": "布光"
+      },
+      "descriptions": {
+        "en": "Key and fill position, contrast ratio, colour temperature and exposure consistency.",
+        "zh-CN": "主辅光位置、反差比、色温与跨栏曝光一致。"
+      }
+    },
+    {
+      "name": "negative_artificial_texture",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "plastic skin, waxy sheen, CGI look, beauty filter, porcelain texture, blown highlights, plastic fabric sheen, artificial pore overlay, excessive sharpening, metallic plastic buttons"
+      ],
+      "labels": {
+        "en": "Artificial texture blacklist",
+        "zh-CN": "假质感黑名单"
+      },
+      "descriptions": {
+        "en": "Negative constraints for plastic skin and over-processing.",
+        "zh-CN": "塑料皮肤与过度处理的负面约束。"
+      }
+    },
+    {
+      "name": "negative_body_anatomy",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "wide hips, wide pelvis, pear-shaped body, slim-thick, curvy-plus, thick thighs, thick calves, short legs, stumpy legs, low knee position, compressed lower body, soft midriff, wide upper arms, padded roundness, extra fingers, extra toes, fused legs, inconsistent anatomy between panels, inconsistent body scale, padding hidden under tailoring"
+      ],
+      "labels": {
+        "en": "Body and anatomy blacklist",
+        "zh-CN": "身形与解剖黑名单"
+      },
+      "descriptions": {
+        "en": "Negative constraints for body proportion and anatomy errors.",
+        "zh-CN": "身形比例与解剖错误的负面约束。"
+      }
+    },
+    {
+      "name": "negative_face_identity",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "different person across panels, slimmed face, pointed chin, lifted cheekbones, lengthened face, enlarged eyes, widened eye spacing, heavy makeup, age drift, added facial marks, doll face, plastic smile"
+      ],
+      "labels": {
+        "en": "Face and identity blacklist",
+        "zh-CN": "脸与身份黑名单"
+      },
+      "descriptions": {
+        "en": "Negative constraints for face and identity drift.",
+        "zh-CN": "脸与身份漂移的负面约束。"
+      }
+    },
+    {
+      "name": "negative_studio_contamination",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "watermark, logo, caption text, letters, numbers, arrows, border lines, cropped feet, floating limbs, outdoor scenery, decorative plants, heavy jewellery, hairpins, theatrical costume, stage lighting, coloured gels, runway styling, visible top of the head in panels 2 to 4"
+      ],
+      "labels": {
+        "en": "Frame contamination blacklist",
+        "zh-CN": "画面污染黑名单"
+      },
+      "descriptions": {
+        "en": "Negative constraints for commercial polish, stage styling and frame contamination.",
+        "zh-CN": "商业棚拍腔、舞台化与画面污染的负面约束。"
+      }
+    },
+    {
+      "name": "reference_face",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "locked to the supplied face anchor: narrow long upswept eyes, low flat nose bridge, small round nose tip, thin closed lips, long dark softly wavy hair with a centre-to-side part, adult early to mid twenties, cool reserved expression"
+      ],
+      "labels": {
+        "en": "Reference face",
+        "zh-CN": "锁脸参考"
+      },
+      "descriptions": {
+        "en": "The single supplied face anchor and the features that must not drift.",
+        "zh-CN": "唯一锁脸锚与不允许漂移的五官特征。"
+      }
+    },
+    {
+      "name": "run_id",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "run_20261126_yunwan_refsheet_elegant"
+      ],
+      "labels": {
+        "en": "Run identifier",
+        "zh-CN": "批次标识"
+      },
+      "descriptions": {
+        "en": "Stable batch key for retrieval by run_id and artifact ID.",
+        "zh-CN": "按 run_id 与产物 ID 取图的批次键。"
+      }
+    },
+    {
+      "name": "skin_finish",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "clean matte finish: even skin tone, faint pore texture readable only at close range, one soft highlight on the nose tip and one on the lower lip, dry matte cheeks, no grain, no added blemishes"
+      ],
+      "labels": {
+        "en": "Skin and material finish",
+        "zh-CN": "皮肤质感档"
+      },
+      "descriptions": {
+        "en": "Skin finish level with stated highlight budget and grain retention.",
+        "zh-CN": "皮肤质感档：写明高光预算与是否保留颗粒。"
+      }
+    },
+    {
+      "name": "wardrobe",
+      "type": "string",
+      "required": true,
+      "examples": [
+        "ivory matte silk mandarin-collar jacket top with toggle frog fastenings and tonal branch-and-blossom embroidery on the right chest, three-quarter sleeves with embroidered cuffs, shell hem; beige sheer tulle midi skirt with layered opaque under-layer and embroidered blossom cluster at the lower left front; small jade-green tassel hanging at the left waist; ivory mid-heel pumps; no jewellery, no hair ornament"
+      ],
+      "labels": {
+        "en": "Wardrobe",
+        "zh-CN": "服装"
+      },
+      "descriptions": {
+        "en": "The single outfit worn in all four panels.",
+        "zh-CN": "四栏共用的同一套服装与配件。"
+      }
+    }
+  ]
+}

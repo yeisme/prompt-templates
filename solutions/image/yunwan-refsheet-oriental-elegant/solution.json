@@ -1,0 +1,78 @@
+{
+  "schema_version": "promptrepo.solution.v0.1",
+  "package_id": "image",
+  "id": "yunwan-refsheet-oriental-elegant",
+  "version": "1.0.0",
+  "category": "image",
+  "tags": [
+    "artifact:character_refsheet",
+    "category:image",
+    "constraint:character_consistency",
+    "constraint:identity_lock",
+    "constraint:negative_blacklist",
+    "constraint:panel_layout",
+    "job:generate",
+    "modality:image",
+    "scenario:character_asset",
+    "stage:prompt_generation"
+  ],
+  "capabilities": [
+    "image",
+    "identity_lock",
+    "body_shape_lock",
+    "panel_layout_lock",
+    "negative_prompt_governance",
+    "run_id_index_safety",
+    "skin_finish_switch"
+  ],
+  "rights": "internal",
+  "maturity": "exploratory",
+  "locales": {
+    "en": {
+      "title": "Yunwan Character Reference Sheet — Oriental Elegant",
+      "summary": "Four-panel character sheet in oriental elegance: locked-face close-up plus frontal, true profile and back body elevations, cropped below the chin to complete feet; silk mandarin-collar top with frog buttons and sheer embroidered skirt",
+      "usage": "Use to fix one character for asset production; keep panel ratios, view angles, crop line and body lock unchanged; swap only wardrobe, backdrop, lighting and skin finish per series",
+      "aliases": [
+        "oriental refsheet",
+        "chinese elegant turnaround",
+        "east asian elegant character sheet"
+      ]
+    },
+    "zh-CN": {
+      "title": "云婉 角色三视图·东方雅致",
+      "summary": "四栏角色设定稿·东方雅致：左侧锁脸特写，右侧正面 / 正侧 90° / 背面 180° 三视图，裁到下颌到完整足部；中式立领盘扣丝质上衣＋薄纱绣花长裙＋流苏，克制的贵族感",
+      "usage": "用于固定人物与批量出资产；栏宽比例、三视图角度、裁切线与身形锁不改，只按系列换服装、背景、布光与皮肤质感档",
+      "aliases": [
+        "东方三视图",
+        "新中式雅致",
+        "中式三视图"
+      ]
+    }
+  },
+  "refsheet_spec": {
+    "canvas": "2048x1152 landscape, aspect 16:9, 16-pixel aligned",
+    "panels": [
+      "panel 1: 40 percent, face close-up, chest-up, 85mm at 1.2m",
+      "panel 2: 22 percent, frontal 0 degree, 50mm at waist height",
+      "panel 3: 22 percent, true profile 90 degree, 50mm at waist height",
+      "panel 4: 16 percent, back view 180 degree, 50mm at waist height"
+    ],
+    "gutter": "3 gutters of 6px neutral grey",
+    "crop_line": "panels 2 to 4 frame from just below the chin to the complete feet; top of head outside the frame, jaw edge may remain visible",
+    "cross_panel_lock": [
+      "identical camera height",
+      "identical focal length and camera distance",
+      "identical subject pixel height",
+      "identical foot baseline",
+      "identical backdrop value and exposure"
+    ],
+    "owner_note_zh": "主人 2026-11-26 指定：日常普通使用的三视图，优雅贵气，东方风格一套（米白丝质立领盘扣上衣＋同色苏绣＋米色薄纱绣花长裙＋豆绿流苏＋米白中跟单鞋，纯灰底）"
+  },
+  "templates": [
+    {
+      "role": "main",
+      "locale": "en",
+      "path": "solutions/image/yunwan-refsheet-oriental-elegant/prompts/main.en.md"
+    }
+  ]
+}

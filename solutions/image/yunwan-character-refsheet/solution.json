@@ -1,0 +1,78 @@
+{
+  "schema_version": "promptrepo.solution.v0.1",
+  "package_id": "image",
+  "id": "yunwan-character-refsheet",
+  "version": "1.0.0",
+  "category": "image",
+  "tags": [
+    "artifact:character_refsheet",
+    "category:image",
+    "constraint:character_consistency",
+    "constraint:identity_lock",
+    "constraint:negative_blacklist",
+    "constraint:panel_layout",
+    "job:generate",
+    "modality:image",
+    "scenario:character_asset",
+    "stage:prompt_generation"
+  ],
+  "capabilities": [
+    "image",
+    "identity_lock",
+    "body_shape_lock",
+    "panel_layout_lock",
+    "negative_prompt_governance",
+    "run_id_index_safety",
+    "skin_finish_switch"
+  ],
+  "rights": "internal",
+  "maturity": "exploratory",
+  "locales": {
+    "en": {
+      "title": "Yunwan Character Reference Sheet",
+      "summary": "Four-panel character reference sheet: one locked-face close-up on the left plus frontal, 45-degree and 90-degree body elevations on the right, cropped just below the chin to the complete feet",
+      "usage": "Use to fix one character for asset production; keep the panel ratios, crop line, cross-panel scale and body lock unchanged, swap only wardrobe, backdrop and lighting per series",
+      "aliases": [
+        "character reference sheet",
+        "four panel refsheet",
+        "三视图"
+      ]
+    },
+    "zh-CN": {
+      "title": "云婉 角色三视图设定稿",
+      "summary": "四栏角色设定稿：左侧锁脸特写，右侧正面 / 45° / 90° 三视图，裁到下颌下方到完整足部",
+      "usage": "用于固定人物与批量出资产；栏宽比例、裁切线、跨栏比例与身形锁不改，只按系列换服装、背景与布光",
+      "aliases": [
+        "三视图",
+        "角色设定稿",
+        "人物资产图"
+      ]
+    }
+  },
+  "refsheet_spec": {
+    "canvas": "2048x1152 landscape, aspect 16:9, 16-pixel aligned",
+    "panels": [
+      "panel 1: 40 percent, face close-up, chest-up, 85mm at 1.2m",
+      "panel 2: 24 percent, frontal 0 degree, 50mm at waist height",
+      "panel 3: 20 percent, 45 degree turn, 50mm at waist height",
+      "panel 4: 16 percent, 90 degree profile, 50mm at waist height"
+    ],
+    "gutter": "3 gutters of 6px neutral grey",
+    "crop_line": "panels 2 to 4 frame from just below the chin to the complete feet; the top of the head stays outside the frame, the jaw edge may remain visible",
+    "cross_panel_lock": [
+      "identical camera height",
+      "identical focal length and camera distance",
+      "identical subject pixel height",
+      "identical foot baseline",
+      "identical backdrop value and exposure"
+    ],
+    "owner_note_zh": "主人 2026-11-26 提供 web 端出图定为标准样张：白 V 领短胸衣 + 三层白纱短裙 + 赤脚，纯灰底，脸特写带锁骨，三视图裁到下颌。此方案为其固定版本，以后三视图默认走这里。"
+  },
+  "templates": [
+    {
+      "role": "main",
+      "locale": "en",
+      "path": "solutions/image/yunwan-character-refsheet/prompts/main.en.md"
+    }
+  ]
+}
